@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T16:25:00Z",
-  "ticker": "أبطال العالم 2026 يستعدون لمواجهة فرنسا في ربع نهائي دوري الأمم الأوروبية يومي 25 و28 مارس 2027 • لويس دي لا فوينتي يعتمد القائمة الرسمية بقيادة لامين يامال وبيدري.",
+  "updatedAt": "2026-12-08T22:14:31.931Z",
+  "ticker": "أزمة رونالدو أمام مدرب إسبانيا.. دي لا فوينتي يجيب بحذر • تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين • بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -38,29 +38,326 @@
   ],
   "officialVideos": [
     {
-      "id": "6GyiIjtktlc",
-      "title": "كواليس تدريبات المنتخب الإسباني في لاس روزاس | SEFUTBOL",
-      "date": "قناة الاتحاد الإسباني"
+      "id": "4gcApeol53M",
+      "title": "La euforia de la Selección española tras la épica remontada ante Argentina en el #U17WC | 🔴 SEFUTBOL",
+      "date": "٨ كانون الأول"
     },
     {
-      "id": "ygvGkXt7qFw",
-      "title": "شغف الجماهير وأبطال العالم مع المنتخب الإسباني | SEFUTBOL",
-      "date": "قناة الاتحاد الإسباني"
+      "id": "0kONdy2CVIE",
+      "title": "España vs Venezuela I Rueda de prensa pospartido I Selección Absoluta Femenina | 🔴 SEFUTBOL",
+      "date": "٥ كانون الأول"
+    },
+    {
+      "id": "p4PTbbx5BYA",
+      "title": "Fe, trabajo, constancia y humildad: los pilares de la vida de Yeremaiah Ramos | 🔴 SEFUTBOL",
+      "date": "٥ كانون الأول"
+    },
+    {
+      "id": "c6vmbb9LhZA",
+      "title": "RESUMEN I España 5-2 Venezuela I Partido internacional amistoso | 🔴 SEFUTBOL",
+      "date": "٥ كانون الأول"
+    },
+    {
+      "id": "_4Ns5umDzDk",
+      "title": "Sonia Bermúdez y María Méndez I Rueda de prensa oficial I Selección Absoluta Femenina | 🔴 SEFUTBOL",
+      "date": "٤ كانون الأول"
     }
   ],
   "spanishPress": [
     {
       "paper": "Marca",
-      "title": "دي لا فوينتي يجهز خطة ربع نهائي دوري الأمم الأوروبية لمواجهة فرنسا في مارس 2027.",
-      "url": "https://www.marca.com/futbol/seleccion.html"
+      "title": "Mikel Merino: \"No podía pedirle más a la vida: campeón del mundo y con mi hijo en brazos\"",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/08/mikel-merino-podia-pedirle-vida-campeon-mundo-mi-hijo-brazos.html"
+    },
+    {
+      "paper": "Marca",
+      "title": "Trujillano, el revulsivo de lujo de España: \"¿Nervios? Sabía que lo metía\"",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/08/trujillano-revulsivo-lujo-espana-nervios-sabia-metia.html"
+    },
+    {
+      "paper": "Marca",
+      "title": "El secreto mejor guardado de España ante Argentina: \"Paró uno en juego y cuatro en la tanda de penaltis\"",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/07/secreto-mejor-guardado-espana-argentina-paro-juego-cuatro-tanda-penaltis.html"
     },
     {
       "paper": "AS",
-      "title": "لامين يامال وبيدري يواصلان قيادة الجيل الذهبي للمنتخب الإسباني بعد إنجاز مونديال 2026.",
-      "url": "https://as.com/futbol/seleccion/"
+      "title": "Goleada de los Fernández",
+      "url": "https://as.com/futbol/seleccion/goleada-de-los-fernandez-f202611-n/"
+    },
+    {
+      "paper": "AS",
+      "title": "De la Fuente: “Los primeros treinta minutos nos han desbordado”",
+      "url": "https://as.com/futbol/seleccion/de-la-fuente-los-primeros-treinta-minutos-nos-han-desbordado-f202611-n/"
+    },
+    {
+      "paper": "AS",
+      "title": "La Rojita también sabe sufrir",
+      "url": "https://as.com/futbol/seleccion/la-rojita-tambien-sabe-sufrir-f202612-n/"
     }
   ],
   "autoAbsences": [],
+  "squad": [
+    {
+      "id": "p196176",
+      "num": 1,
+      "name": "David Raya",
+      "enName": "David Raya",
+      "pos": "حارس مرمى",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (حارس مرمى)."
+    },
+    {
+      "id": "p222375",
+      "num": 23,
+      "name": "Unai Simón",
+      "enName": "Unai Simón",
+      "pos": "حارس مرمى",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (حارس مرمى)."
+    },
+    {
+      "id": "p283892",
+      "num": 3,
+      "name": "Álvaro Valles",
+      "enName": "Álvaro Valles",
+      "pos": "حارس مرمى",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (حارس مرمى)."
+    },
+    {
+      "id": "p297362",
+      "num": 4,
+      "name": "Joan García",
+      "enName": "Joan García",
+      "pos": "حارس مرمى",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (حارس مرمى)."
+    },
+    {
+      "id": "p159317",
+      "num": 14,
+      "name": "Aymeric Laporte",
+      "enName": "Aymeric Laporte",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p166396",
+      "num": 6,
+      "name": "Alejandro Grimaldo",
+      "enName": "Alejandro Grimaldo",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p259910",
+      "num": 24,
+      "name": "Marc Cucurella",
+      "enName": "Marc Cucurella",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p268533",
+      "num": 8,
+      "name": "Pedro Porro",
+      "enName": "Pedro Porro",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p332613",
+      "num": 2,
+      "name": "Marc Pubill",
+      "enName": "Marc Pubill",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p356000",
+      "num": 10,
+      "name": "Dean Huijsen",
+      "enName": "Dean Huijsen",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p368992",
+      "num": 22,
+      "name": "Pau Cubarsí",
+      "enName": "Pau Cubarsí",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p380318",
+      "num": 12,
+      "name": "Jacobo Ramón",
+      "enName": "Jacobo Ramón",
+      "pos": "مدافع",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
+    },
+    {
+      "id": "p209581",
+      "num": 6,
+      "name": "Mikel Merino",
+      "enName": "Mikel Merino",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p214596",
+      "num": 8,
+      "name": "Fabián Ruiz",
+      "enName": "Fabián Ruiz",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p242008",
+      "num": 15,
+      "name": "Marc Roca",
+      "enName": "Marc Roca",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p250465",
+      "num": 20,
+      "name": "Pedri",
+      "enName": "Pedri",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p287266",
+      "num": 18,
+      "name": "Martín Zubimendi",
+      "enName": "Martín Zubimendi",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p297370",
+      "num": 11,
+      "name": "Yéremy Pino",
+      "enName": "Yéremy Pino",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p297373",
+      "num": 15,
+      "name": "Álex Baena",
+      "enName": "Álex Baena",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p336634",
+      "num": 20,
+      "name": "Pablo Barrios",
+      "enName": "Pablo Barrios",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p354334",
+      "num": 21,
+      "name": "Fermín López",
+      "enName": "Fermín López",
+      "pos": "وسط",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+    },
+    {
+      "id": "p229018",
+      "num": 21,
+      "name": "Mikel Oyarzabal",
+      "enName": "Mikel Oyarzabal",
+      "pos": "مهاجم",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+    },
+    {
+      "id": "p260740",
+      "num": 23,
+      "name": "Jorge de Frutos",
+      "enName": "Jorge de Frutos",
+      "pos": "مهاجم",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+    },
+    {
+      "id": "p265869",
+      "num": 24,
+      "name": "Ferran Torres",
+      "enName": "Ferran Torres",
+      "pos": "مهاجم",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+    },
+    {
+      "id": "p312146",
+      "num": 25,
+      "name": "Nico Williams",
+      "enName": "Nico Williams",
+      "pos": "مهاجم",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+    },
+    {
+      "id": "p318773",
+      "num": 26,
+      "name": "Roberto Fernández",
+      "enName": "Roberto Fernández",
+      "pos": "مهاجم",
+      "club": "منتخب إسبانيا",
+      "photo": "",
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+    }
+  ],
   "matches": [
     {
       "id": "m1",
@@ -83,5 +380,136 @@
       "minute": ""
     }
   ],
-  "news": []
+  "news": [
+    {
+      "id": 1796768070217,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQY1oxRkhUVEN2eDVJUkJEYW5wZDNib2FXZkJQXzdPTlU0dzEyS0VBV3lET1Q3cjd0SkhxbmVKc3UxOGZHNG4tcS1CLXY5ZDBVOXkzWW9hYlVmZGMyQkFyTUxJcXBOLUxKRG1zcGU0d0p2a0VyckNuc0NlNXlDc0h4Q2IxTE9sNTNnQ3lHV0ZPbWhkbjluZWl3SXlxWDA2R2w5MzFITkhvckpGV2tDWUtLdUFvck9FR2dEYzI5RDZOdnpVTHZCOTlOZUFsMkpBbzRURW5nYmRXTkd4QW1JcUtRQlBhbFZnaGRZVHp1UTBBeGtiQlpFZUlEd1Y0YWdDeERCNUhLWXpwN0VVNHBEV2h0dlFRVDVZNktDSFRLV2h6WlZ2eF80aGtQa0JR?oc=5",
+      "title": "أزمة رونالدو أمام مدرب إسبانيا.. دي لا فوينتي يجيب بحذر",
+      "youtube": "",
+      "body": "أزمة رونالدو أمام مدرب إسبانيا.. دي لا فوينتي يجيب بحذر&nbsp;&nbsp;الجزيرة نت",
+      "date": "٣ تشرين الأول"
+    },
+    {
+      "id": 1796768070216,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPbkNoQzdDWFBFdXJJRUpkelUwSmhFNTBZQWRXSjdpTERpbEZnWlZzNDNVSk9aeXdqWFFuMldjTVBlSUFrRy1DbVRYVU03NGZjQnAyay1tVE1FcHBHdTZGOTZmMGFtbnRzZ1ZkU01NM0FfYVFYSlNJRmpULWxXMTRSVDVnU2hQOURBODdNdGoyajc0cmE1c3BUeGMyc09qWkJidm1OR01vVjJRM0F4d2RNTjJCUmJ5MENOWnhNN2JKQ1puTEhWWXFScjlJSzZkM09ETnU2QjloaXpBeUNjSHBPcDhfZjFBeWhKR1NGNnRtVEtBNDM4TGZYRjQ3MXRRb0xIY1dKRkluVXlnaWpxV28yWV9vUHcwcVZySFNJMnFGNXBnZ3pFUFBGT1NsS3BnWERvX2RqYmpyMXRtZm1GbzZiX1lsM0FTZEI5LXREcDBjTEF5aS1nek5tWUR2WkRYMWRWQ2lpSndNaG15NFJERzJiLVh4a3hSamQwc1ZCTGRFb0syTkJzLW1kaUFMUzRmaXRtUm5aeEo2dmhDZ2VBNTZBd0FYb3dxM0ZmZHp4Y3FDQXZjREVuNllZNUpSMlJTdEY5OFhsVklZaUtzQUFQUmd4UXlmaXB6cTNPVncxWjdDazc3U3Y4NHFGR1l0TnVVOW5PaTFzSTZMZUxTUFM0TS1UTGF3dlNuREV1dlcyaFJwMzNiOFhLd0UtNFZjTDY3RTl5S21od2c3dllKd3lYUDh1bGJfNkxBdFBKVFhYR2tMMHAwUW1qTzIxbEZFbjdYejR4VTNJVGlTRGlUTFVOTFRyUEliQmwwZ3EybzNqSUlpWQ?oc=5",
+      "title": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين",
+      "youtube": "",
+      "body": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين&nbsp;&nbsp;Kooora",
+      "date": "٢٤ تشرين الأول"
+    },
+    {
+      "id": 1796768070215,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الرياضية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQS1BBc0RqNlFBcUhSWEJIUFZwUUpMSjNfMThyU1hJY2Q0WFY3cUVQdC1LVDdSNW9QX0tnbUdaT3RCdWVvTUhnRTl2TlpubjZHeHJWM0pZUWxfTHoxSFBsVjlfQ2dXekdhenNxTTJ2cjduWmE0Tmt1UGx2bF9VUzRacDlLLVRpUUl4THFOLU9NYjNPV0p3VElTYnQ5MkdLZlVlTVZGMjB0S2FQcUU4LU5ZaWFuZFZxZTNabmFLWUY3QXFsY0FqQzNjMF9oblFkTlF5YVpzbktCMmhwWUFlbTlYQlV0RjU5Q1NKVF9IOVlhUV9wRF9wRkplMTRia2p1Tlo4cTRuc2wwR2E5SGp5ZFN6RnBiTE9BcDZCMjY3SDQtb3NwMmEwa0pEbnVvVDVrVk10Z2J0ZFlSdXgxVEFfajJzYklndndtS0hwX2tfaWxPandPYkpMMWtvcTJDazhSMy10ZkJtUEJfU0RuWFowR3p2UUR6TlBnWmZKRzAwTjlFZjA2Zw?oc=5",
+      "title": "بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان",
+      "youtube": "",
+      "body": "بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان&nbsp;&nbsp;صحيفة الرياضية",
+      "date": "١٦ تشرين الثاني"
+    },
+    {
+      "id": 1796768070214,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "365Scores",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQVTZjMUZNWmwyOXQ3YkpEcGlBQWxsRVh6aVZENTBwY1daVzBHS1RPZ3k1emhSYnk0b1J6Q05kamtpSzBMYm1LVm1hRThHODlwdEJUV25ucUJWX0l4aDYyTElpUl95V0dLOGlNcGFadzdSVVFhd1FMdzF5YzdxaFNWZm5fMjZhRnBaZm5XWkNOVDVVWm44cmpiTkFqbDljNDhKRkhOSjYtNi1xNXZMMjctbnRXQW5IUmhCR1RTbTFscnBsYzFVTHRsZ09FYk00TEI5elRCbkE1WjhMOVRRR1hKNVozWS13TjJHMFJrQ1FCVWVQUk1ia1BPeVBvakUwczZTaVRPTFM3T19KZTlXTldIOUIwUnZuWkNHdDlILXZUV3RSTXk0R3cwSElGend6QWdvdS1zRnY4MjNIa3FiM0tVV1pSek1uOXNhdWF0aERVRjdzeEd2aVhqMFVR?oc=5",
+      "title": "ما فشل فيه مدرب إسبانيا.. كيف نجح فليك في توظيف بيدري ورودري معًا؟",
+      "youtube": "",
+      "body": "ما فشل فيه مدرب إسبانيا.. كيف نجح فليك في توظيف بيدري ورودري معًا؟&nbsp;&nbsp;365Scores",
+      "date": "٤ كانون الأول"
+    },
+    {
+      "id": 1796768070212,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "العربية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPSWxfd1d1M1h6ejVyTll2eDFqNFlDSDZmLVJrSnFyWjQ3bDAtYmVYVGVzSVZMRTB3cmF1YVJzMWRTUFpHRGYtUUdUY1g0YW4zWDNCay1ldS10SWlCOTdlLW9mV3VkNHhnX1ZRUUwxbFNCN1Vnc0lkRmNvaEJsMWFUSm45YldDbE5HWkF0RzBqR0MtQ1RCa21JbXBFUm5jVzJCYms3UkprVGUyUU42TFpCYWF2SlhsUkhnRzdidFZVNVg5VHdxcWNrZDk5dHg3dXFMZ205NzUtbXRQNkNnbWtuQVpHZnAwdnd6NnBwZlROMThUMjlEbmpaSDdzbWc2MHNOLWRVeDhtVDNpcllUdDdWdi0zR2pOTzJsRWN0aWdaNW5EWjVFOUJVVHhmUy1SV2VKN25JUXJDbFM1QlVIcWF1X0JLOWY1NDFrRXplMXZWcklUX0ZNZ3BNeF9qNnAyemVNM0RjcHh4M3pTY2l2T29jTnFUcEZGQVo5eHl1dDBhUmtnaXlodUpEbmxTZmp1RGhYMDl3bFpMVk5TV04zX1dPQjJhTVRVeE1JNUl2b0lSbG5lb2VLenBudW9GeXdNRXl3RnFnVnNWd1E0QWlPbjBtb0R2RVFhQnRVMlhEdlZjVzRNSTA2Z2g3NWxxR0xLZ3JZcmg4eGNXbDBOVzR6c3BjcERESXpJRXV0WlhKekNhdVltUHdYU1A1bUlGeVF3cnZua09Da3Q4UmJjMmI3bjVaNzdLNW1LLVpWa3fSAb8EQVVfeXFMUEpEUnpHYjhtR1hIUWhzM3FRZjY3a3VsZVBEcFNDOG1iM3JtWURnaTNaY19NT1pkdVJpQUxEWWw3REV0bjFoWTEyQ3ZYa1hrcmxpR0pnOExDVGFrRHhYR2tTMHdLMl9YSG9lSWtWMkItSFR5VmNoU2xHcTVkQlFSbzBCdGNfNzFDX3FFYUFBQ2owTWh1ZmdwNmN6Um1ZejVBS1FPN1dGeUdSWkpSWmZzZENzVGJFbXJ2Nml5eFJ3STdsaGJYRnJjREpWTWQwZDVVS1h2WERROTRQSm83YTQ3ZlJDSXIyZVd3Q1AyWElYMEVERmVqdmdHSVphWXlWMm1CaDJaVHFnTDBFcTFWcS11cjVMVmhQS09PMlJaNjJFSlR6c1RzeWZrTVZCUDlCMjB5cHNtbjJwM3Z0OUJOMHJodzJMMHJLNUl4QnhYb2Y2MU5PcTNiVmhISzhSRHZjTE1RS1hoYzA0OWxkSmtUNUdDaE44TlBPMmRIVFlhZ1hLNGxHZnYxNm5wdkFJa0E2OU5iZ3c0QTZCd05GelZzREhHV19OZEhzdllNVWJSMU4wRGllaDN6MlItbXZRN09fd3VDRWpxbmVCTERqZFZhVXd1M3R6SDhrbEN1MVRtSEl6Q3preFROeFZuV2I0UmRIN1JFZHJMeklCeGI3Vzlield4ZVBHdVAtdkxzcHdCUl95eDhuUDZYUUNIdk1BeGpkNUpQUGNoSXFUWllaZlNxUkJRVW9Dclp3STd6dDE4UkhhM2s?oc=5",
+      "title": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع",
+      "youtube": "",
+      "body": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع&nbsp;&nbsp;العربية",
+      "date": "١٦ تشرين الثاني"
+    },
+    {
+      "id": 1796768070211,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPTTl0cEtqN09EVjJxejFPcmNWRmNfZ2EwdFA3dXdSZWliNE1KbVg1S000elhVNmJnRllBMkFQa0U5dnc4Z0Z1Ymw5cUY5cDFPTnNSUjVWdjhCVVdLMnI5alpueTJPS1VKSWlFNHZ1ZjZOU1hWMmJuVVczd21ma0kwSWdRN1RHR0M2RXVmQ2FMaENNcXQ3UjNtRXhab05Rd3F3R1prTkJZdWdkWDF4WVVjWndnUEtBYzczUmVZYkxwa0RPWHpnY0RMcXp2azVfdkl6ZWxpSDJ5X2dBVG5iaWJmXzVFU1BkNkJVcW1pZ2dGNUVEeEozbFVrQk9ad2N5Z2pPazQ4QmhaeWNjUGZRZWVGSlhGd0pyUVlTdGJyVW4wZVA5R3lfWUxiS2lqOGJET05OenF3NWxvbVdmWExPYTZQZU84WFI0RVJJZVU0SjZ2cFBkamlEZVpOa2J4c3l5eTBUNFJtTlktamxoLTZ6c3p1dHVjWDdFcGRxRGFMSnoyYzQ4Um9FUVJRcG5CYXprNU5lNjhhZ2FkS0s5N0F0VUhkXzh5Mlo3c3pjczFkUXFGS1l5S1Z1LWNsa0dxR1VfeU81Sjc1SU1GLTNJNWVlM05CT0c5bHBPMjBPdU9YcXl4cmRwSjlOS0JpWDltazc0WVUxS3JSMDBpalBMOGlxRzZKdld3?oc=5",
+      "title": "ضربة جديدة للمنتخب الإسباني قبل موقعة إنجلترا",
+      "youtube": "",
+      "body": "ضربة جديدة للمنتخب الإسباني قبل موقعة إنجلترا&nbsp;&nbsp;Kooora",
+      "date": "١٤ تشرين الثاني"
+    },
+    {
+      "id": 1796768070210,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWjd5Wm9VVDV3T3N2ZV8tWHBESE5PMHBzdTFsSDZGbU1TYklicTN6MFNOdzBLU1Z4WnJ1NTY1VkhrZzZJWTU1MTNFbV8xUkt2bFpfeXZLY1FPR2luOExuWElLUWJrSjR2Ukd6ZjVrMlJVMEU3WjNPOVdHSzljYUk0VjEtanZCZFNFVWNTbUo4LUZXV0NJdmxyU3g2VEYtV2pGV3dRX2dIZjFTRXpVd0l5ekdFbFJVRlhJclY0bnBmLU10c09NWVFXTDJSZHk4b3lWT0d6M3ZtRFhfb3BfQWh1cVVPa21YZnZiNXJZWWtlbUQtbXJJQWM0TE1GUHladWpvNGJ2TnVfdEhfckx1SDgta1kwdzNTVG5jNWQ2N25feHVsZ1haTnkwcmZQVnk?oc=5",
+      "title": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
+      "youtube": "",
+      "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
+      "date": "١٢ تشرين الثاني"
+    },
+    {
+      "id": 1796768070209,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "عكاظ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLODAweDNVM2xUWnNHOU1WOENYVk8wZjhJLTVMa3I4MzMzd09pN0doSVk2QW1pemsxNHl0WW1JNHByOENtNkVwVmc1SHU3T19xZGc?oc=5",
+      "title": "يامال يكسر كلمة «دي لا فوينتي»",
+      "youtube": "",
+      "body": "يامال يكسر كلمة «دي لا فوينتي»&nbsp;&nbsp;عكاظ",
+      "date": "٨ تشرين الأول"
+    },
+    {
+      "id": 1796768070208,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الرياضية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQbmhjeHZjYnFueGR5YjJQQ0tPTUI4VjlieWstSGJGRlFTaVZIby1KMm1VRTNjbUZSUGV0cEFmdDJFSUNfUlFsdGU4QnB3ZW5MT0djcTZmamhMRHVRMUNGT0tTS1Nxd0o5Y2pFUVpfSk9qanJKMTVQQWlSakN1NTUxQ1VuMWhEYVVob28wN2FfM056eW9vRFFjMDBnTTNuSm9xOTVRalMtWWp4NngtSFJaUERSQjh1dHQwcDBYZkZuSXpJVE91LXQ1NVZoNzNlMnlRRFhGSHNiWGJZblpGNC1QdHJncV9SNjI3WEVRdUFScDVZRTdVSUNRaTlLZ0ItNnZkU0tGV1BGSXFBVXNkUHE5QzFtSkI3X3ppa29aQlFiWE1tbWhJeWotYkdOdjhWTHdGU0tKSmc5S0FXYVN5cXZfdExBRVF4MEoxS0lEcW1fcnJxWEZ2aFRKbkFYWFJheG5TVzRvYWJPMVVCSy1DOHItSTZfckQ2aURYTzlOWi1Ib0NidXVYTjJ4QVZkN2dqVXA5aV9GcVNwZ25BQVkzWGFnNXk2UjFUOHRYZ2xv?oc=5",
+      "title": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل",
+      "youtube": "",
+      "body": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل&nbsp;&nbsp;صحيفة الرياضية",
+      "date": "١٤ تشرين الثاني"
+    },
+    {
+      "id": 1796768070207,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOOHlrcDNsdjlvTFRLREJuV0UzWDN0dHVkaEpGYTJnTkgxTEtlVW1MMS0yU3A5OHdBM0h4Zm5XTzFQQ19yMWlkNjNlVjZoZ0psVW5JU2daZnBjcU9kRkcxRDVqcllMblVfT1R0QllaeS04UTBTejhyVU92YmtFNGY3b0pKZ0hhQTA4M3FvWDlDX28weXY5X1I0d21JWGJnTHJESXlIcm9TLTdaeFJuRXBERWZJd2Rvc3UzaTJLckM5U0VKR3hQLTVVM1lpbWZsSXN3dmhxcWdVNE90QTQtX3FjMVNzQUhWYlh1NXdDcmVKWmgxX3BDNWJDSUNUTXd2WlpVQjlNTU9HNEw2cXZXOVZINTlYN2JlZllYLU9iWG1QSGVjcnNYaVJyaXFib0pqVFFBdjEtOXRvb3d5aHBHZ05pQS1fYUhEeFNTY0VpbFk2bUQ4M3kycl9mV1RWWGUyTGFLcnM1bGVFcDIxbF84V0R5Y1VhcXpsMzdrNmNDY3Y2cGRsR0NOOFFESEpzR3RfeHFqZHJaZ0doUUMxY0s3bGV0d001bVRjME9tRnlKZG9KZU1xVmpDRVhkbVdGZDZER3ZReEp2dS05aHpHaXUyX01IdnpJQkwwOHVvenlvNHJJTWdZZzBOMjN2TFRtMmtmb2d2MnpSM3o3a0dnemlsWnF4SlR1QTljOUtYcS1veEQ0MERlR0xFeGJNdlp2alFQa0M5QVFCcHJPcXRRQlV4V0syakFrcTVZTUQ0Uk9zbmNVZDE3dVVuTzR5aTh5MW1xb2kzbk51UXg0X2I5M3htSl9lTzlpTEZGcXp1QktjTjNUOWY1MGdpQXFoc2R0YjJJVWpzMzM3SldsdDJ3NzdoR01xM2tlX2pfSXRuZ3VtY2hrMnhJMVMtbVVZY0FYdnM?oc=5",
+      "title": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم",
+      "youtube": "",
+      "body": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٧ كانون الأول"
+    }
+  ]
 }
