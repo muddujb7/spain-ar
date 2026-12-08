@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T22:14:31.931Z",
-  "ticker": "أزمة رونالدو أمام مدرب إسبانيا.. دي لا فوينتي يجيب بحذر • تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين • بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان",
+  "updatedAt": "2026-12-08T23:26:46.075Z",
+  "ticker": "دي لا فوينتي يخلف وعده للامين يامال.. ويغضب برشلونة • أزمة رونالدو أمام مدرب إسبانيا.. دي لا فوينتي يجيب بحذر • تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -218,24 +218,24 @@
       "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
     },
     {
-      "id": "p209581",
+      "id": "p166396",
       "num": 6,
-      "name": "Mikel Merino",
+      "name": "Alejandro Grimaldo",
       "enName": "Mikel Merino",
-      "pos": "وسط",
+      "pos": "مدافع",
       "club": "منتخب إسبانيا",
       "photo": "",
-      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
     },
     {
-      "id": "p214596",
+      "id": "p268533",
       "num": 8,
-      "name": "Fabián Ruiz",
+      "name": "Pedro Porro",
       "enName": "Fabián Ruiz",
-      "pos": "وسط",
+      "pos": "مدافع",
       "club": "منتخب إسبانيا",
       "photo": "",
-      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
     },
     {
       "id": "p242008",
@@ -278,9 +278,9 @@
       "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
     },
     {
-      "id": "p297373",
+      "id": "p242008",
       "num": 15,
-      "name": "Álex Baena",
+      "name": "Marc Roca",
       "enName": "Álex Baena",
       "pos": "وسط",
       "club": "منتخب إسبانيا",
@@ -288,9 +288,9 @@
       "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
     },
     {
-      "id": "p336634",
+      "id": "p250465",
       "num": 20,
-      "name": "Pablo Barrios",
+      "name": "Pedri",
       "enName": "Pablo Barrios",
       "pos": "وسط",
       "club": "منتخب إسبانيا",
@@ -308,34 +308,34 @@
       "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
     },
     {
-      "id": "p229018",
+      "id": "p354334",
       "num": 21,
-      "name": "Mikel Oyarzabal",
+      "name": "Fermín López",
       "enName": "Mikel Oyarzabal",
-      "pos": "مهاجم",
+      "pos": "وسط",
       "club": "منتخب إسبانيا",
       "photo": "",
-      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (وسط)."
     },
     {
-      "id": "p260740",
+      "id": "p222375",
       "num": 23,
-      "name": "Jorge de Frutos",
+      "name": "Unai Simón",
       "enName": "Jorge de Frutos",
-      "pos": "مهاجم",
+      "pos": "حارس مرمى",
       "club": "منتخب إسبانيا",
       "photo": "",
-      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (حارس مرمى)."
     },
     {
-      "id": "p265869",
+      "id": "p259910",
       "num": 24,
-      "name": "Ferran Torres",
+      "name": "Marc Cucurella",
       "enName": "Ferran Torres",
-      "pos": "مهاجم",
+      "pos": "مدافع",
       "club": "منتخب إسبانيا",
       "photo": "",
-      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مهاجم)."
+      "bio": "لاعب دولي ضمن القائمة الرسمية المستدعاة لمنتخب إسبانيا الأول (مدافع)."
     },
     {
       "id": "p312146",
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1796772404247,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "العربية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNbEVET2VodVMtcjdJVjQzV0l6MW9qdENMMy1oLU44aHA1VXR0d3dZU1JoLXU0MWtrX1dvR1R3dVNBLWR5NEo0QjQxT011OWNjZWloMExkUUNOcjh1VnRaMWVvQlhGYmhtZjhKMmNXMDdtNzZVRXNNdHVuaHdOc2lKWmRMQ2haUnpyaWFOaFRhQzhpeXl1TXp1SDBlb3hoOVN0TVFMWmx6RHRBNVBLbTVoLVpKUGhuQmp1TUt6YlpTRVpsU1AtMjJoOTBCcHV6Nkh1aEpvWk1SWkJZbFgtd1dIaDNiZXRFQ2FiTTlsR2tJeTZwck12MmVKcERxY082XzVTZ0Y5SHBtcUxWNF9EQnFhVmZSdjEzLVJ0Mm9lVmxEWmRDWlFlNVAzbktQd0ozb05OQ3owaFVaQ2x5VlpIWjd3NnFFNnlNTlluX2dFNS1yWVlqaFB0NFBudXFwWGhERGhEWjhhZHNrTkVlSi14YU1acEF2SEhIM1VaRG1yWnZEdUIyTDduVjdWejdqek9jempjcms5TzlybTZPZU1qMmpuektsZGpLREhm0gGuA0FVX3lxTFAtc2djRUd5SnkyZ2F4SnRQUEZRZWdfZnJNZDhNTG9uTm5XUVVDekh2YVJhY0oyYVV2dGdOMDRzVGlkVEhhLU1jQUxQYjdUbW9MbG1wblR3TjhLSmFLX0dtaVNvMVpPTFY4Q0xEUmhocEI0cXlfWEFJemtYWFVIb19CTHRkMjF3WEkyQTEtempIUFhrTHVXek1uUlRzWnVsNlB4TmV6ZUNFdUxyNVhrVHVTQm9KekxoYzNpbmVXQWtGc3BiMUQwcFpTSWtQUk1ncFZHTEl5WEFJWHlpaUkzOTdmT3NxT1VEQlhUamNVeVNRbmhRc2Jha3JZT0xldVRaVjF4aWNUNEtUd2c2SUJaanZaYmFBaVZ3c29DalFMVm9Vek1nU1pRbU5FNWp3MXdOZWp5ekJzZnI4WUtWWEVmS0swZkx0eWoyQVZ3cllWWGhGYVJKbHdzaVIzbHRZVWRlZU1vQ3c4OTdOR1ZXNDZLaXQwcGdUS0gwWk8tRlZJcnpiTVpNVkRIYVlBdmNNclRuX3dqWDRUYXVOR1B5RVQyb3E0WnNuMExyNjVTVzNjOWc?oc=5",
+      "title": "دي لا فوينتي يخلف وعده للامين يامال.. ويغضب برشلونة",
+      "youtube": "",
+      "body": "دي لا فوينتي يخلف وعده للامين يامال.. ويغضب برشلونة&nbsp;&nbsp;العربية",
+      "date": "٨ تشرين الأول"
+    },
     {
       "id": 1796768070217,
       "cat": "أخبار المنتخب",
