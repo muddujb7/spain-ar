@@ -1,0 +1,87 @@
+{
+  "updatedAt": "2026-12-08T16:25:00Z",
+  "ticker": "أبطال العالم 2026 يستعدون لمواجهة فرنسا في ربع نهائي دوري الأمم الأوروبية يومي 25 و28 مارس 2027 • لويس دي لا فوينتي يعتمد القائمة الرسمية بقيادة لامين يامال وبيدري.",
+  "fifaRanking": {
+    "rank": 1,
+    "points": 1892,
+    "updated": "ديسمبر 2026"
+  },
+  "groupStandings": [
+    {
+      "team": "إسبانيا",
+      "played": 6,
+      "pts": 15,
+      "gd": "+10",
+      "isSpain": true
+    },
+    {
+      "team": "إنجلترا",
+      "played": 6,
+      "pts": 12,
+      "gd": "+4",
+      "isSpain": false
+    },
+    {
+      "team": "كرواتيا",
+      "played": 6,
+      "pts": 6,
+      "gd": "-5",
+      "isSpain": false
+    },
+    {
+      "team": "التشيك",
+      "played": 6,
+      "pts": 3,
+      "gd": "-9",
+      "isSpain": false
+    }
+  ],
+  "officialVideos": [
+    {
+      "id": "6GyiIjtktlc",
+      "title": "كواليس تدريبات المنتخب الإسباني في لاس روزاس | SEFUTBOL",
+      "date": "قناة الاتحاد الإسباني"
+    },
+    {
+      "id": "ygvGkXt7qFw",
+      "title": "شغف الجماهير وأبطال العالم مع المنتخب الإسباني | SEFUTBOL",
+      "date": "قناة الاتحاد الإسباني"
+    }
+  ],
+  "spanishPress": [
+    {
+      "paper": "Marca",
+      "title": "دي لا فوينتي يجهز خطة ربع نهائي دوري الأمم الأوروبية لمواجهة فرنسا في مارس 2027.",
+      "url": "https://www.marca.com/futbol/seleccion.html"
+    },
+    {
+      "paper": "AS",
+      "title": "لامين يامال وبيدري يواصلان قيادة الجيل الذهبي للمنتخب الإسباني بعد إنجاز مونديال 2026.",
+      "url": "https://as.com/futbol/seleccion/"
+    }
+  ],
+  "autoAbsences": [],
+  "matches": [
+    {
+      "id": "m1",
+      "home": "إسبانيا",
+      "away": "فرنسا",
+      "iso": "2027-03-25T22:45:00+03:00",
+      "status": "upcoming",
+      "scoreHome": 0,
+      "scoreAway": 0,
+      "minute": ""
+    },
+    {
+      "id": "m2",
+      "home": "فرنسا",
+      "away": "إسبانيا",
+      "iso": "2027-03-28T21:45:00+03:00",
+      "status": "upcoming",
+      "scoreHome": 0,
+      "scoreAway": 0,
+      "minute": ""
+    }
+  ],
+  "news": []
+}

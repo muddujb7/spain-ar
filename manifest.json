@@ -1,0 +1,8 @@
+{
+  "name": "منتخب إسبانيا",
+  "short_name": "منتخب إسبانيا",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#7A0C10",
+  "theme_color": "#AA151B"
+}
