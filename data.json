@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T10:18:54.748Z",
-  "ticker": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
+  "updatedAt": "2026-12-09T12:00:25.582Z",
+  "ticker": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "Dibu Martínez: \"El día antes de la final no podíamos levantar las piernas\"",
+      "url": "https://www.marca.com/futbol/2026/12/09/dibu-martinez-dia-final-podiamos-levantar-piernas.html"
+    },
+    {
+      "paper": "Marca",
       "title": "Pesquer, la zurda que conquistó a Flick: \"Me fijo mucho en Nuno Mendes\"",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/09/pesquer-zurda-conquisto-flick-me-fijo-nuno-mendes.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "Mikel Merino: \"No podía pedirle más a la vida: campeón del mundo y con mi hijo en brazos\"",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/08/mikel-merino-podia-pedirle-vida-campeon-mundo-mi-hijo-brazos.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "Trujillano, el revulsivo de lujo de España: \"¿Nervios? Sabía que lo metía\"",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/08/trujillano-revulsivo-lujo-espana-nervios-sabia-metia.html"
     },
     {
       "paper": "AS",
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1796817624988,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOSTBuV0NleGM5OVhDejdldjdEaTNKYkxwWjU5dm8yTGtwYWI2NHRwUjlIX0N5LU83dG92TzFOcjY4VlNqUlNTZGZHaU8wVUVKQWM3OGJkREVHRUtZSi1EeGdmZ2czYzZoS09yQnhvWWMzSjUzT1RIR1FRaGJ2YTc1cTB3dUV0S3BlVmVtN0tTSXhFeEduZzRPLUxSeE4wNlJtQ193VG5TYV85R1N6MXAycXA2NEp3SmNRZXU0T3JFZDRIazd2bERLTVJCbDZrZlRsSG1mMXRiUWdGY0NDbFJTQWN0YXZxWDJ3NllVXzZ1S3F4bDVsMkQtOGFTeTJTUk14SnB4NE9aTVh2QmpHcC1oSnlaanVVUkhVSXhyWWlKRkZMc0VkYzNFVTBIeE12aW0xUHdTelVMc0FuMjVldVVheDc1c0xKS3VQcHpfQmdjbHpSbzVkUVZzRGlJNmx5VUxMMDhSbXdhMDg4N0FfZHZ6Zl9NZU01NkstUDVSZFhZWWlKWGVSaXhVNkY5czRDMlJnc2V2bG85NngxaklDR0lGbTZweDBEMnlwT09ZZ1Joc19xUXdZRFpteEdCemt5V0o0YTlxOE11OVhZUG5jbnAwU0tsYjNxYTFSdGtsR3piS2J4STN5VXo0U2xxbXdDWDJpVENucGpBcjJkWjdESVloZGUtcnl4UEJxRzIyWWMwYXhGalhDTDdWb3NxZGxoaWJEeEhzaHJGREtiYUpWbHppWWlWeXNBMmRpNmJ1Wk1pTFhYckxBcVprSXA1bFM3Z2VMNkVaRC1NYVZBa0pCdGNzMA?oc=5",
+      "title": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
+      "youtube": "",
+      "body": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٩ كانون الأول"
+    },
     {
       "id": 1796796128050,
       "cat": "انتقالات اللاعبين",
