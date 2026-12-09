@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T04:16:54.129Z",
-  "ticker": "دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا",
+  "updatedAt": "2026-12-09T06:02:08.987Z",
+  "ticker": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "Pesquer, la zurda que conquistó a Flick: \"Me fijo mucho en Nuno Mendes\"",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/09/pesquer-zurda-conquisto-flick-me-fijo-nuno-mendes.html"
+    },
+    {
+      "paper": "Marca",
       "title": "Mikel Merino: \"No podía pedirle más a la vida: campeón del mundo y con mi hijo en brazos\"",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/08/mikel-merino-podia-pedirle-vida-campeon-mundo-mi-hijo-brazos.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "Trujillano, el revulsivo de lujo de España: \"¿Nervios? Sabía que lo metía\"",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/08/trujillano-revulsivo-lujo-espana-nervios-sabia-metia.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "El secreto mejor guardado de España ante Argentina: \"Paró uno en juego y cuatro en la tanda de penaltis\"",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/07/secreto-mejor-guardado-espana-argentina-paro-juego-cuatro-tanda-penaltis.html"
     },
     {
       "paper": "AS",
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1796796128050,
+      "cat": "انتقالات اللاعبين",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPWi04RC0wX2d0bXpuaDYyb3BfUFRjWlkzaUh6Tlk1ZmlrTHQ1bHlBdnl4NnVqMzBHUjJySDBwT1BIOU1RQlFZQkN0S1Fyckk4NlBRbm1hMlB6dGZOc0FFQk9BUkw2ZWR1RTJEdXU5X2Vocmxqa3kxTHJ5VldQeVdnNEZESVJqVHBTNGotcEFyWkFEUFgzZzc5NEg5Zi1WSUhwTzkydF9WQ25sMDNHZ0tQUDd6ZlphNjB5RHpkb2JsdmtSTzhpQ2xUQ0VVZm1vMVFqakxtMXZnWHR2dks2NWIzYlVTVGUwS1JkY0pTVWpTRmFyY1hXQktHT2s3U2RSRDZmSGJhVW9QajFLRE12VjdhM1Zkam40bEdsbEd2a0x4bW82d1dVYnlxZGRWN2VoU0VLNEFIYXdhbk51Nl9ZS2s2eTAwUVNIV2pHVXEzVmJMYmpvYW1ibkdQYUpiY0l1THZPTTVpQUxEVU1JSlVaTWF3bVNNY3QwM1ExZTAwWUV1NlhWSWV5bkg2MVJOb0dvR2I4Mnp1Nlh2TDR2d1BWamNON29jemRLLThCeDdGNXNLRkxWcllsRjBBNGlvLUFNcG9PSUxRZ3ZvSDgzQzliUDh0UnNpT212dk1tRmsxa3B4OHhiVUVwWEJ0QmVXb1c5LWIyUDBNUUN5UmNNcldWMVE?oc=5",
+      "title": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة",
+      "youtube": "",
+      "body": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٨ كانون الأول"
+    },
     {
       "id": 1796785000924,
       "cat": "أخبار المنتخب",
