@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T01:51:39.089Z",
-  "ticker": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • دي لا فوينتي يخلف وعده للامين يامال.. ويغضب برشلونة • أزمة رونالدو أمام مدرب إسبانيا.. دي لا فوينتي يجيب بحذر",
+  "updatedAt": "2026-12-09T02:56:41.635Z",
+  "ticker": "دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,32 @@
     }
   ],
   "news": [
+    {
+      "id": 1796785000924,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "مونت كارلو الدولية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPa1lDRjdKcWdTTHVnYWdWaHpFNHJjRmlHQmtQdGhkYTVpcUpja1B6cHJtQWMwY3FCYV9FQzN3Y3JzdFBiZGVXUWY1Q0dkbUZWNnBWSDNGMVN4T01zdjFVaDFnc2FMUFVrLXJaUl83OG1iRndYaVVNaDh0TTY4MlQyNlpxS1JXMXVmZExlUENFYVh4UDZHNXhoenkzR255bVhkYWVqdUtwcGUtNnZQX1AxQ3lXUEEwZUl3SG1wRElhWUxHOWprWkpuLXBHTEpDRGRzSnd0RTJoanRpbjJ1aDY5SUpka0FBY1ROeFc4NlRNUkRXSzJ2TTFVaWwxcUFGM3FCOE9DZDZrREg0RG1rUHE4d1QwejhOeWluSGRrS0FaeENsOTZyLWhUYXpSbGdXdFFoeTlWeTVkbjlJRUVnRDBsbDBRMmJfdncxWXp3dVBuVXhJaG0wUXVydlUzbmdTTjJmYk8wWXQ5YWEzOHA0UlNZM3h0T0p4bUcyYjF5c3dOTl9maXV0YkN6TjdyVXM4b3oya2V6SnZXWWQ1UV9uVDhaU3RXVFRrd1p2TXdxMDlsaVE1QnUxb3h2Q1RjNExZWFQwUlBGYWc3OG1RbXBDR3RKb2pkTkMzbVNKemxQRjEwTTJ4cGxwdTlUdDFuNDFtRWUtVUl6RFlTckJjWUxhOGhPa0ZxVGJiNTdqOXJfVTBURk94eU9TbFZXZXE5V2N4R2ZtWkJVVWpaWVVtRk5kcXBxQlFlREl5OUdJRWx1bmZ1NThRNVNJQWVyeFRkR0psS0NCMl8zaEhxUjNkQ0VFU3lvcWI0bGV0NG9OTVFqTGFjX0FkQ2tMVmxQWDRMQUNhbHJxNVM4VjNSMTJKNXRONmtmd3hYbmkxWWxtZHlMOGhkZ2RkcFZkVkE?oc=5",
+      "title": "دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا",
+      "youtube": "",
+      "body": "دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا&nbsp;&nbsp;مونت كارلو الدولية",
+      "date": "١٦ تشرين الثاني"
+    },
+    {
+      "id": 1796785000915,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswVBVV95cUxQMTRBVjJzN1gycDlQc0ZHczhZNjZrVU5iZVlrRG1SeHM5VnJNV2xDcXplUTNHR2JsT3R0V2FVU252TXh6T1ZndVZqZkMxTFR2aVhqVkdwYjBaZTBXdGxYWms5VC1Oa2thVkh5VjNQRlhWZkh0Ui1Tc3BKLTVkd1lQT2tQYk1BMV9WdDZyNG1WcDlXVVRLcmdrZFRYZk52RDd1dElTRUdnX3FvZGJ0TmR2Z19pY3lvYWZnV29EUHVPcmlUdUE3bFJ6NmFNclNkVDRuR0Z5ckoxQml6UFd2STZ0SG9qN3VsN1JMLXBzSGFTQWtRYi1GVmU5OU9tT09TODBzZWpnalpUSUdUZXJXNEVUT2R0Y3hrc0JHbTBnMVpBa0k5R283Z2c4ODY0TVhua1RRV19yVUtsSDZObHl5UHlrUnI4dWFlQ0FBOEp4R2dlbU12aElYcXZjMEpZUVlSOGVXelEtSVJQWFhyaW9hb3ltc3FwbVBiVjctQTJLTVY1bzJZaTA3a3dRWG9uaHJ3N01YbDFzRlpIQXRMaWVIaXdDSjZyNlpxbUMyX0dpSVczamtGX2dFWDBMVkdDZDdXSE40OHZpcDVJY2lKSHFQdGlwNHdwRWpWS3d3VjlqLTB3Z0d2bGtldGNxczJ6ME5lNmtXNS1NVVVsMUlfZ2UtckFwdEVuYTQyTGUtbXRidGloNF9PUUhWY0tWdmx3eTE0UC1QcC1Eb2dyUnd4Z2FYNnhLdUVCaEpudHRpREZvMGV0Mjh0c0RFYWo0aVIwRE5SODJRc2RtQXBhODJyM1ZnclVYU0VZdjJGenAwU0ZJSWZ0ajRJaWY2MUc4dXkyaERURFg5eWpuSTllYnBSdTdTMHlXaVZrbFZlay10SV8wVWRtS2lTazhjTHNYMEh0ZzhHRDFnNTJn?oc=5",
+      "title": "دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
+      "youtube": "",
+      "body": "دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٨ كانون الأول"
+    },
     {
       "id": 1796775916151,
       "cat": "أخبار المنتخب",
