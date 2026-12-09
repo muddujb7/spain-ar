@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T18:50:07.788Z",
-  "ticker": "دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030 • \"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
+  "updatedAt": "2026-12-09T20:03:07.161Z",
+  "ticker": "المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي • دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030 • \"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1796846586555,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNalRzbF91WVVkbWtrQTYySHhZTU5pN3pHbV9DNG01QURiVm5Sb2JqY0NsMnphRkhsN19CVWdzNG1qLWhLejg4cnc1ZS16aGdvYlB4Y0FWeXRHNUxoang2S2F2b3M0cElJdWpVaGhyczhHaG1PNGdpcC15RDdyNDVNb3VPSnRZbE9vZkRoRVNLSjBxYk5veC1DYTdJRzVETEltS2hqVjRQVlBnNk1NNHY1RDRGRGlkQ1FKRllEdTh5MjhscDhVNGdkbkdMMkhfSjBtRmR0WkFqVzFZUWVNUHdGcVB2bHV4ZGR3MVp5NlN1aVpFWHBNZzl6aXZ3UjlTRTZodWd4TmJRMC15UkZsLXhwWkVwcG5NLURuV09rUGZ2ZUJ2SnpiREdPR01JMA?oc=5",
+      "title": "المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي",
+      "youtube": "",
+      "body": "المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي&nbsp;&nbsp;الجزيرة نت",
+      "date": "٩ كانون الأول"
+    },
     {
       "id": 1796842206229,
       "cat": "أخبار المنتخب",
