@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T17:54:47.484Z",
-  "ticker": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا",
+  "updatedAt": "2026-12-09T18:50:07.788Z",
+  "ticker": "دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030 • \"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,32 @@
     }
   ],
   "news": [
+    {
+      "id": 1796842206229,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "جريدة القدس",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eDhqWWdVRVBqRFFGSGlhdDE3S0JpQW9aNnZ1TDgzSWlLMEFaQjlnVVBTeFRmUnpVUmstNFVGRFJaLVJtQjFMdkRIYldweGZIM2kxVWxneXpuWjhZcGRjQzJlMnhSNE5YdktFRzVnMU4yWjNtdHVheW41ZFJLQ2s?oc=5",
+      "title": "دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030",
+      "youtube": "",
+      "body": "دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030&nbsp;&nbsp;جريدة القدس",
+      "date": "٩ كانون الأول"
+    },
+    {
+      "id": 1796842206227,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1cwX0xkNHRiSUl4aHdGdWF4alhPTWo0T1h2dU9XcEx0Wnl1RHlmLXpKT1B2LXRIeXJTaFlKYkVOcEh6bmdvZGZIbFBMbFBEV014TUhlSzhOTndnNWNHT2RkUTBJbko2ZGxvY0Rua3Yxa0htU3pNczFUa09PRUxiVi1UTkRGV2lKN2lITk9hVTFnb0JWcERFNzBmZTc0dFppbmJteUU2YmRJRnY5b3M4bUNqdXg4YnZKU3lsdGNvSERjam1NUXZCd1RxWlN0OFVYM0NiV3NjUnJ1THV5aF9VZTNUVzBUUktFRGktZWlIU25FSlJaYS1JbWFHejVyeUZPaXYtdnlhbVF2UQ?oc=5",
+      "title": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030",
+      "youtube": "",
+      "body": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030&nbsp;&nbsp;الجزيرة نت",
+      "date": "٩ كانون الأول"
+    },
     {
       "id": 1796817624988,
       "cat": "أخبار المنتخب",
