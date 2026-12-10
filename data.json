@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:44:33.090Z",
+  "updatedAt": "2026-12-10T23:58:51.363Z",
   "ticker": "استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا • 3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك • المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي",
   "fifaRanking": {
     "rank": 1,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "La paradoja de España: \"No preparamos nunca los penaltis\"",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/10/paradoja-espana-preparamos-nunca-penaltis.html"
+    },
+    {
+      "paper": "Marca",
       "title": "El camino de España a la final del Mundial Sub-17: cuadro, partidos ganados y récord goleador",
       "url": "https://www.marca.com/futbol/mundial-sub-17/2026/12/10/camino-espana-final-mundial-sub-17-cuadro-partidos-ganados-record-goleador.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "Cuándo es la final del Mundial sub-17: a qué hora y dónde ver en TV el partido",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/10/final-mundial-sub-17-hora-ver-tv-partido.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "España - Senegal: a qué hora y dónde ver en TV la semifinal del Mundial sub-17 en directo",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/10/espana-senegal-hora-ver-tv-semifinal-mundial-sub-17.html"
     },
     {
       "paper": "AS",
