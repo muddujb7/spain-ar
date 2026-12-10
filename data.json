@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:29:44.821Z",
+  "updatedAt": "2026-12-10T13:06:07.926Z",
   "ticker": "3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك • المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي • دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030",
   "fifaRanking": {
     "rank": 1,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "España - Senegal: a qué hora y dónde ver en TV la semifinal del Mundial sub-17 en directo",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/10/espana-senegal-hora-ver-tv-semifinal-mundial-sub-17.html"
+    },
+    {
+      "paper": "Marca",
       "title": "Julio Alberto presenta el libro que todos los jóvenes (y sus padres) deberían leer",
       "url": "https://www.marca.com/futbol/barcelona/2026/12/10/julio-alberto-presenta-libro-todos-jovenes-padres-deberian-leer.html"
     },
@@ -75,24 +80,19 @@
       "url": "https://www.marca.com/futbol/seleccion/2026/12/10/marco-company-motor-espana-efecto-gueler-mi-familia-me-dice-mantenga-mente-fria.html"
     },
     {
-      "paper": "Marca",
-      "title": "Senegal, la \"familia\" que desafía a España: \"Estamos aquí para ganar\"",
-      "url": "https://www.marca.com/futbol/mundial-sub-17/2026/12/10/senegal-familia-desafia-espana-aqui-ganar.html"
+      "paper": "AS",
+      "title": "España Sub-17 - Senegal Sub-17, en directo: semifinales del Mundial Sub-17, hoy en vivo",
+      "url": "https://as.com/futbol/seleccion/espana-sub-17-senegal-sub-17-en-directo-semifinales-del-mundial-sub-17-hoy-en-vivo-f202612-d/"
     },
     {
       "paper": "AS",
-      "title": "Goleada de los Fernández",
-      "url": "https://as.com/futbol/seleccion/goleada-de-los-fernandez-f202611-n/"
+      "title": "A la Sub-17 le espera un ‘coco’ después del Mundial",
+      "url": "https://as.com/futbol/a-la-sub-17-le-espera-un-coco-despues-del-mundial-f202612-n/"
     },
     {
       "paper": "AS",
-      "title": "De la Fuente: “Los primeros treinta minutos nos han desbordado”",
-      "url": "https://as.com/futbol/seleccion/de-la-fuente-los-primeros-treinta-minutos-nos-han-desbordado-f202611-n/"
-    },
-    {
-      "paper": "AS",
-      "title": "La Rojita también sabe sufrir",
-      "url": "https://as.com/futbol/seleccion/la-rojita-tambien-sabe-sufrir-f202612-n/"
+      "title": "¿Cuál fue la clave de la derrota ante Inglaterra?",
+      "url": "https://as.com/futbol/seleccion/cual-fue-la-clave-de-la-derrota-ante-inglaterra-f202611-n/"
     }
   ],
   "autoAbsences": [],
