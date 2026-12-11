@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:52:44.542Z",
+  "updatedAt": "2026-12-11T14:39:23.481Z",
   "ticker": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني • استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا • 3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "fuVzSjiJkoA",
+      "title": "La locura en el vestuario de la Selección tras lograr el pase a la FINAL del #U17WC | 🔴 SEFUTBOL",
+      "date": "١١ كانون الأول"
+    },
+    {
       "id": "4gcApeol53M",
       "title": "La euforia de la Selección española tras la épica remontada ante Argentina en el #U17WC | 🔴 SEFUTBOL",
       "date": "٨ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "c6vmbb9LhZA",
       "title": "RESUMEN I España 5-2 Venezuela I Partido internacional amistoso | 🔴 SEFUTBOL",
       "date": "٥ كانون الأول"
-    },
-    {
-      "id": "_4Ns5umDzDk",
-      "title": "Sonia Bermúdez y María Méndez I Rueda de prensa oficial I Selección Absoluta Femenina | 🔴 SEFUTBOL",
-      "date": "٤ كانون الأول"
     }
   ],
   "spanishPress": [
