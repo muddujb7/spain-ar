@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T21:56:12.334Z",
-  "ticker": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني • استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا • 3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك",
+  "updatedAt": "2026-12-11T22:57:43.823Z",
+  "ticker": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة • كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني • استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1797029858884,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الرياضية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxON090YWw5RG10QmpxbmY0c05kLVBybGFrZ19OMy1UbjJfbjE2VGV4NXBQT0JWSUtxMDQ4WHlpdThrTjB2ejE4cHpFUWVxRWpvZ0ttb2d4TzhEQ19PN0dxa25lN2ZwRTlsZWs5V0d2dW5DX3hBQ28xQU5mRGxackRBVGoyX1ZQTzI1djlkNVk5SjEyNjFsRU9uZjFOSG5ySTJYUk1uVmJ4N1JLR3Y2cVRyN1ZkYUg1ZkFKTXZtTGU2Ri0yY3Y2TV82azV0NkhWTkJHUjBUY1B0VU5IUFp6Q2M4SVg0QWJKcm5uMEpvVWZuQUlrM0JUT2hhZ1VaaEZidU40OVVBYnlyb0dnT18yaE5JaEhRZlp6bzBLX09YaHU4TVFRRXhPZ2dTaWlaaFI3bVV0cnNLLVliaTlJbzNwUUNCSmMxcHM3eXNwMFBGa2FoazA2cGxjeWVZb1RVVUQ2U2c?oc=5",
+      "title": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
+      "youtube": "",
+      "body": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة&nbsp;&nbsp;صحيفة الرياضية",
+      "date": "٦ تشرين الثاني"
+    },
     {
       "id": 1796980908868,
       "cat": "أخبار المنتخب",
