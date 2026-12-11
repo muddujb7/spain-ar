@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:05:04.444Z",
+  "updatedAt": "2026-12-11T20:44:32.968Z",
   "ticker": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني • استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا • 3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "H17ZEqh8mxw",
+      "title": "Iraia Iturregi: \"Nos vamos a enfrentar a tres estilos de juego diferentes\" | 🔴 SEFUTBOL",
+      "date": "١١ كانون الأول"
+    },
+    {
       "id": "fuVzSjiJkoA",
       "title": "La locura en el vestuario de la Selección tras lograr el pase a la FINAL del #U17WC | 🔴 SEFUTBOL",
       "date": "١١ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "p4PTbbx5BYA",
       "title": "Fe, trabajo, constancia y humildad: los pilares de la vida de Yeremaiah Ramos | 🔴 SEFUTBOL",
-      "date": "٥ كانون الأول"
-    },
-    {
-      "id": "c6vmbb9LhZA",
-      "title": "RESUMEN I España 5-2 Venezuela I Partido internacional amistoso | 🔴 SEFUTBOL",
       "date": "٥ كانون الأول"
     }
   ],
