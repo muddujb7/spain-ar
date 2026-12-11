@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T07:05:26.645Z",
-  "ticker": "استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا • 3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك • المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي",
+  "updatedAt": "2026-12-11T09:21:49.292Z",
+  "ticker": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني • استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا • 3 وجوه جديدة في تشكيلة دي لا فوينتي لمواجهتي إنجلترا والتشيك",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1796980908868,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Real Madrid CF | Web Oficial",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnhzNnIybUJJaUVGRjRnOUhKNkZnVU9WbWtWYVVTWXg0b1NVSFNqeHkzS2JjTGRfVWZib1JEc1Y3NGY2RGhjRGkzT3N0b0RsNVBOaUJJNEMtbmQzWksyRl9YQ0NLR2FaYmFDMjB6UjZQY1RKa1R4MFRZMS1tdnQ1M3BrR3c5ZE1MVjB5by1BNHZSYzI2eUN4bl9PNHVFaU1hYlQwbVl3cE5nNXRQVnhyWUhBbU9GYnhnN1JaNzJLcmZ5b0RRb21SVEtQUnRGRjR2X0FN?oc=5",
+      "title": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني",
+      "youtube": "",
+      "body": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني&nbsp;&nbsp;Real Madrid CF | Web Oficial",
+      "date": "٢ تشرين الأول"
+    },
     {
       "id": 1796942672671,
       "cat": "أخبار المنتخب",
