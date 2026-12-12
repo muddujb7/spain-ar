@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T10:53:05.606Z",
-  "ticker": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال • إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة • كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني",
+  "updatedAt": "2026-12-12T11:57:06.792Z",
+  "ticker": "كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟ • بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال • إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1797076626168,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "365Scores",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNWmE1Qlk0UXhwdGNkYVVLd1l6eUw0QVhrcUZVMElKR3pVM0NBOWN1RWJUenpXdXVSdzVkWjFHTVNYNnVWUktoc211azE1ZHpFci01aXJnZGR0Z2JoYlptOVQySjAtbm5UazdZNmhmUWI0TEl6bDdvWnhtVU96RkQ5bjFSSEhGbFJ4UjZuQmdfakwyUVBlbVhrempaY3lJRVVwSUptdklGMmE2bUl5VWZvR3BDWlpwN2JwaGw2VnF0V21qV0Q2RkZnTzZQRmtWYm9rNTlQQms5cnVVeElhMDZKTWYyY0dpUm51ejhINzFGTXk5cVJSUmNoVHVwX3J1X0p0eDRZSXotUWtWRU1vZDN6ay1pZ3lKOTRHc2c3a3J5Y184OVBSQlVLVGpBMGFtTlplQmpQUVhzdmRSOEt1WDJ6dW92OWVreDVDc21qQ0cxU19UWXVjQnBlNg?oc=5",
+      "title": "كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟",
+      "youtube": "",
+      "body": "كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟&nbsp;&nbsp;365Scores",
+      "date": "١٢ كانون الأول"
+    },
     {
       "id": 1797044433138,
       "cat": "أخبار المنتخب",
