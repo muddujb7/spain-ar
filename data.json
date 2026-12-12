@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:55:19.891Z",
+  "updatedAt": "2026-12-12T17:54:30.634Z",
   "ticker": "\"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم • كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟ • بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "kRFcpQnQte8",
+      "title": "David Cubillo: \"Queremos abrir la puerta de la gloria\" | 🔴 SEFUTBOL",
+      "date": "١٢ كانون الأول"
+    },
+    {
       "id": "H17ZEqh8mxw",
       "title": "Iraia Iturregi: \"Nos vamos a enfrentar a tres estilos de juego diferentes\" | 🔴 SEFUTBOL",
       "date": "١١ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "0kONdy2CVIE",
       "title": "España vs Venezuela I Rueda de prensa pospartido I Selección Absoluta Femenina | 🔴 SEFUTBOL",
-      "date": "٥ كانون الأول"
-    },
-    {
-      "id": "p4PTbbx5BYA",
-      "title": "Fe, trabajo, constancia y humildad: los pilares de la vida de Yeremaiah Ramos | 🔴 SEFUTBOL",
       "date": "٥ كانون الأول"
     }
   ],
