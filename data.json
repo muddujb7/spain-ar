@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T01:14:09.128Z",
-  "ticker": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة • كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني • استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا",
+  "updatedAt": "2026-12-12T03:00:34.697Z",
+  "ticker": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال • إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة • كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1797044433138,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Goal.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNV1BsOTBnTGxXbmRVMnV5a3FLVUdpejNSRHhEZWRFUGtDdXhueGZRUGZRLTd0dVBKQTliMHYxdzlYZkYzdkpoVW1oZUNSOGtReUg0alJfSHlGMkUwZXVHWkNlRWtSWVBSaXlxeTQ4cmpJOElWc19YaVlJRFJfaWRnNHE2djJ6ZGZlN2tPZ2ZJbG0xQkJJT3VZX2NndUtscldYaG1yOFFTcElQWlVuQ0tRVHE3Wjdwc1NzaUl6VHBrNmFTaUM1VFJkd3YxUmlXdjBVMDRnYlBqQlBGZjM1bEJYb3dMbk5INEhYcVc3RE43aHpMUzdOWHJEcVY2RThmU2tNT19OV1A4VDctMEdNeVE1WEwyRmNvSWd5VnZDOHVtMVU0c2xXTkxyWU1HcXAyamFKa2RKMGVUNlloZ1JuVkpVbTBmeVB0SWVKRDctVU9Ob0NvVE84MEhHRkkxZWFPdEcxcTk0?oc=5",
+      "title": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال",
+      "youtube": "",
+      "body": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال&nbsp;&nbsp;Goal.com",
+      "date": "٩ تشرين الأول"
+    },
     {
       "id": 1797029858884,
       "cat": "أخبار المنتخب",
