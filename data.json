@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:53:41.249Z",
+  "updatedAt": "2026-12-12T20:13:07.225Z",
   "ticker": "\"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم • كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟ • بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "5-qqzVr4u0g",
+      "title": "Un equipo. Un país. Un mismo sueño. Mañana queremos hacer historia | 🔴 SEFUTBOL",
+      "date": "١٢ كانون الأول"
+    },
+    {
       "id": "kRFcpQnQte8",
       "title": "David Cubillo: \"Queremos abrir la puerta de la gloria\" | 🔴 SEFUTBOL",
       "date": "١٢ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "4gcApeol53M",
       "title": "La euforia de la Selección española tras la épica remontada ante Argentina en el #U17WC | 🔴 SEFUTBOL",
       "date": "٨ كانون الأول"
-    },
-    {
-      "id": "0kONdy2CVIE",
-      "title": "España vs Venezuela I Rueda de prensa pospartido I Selección Absoluta Femenina | 🔴 SEFUTBOL",
-      "date": "٥ كانون الأول"
     }
   ],
   "spanishPress": [
