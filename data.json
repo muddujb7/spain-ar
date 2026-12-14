@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T11:45:38.223Z",
-  "ticker": "لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي • \"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم • كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟",
+  "updatedAt": "2026-12-14T13:34:30.218Z",
+  "ticker": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟ • لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي • \"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "El Ayuntamiento de Madrid y la RFEF estudian la nueva ubicación del futuro museo del fútbol",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/14/ayuntamiento-madrid-rfef-estudian-nueva-ubicacion-futuro-museo-futbol.html"
+    },
+    {
+      "paper": "Marca",
       "title": "España cierra un 2026 histórico: cinco títulos y tres coronas mundiales",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/14/espana-cierra-2026-historico-cinco-titulos-tres-coronas-mundiales.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "Ranieri mira al futuro: \"Espero que tengamos la oportunidad de dejar jugar a estos niños con los grandes",
       "url": "https://www.marca.com/futbol/mundial-sub-17/2026/12/13/ranieri-mira-futuro-espero-tengamos-oportunidad-dejar-jugar-ninos-grandes.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "Cubillo: \"Aprender de una derrota no es lo mejor, pero a estas edades hay que pasar por esto\"",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/13/cubillo-aprender-derrota-mejor-edades-hay-pasar-esto.html"
     },
     {
       "paper": "AS",
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1797255268355,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AVBVV95cUxNUUFBWkpCSWltYTliRDg2ZnNpYk43amxlekhtZldwQU9nUjFqV2tuaXFNM21aSzdkODJJS0c3ekw1VEMyYWlLNTEyTDJ5dnBQZDJzYlBWVWhZWV9vRk1EM291RzktS1RTc0Zlbk1GcV9SZ3VrUUZuY2lKQTlUV2lRS051ZFZQVVd4dXlkRzBaWEdsall2bTY0b0E3V0Z2bnNfbGVaMUduamgyVzZxS2dmQVM4ZDQ5cmJ4b2lqa3dwVEVnaG9EUTNKTzluZFhhNXppNENjeFQyZ1FjVWxyaTdOS1F2TEVaQjZXLWV3cEFXOEUzWUFvaDdfdlR2bUVXbnlwY296NlFlV01VVzFWZGJId2ZBeVRaY0pzVWItNXlwU05nenVidVhSaW5sQWZsemhNT2xTd2d0QklLSGhJY2w0UU55VVU2NWhDX3RtelVlZlltUWw5THBtbW5tcTR6am9hMGVRTTlsRkJ1MEE5b0ZYVHNMeGdVbzBqb1Z1d2JmV25wNzZMZkh0Yy1zVGVGOV9OTW5mVVpBNmtjb2NHX3Z6ZDJLa2ItMGk2cXRzT2Y2R05KekNXbXNoS25NLXZGNEk3ekN0Qzd5cEFmN2Nqb0MtbnFHaHZ2YVV0M0xwZHp1VVRjY3RiZ1lUNEpBYnVibWZZcHM5OXlXaHdfYy13Tl9sZUVUOV9ncUV4ZWZNOFBoRGZaWm14RGJkcGtYaDJhVGlRTmhoUFo0bmFqajN1ZW9qMHJIUXVJSWFSX2tlN3NoWUdIT0dLOWJablJXVkREdklfLTBzSUlCYWh2RlF2NWU3eDRXY1VweHNNVElGNHVTQ25DWTZ6bUhFNUNNLTA3eHJ4c2FaQk9xRmN4WmpxVlprR3dROHRTNUJibmpFZE00UWlVSGF1bHdheHpzcVRfMUEwWThEczJMbFFxTnIyMVJVUzR6eTR2aVhZbVRWbjk2UDJzSXBXVFJCbm9XUC04TWZEYWZFSlBzdkF5bElSLVZ6VkFTLXM?oc=5",
+      "title": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟",
+      "youtube": "",
+      "body": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟&nbsp;&nbsp;Kooora",
+      "date": "١٤ كانون الأول"
+    },
     {
       "id": 1797119602206,
       "cat": "أخبار المنتخب",
