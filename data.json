@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T06:09:43.069Z",
-  "ticker": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟ • لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي • \"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم",
+  "updatedAt": "2026-12-15T08:31:16.564Z",
+  "ticker": "إسبانيا تحصد جائزة «آس» الرياضية ودي لا فوينتي يعد بالمزيد • شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟ • لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -66,18 +66,18 @@
   "spanishPress": [
     {
       "paper": "Marca",
-      "title": "Once ideal del Mundial Sub17 2026: Croci, Eloi Gómez, Mbodji...",
-      "url": "https://www.marca.com/futbol/mundial-sub-17/2026/12/14/once-ideal-mundial-sub17-2026-croci-eloi-gomez-mbodji.html"
+      "title": "'Truji', el 'killer' de plata del Atlético... tras un Mundial Sub 17 'de oro'",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/15/truji-killer-plata-atletico-mundial-sub-17-oro.html"
     },
     {
       "paper": "Marca",
-      "title": "El Ayuntamiento de Madrid y la RFEF estudian la nueva ubicación del futuro museo del fútbol",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/14/ayuntamiento-madrid-rfef-estudian-nueva-ubicacion-futuro-museo-futbol.html"
+      "title": "Roberto Gómez: \"Que la final del Mundial se juegue en el Bernabéu es una cuestión de Estado\"",
+      "url": "https://www.marca.com/radio/2026/12/15/roberto-gomez-final-mundial-juegue-bernabeu-cuestion.html"
     },
     {
       "paper": "Marca",
-      "title": "España cierra un 2026 histórico: cinco títulos y tres coronas mundiales",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/14/espana-cierra-2026-historico-cinco-titulos-tres-coronas-mundiales.html"
+      "title": "Lopetegui, con MARCA: \"No me atribuyo el mérito de Rodri, ya era muy bueno\"",
+      "url": "https://www.marca.com/futbol/2026/12/15/lopetegui-marca-me-atribuyo-merito-rodri-bueno.html"
     },
     {
       "paper": "AS",
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1797323474869,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "شبكة تواصل الإخبارية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HeVpnci0tazBxOW5PZ3czcHcwQjFKeVRJUkhPVDBfMjl6cndiZmc2TU9QS1FtQmMtZExDNU14cDJybHhlRkFZdmlscTJmbC1NdXVF?oc=5",
+      "title": "إسبانيا تحصد جائزة «آس» الرياضية ودي لا فوينتي يعد بالمزيد",
+      "youtube": "",
+      "body": "إسبانيا تحصد جائزة «آس» الرياضية ودي لا فوينتي يعد بالمزيد&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "date": "١٥ كانون الأول"
+    },
     {
       "id": 1797255268355,
       "cat": "أخبار المنتخب",
