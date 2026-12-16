@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T23:24:38.263Z",
-  "ticker": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل • \"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال • يامال يكسر كلمة «دي لا فوينتي»",
+  "updatedAt": "2026-12-16T23:56:32.846Z",
+  "ticker": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع • دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل • \"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797465391448,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "العربية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPSWxfd1d1M1h6ejVyTll2eDFqNFlDSDZmLVJrSnFyWjQ3bDAtYmVYVGVzSVZMRTB3cmF1YVJzMWRTUFpHRGYtUUdUY1g0YW4zWDNCay1ldS10SWlCOTdlLW9mV3VkNHhnX1ZRUUwxbFNCN1Vnc0lkRmNvaEJsMWFUSm45YldDbE5HWkF0RzBqR0MtQ1RCa21JbXBFUm5jVzJCYms3UkprVGUyUU42TFpCYWF2SlhsUkhnRzdidFZVNVg5VHdxcWNrZDk5dHg3dXFMZ205NzUtbXRQNkNnbWtuQVpHZnAwdnd6NnBwZlROMThUMjlEbmpaSDdzbWc2MHNOLWRVeDhtVDNpcllUdDdWdi0zR2pOTzJsRWN0aWdaNW5EWjVFOUJVVHhmUy1SV2VKN25JUXJDbFM1QlVIcWF1X0JLOWY1NDFrRXplMXZWcklUX0ZNZ3BNeF9qNnAyemVNM0RjcHh4M3pTY2l2T29jTnFUcEZGQVo5eHl1dDBhUmtnaXlodUpEbmxTZmp1RGhYMDl3bFpMVk5TV04zX1dPQjJhTVRVeE1JNUl2b0lSbG5lb2VLenBudW9GeXdNRXl3RnFnVnNWd1E0QWlPbjBtb0R2RVFhQnRVMlhEdlZjVzRNSTA2Z2g3NWxxR0xLZ3JZcmg4eGNXbDBOVzR6c3BjcERESXpJRXV0WlhKekNhdVltUHdYU1A1bUlGeVF3cnZua09Da3Q4UmJjMmI3bjVaNzdLNW1LLVpWa3fSAb8EQVVfeXFMUEpEUnpHYjhtR1hIUWhzM3FRZjY3a3VsZVBEcFNDOG1iM3JtWURnaTNaY19NT1pkdVJpQUxEWWw3REV0bjFoWTEyQ3ZYa1hrcmxpR0pnOExDVGFrRHhYR2tTMHdLMl9YSG9lSWtWMkItSFR5VmNoU2xHcTVkQlFSbzBCdGNfNzFDX3FFYUFBQ2owTWh1ZmdwNmN6Um1ZejVBS1FPN1dGeUdSWkpSWmZzZENzVGJFbXJ2Nml5eFJ3STdsaGJYRnJjREpWTWQwZDVVS1h2WERROTRQSm83YTQ3ZlJDSXIyZVd3Q1AyWElYMEVERmVqdmdHSVphWXlWMm1CaDJaVHFnTDBFcTFWcS11cjVMVmhQS09PMlJaNjJFSlR6c1RzeWZrTVZCUDlCMjB5cHNtbjJwM3Z0OUJOMHJodzJMMHJLNUl4QnhYb2Y2MU5PcTNiVmhISzhSRHZjTE1RS1hoYzA0OWxkSmtUNUdDaE44TlBPMmRIVFlhZ1hLNGxHZnYxNm5wdkFJa0E2OU5iZ3c0QTZCd05GelZzREhHV19OZEhzdllNVWJSMU4wRGllaDN6MlItbXZRN09fd3VDRWpxbmVCTERqZFZhVXd1M3R6SDhrbEN1MVRtSEl6Q3preFROeFZuV2I0UmRIN1JFZHJMeklCeGI3Vzlield4ZVBHdVAtdkxzcHdCUl95eDhuUDZYUUNIdk1BeGpkNUpQUGNoSXFUWllaZlNxUkJRVW9Dclp3STd6dDE4UkhhM2s?oc=5",
+      "title": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع",
+      "youtube": "",
+      "body": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع&nbsp;&nbsp;العربية",
+      "date": "١٦ تشرين الثاني"
+    },
+    {
       "id": 1797461818011,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان&nbsp;&nbsp;صحيفة الرياضية",
       "date": "١٦ تشرين الثاني"
-    },
-    {
-      "id": 1796768070214,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "365Scores",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQVTZjMUZNWmwyOXQ3YkpEcGlBQWxsRVh6aVZENTBwY1daVzBHS1RPZ3k1emhSYnk0b1J6Q05kamtpSzBMYm1LVm1hRThHODlwdEJUV25ucUJWX0l4aDYyTElpUl95V0dLOGlNcGFadzdSVVFhd1FMdzF5YzdxaFNWZm5fMjZhRnBaZm5XWkNOVDVVWm44cmpiTkFqbDljNDhKRkhOSjYtNi1xNXZMMjctbnRXQW5IUmhCR1RTbTFscnBsYzFVTHRsZ09FYk00TEI5elRCbkE1WjhMOVRRR1hKNVozWS13TjJHMFJrQ1FCVWVQUk1ia1BPeVBvakUwczZTaVRPTFM3T19KZTlXTldIOUIwUnZuWkNHdDlILXZUV3RSTXk0R3cwSElGend6QWdvdS1zRnY4MjNIa3FiM0tVV1pSek1uOXNhdWF0aERVRjdzeEd2aVhqMFVR?oc=5",
-      "title": "ما فشل فيه مدرب إسبانيا.. كيف نجح فليك في توظيف بيدري ورودري معًا؟",
-      "youtube": "",
-      "body": "ما فشل فيه مدرب إسبانيا.. كيف نجح فليك في توظيف بيدري ورودري معًا؟&nbsp;&nbsp;365Scores",
-      "date": "٤ كانون الأول"
     }
   ]
 }
