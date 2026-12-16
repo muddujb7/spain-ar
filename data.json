@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T06:03:40.229Z",
-  "ticker": "كأس العالم 2026 - وثائقي يكشف خطة دي لا فوينتي السرية - قناة ومنصة المشهد • حفل جوائز صحيفة \"آس\" 2026.. تعرف على الفائزين - قناة ومنصة المشهد • إسبانيا تحصد جائزة «آس» الرياضية ودي لا فوينتي يعد بالمزيد",
+  "updatedAt": "2026-12-16T07:31:01.834Z",
+  "ticker": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا • دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026 • كأس العالم 2026 - وثائقي يكشف خطة دي لا فوينتي السرية - قناة ومنصة المشهد",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,32 @@
   ],
   "news": [
     {
+      "id": 1797406260121,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الرياضية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNRDdYX0I5eHB6RUNSQ0xiRWhCSm0xdlJRVkY5Rm9NWUJiTmlwalZOQlVJY1VZaFpuMWN4NnMtM05pZmYzd3ZQbHJia0FlVE9hMURENmRhU0pST2E5bXNvUk8ydmZFZ29UNFJOc25SbjNuc2d5d2htcTFuOG5iMVhDRk5GV3NlRnM3YXA5SVJDd3dEeVZGRzV2MV9kbmlSLVd6ZUMxbkdDWmMyYnJ1S0hzdXRVaGZKcWlqYkI1MlpSWVZHRWhYdWJRRU1wblNUOE5FbHpyWmROZ21OMlNjSkJqclFuR05mX1BNbHpPM1hLMnZBd1FXcHFTMzRmYmZlRi1JWEZ4Q1ktaVNzUGZoZmRnSFB4NF9YSU5LdDR0NkpHbXdIY2w4c3N2ZVhxWUg5RDZ1ZHpsbkFxdXZ1NEtXWS1zRXJoRXJGWXcxOGpuaU04UmZvTTF5NWZHWWpja205MmZob3hiZWhCRGpSc2FlYkhGOVI4LUN4bFZUSTlGQV9rRGxRUzA2emkw?oc=5",
+      "title": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا",
+      "youtube": "",
+      "body": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا&nbsp;&nbsp;صحيفة الرياضية",
+      "date": "١١ تشرين الثاني"
+    },
+    {
+      "id": 1797406260117,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "شبكة تواصل الإخبارية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MNElnRVBuWG9UM29aajcxbEVwUnVNem52SXQzNFlaRnEtNFNQWGNPYUt1WFg4ZkJaZ2h4ZnowRlRqWllzcVhHdWM1Smd6c1pVS0lN?oc=5",
+      "title": "دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026",
+      "youtube": "",
+      "body": "دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "date": "١٦ كانون الأول"
+    },
+    {
       "id": 1797397667312,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -744,32 +770,6 @@
       "youtube": "",
       "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
       "date": "١٢ تشرين الثاني"
-    },
-    {
-      "id": 1796768070209,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "عكاظ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLODAweDNVM2xUWnNHOU1WOENYVk8wZjhJLTVMa3I4MzMzd09pN0doSVk2QW1pemsxNHl0WW1JNHByOENtNkVwVmc1SHU3T19xZGc?oc=5",
-      "title": "يامال يكسر كلمة «دي لا فوينتي»",
-      "youtube": "",
-      "body": "يامال يكسر كلمة «دي لا فوينتي»&nbsp;&nbsp;عكاظ",
-      "date": "٨ تشرين الأول"
-    },
-    {
-      "id": 1796768070208,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQbmhjeHZjYnFueGR5YjJQQ0tPTUI4VjlieWstSGJGRlFTaVZIby1KMm1VRTNjbUZSUGV0cEFmdDJFSUNfUlFsdGU4QnB3ZW5MT0djcTZmamhMRHVRMUNGT0tTS1Nxd0o5Y2pFUVpfSk9qanJKMTVQQWlSakN1NTUxQ1VuMWhEYVVob28wN2FfM056eW9vRFFjMDBnTTNuSm9xOTVRalMtWWp4NngtSFJaUERSQjh1dHQwcDBYZkZuSXpJVE91LXQ1NVZoNzNlMnlRRFhGSHNiWGJZblpGNC1QdHJncV9SNjI3WEVRdUFScDVZRTdVSUNRaTlLZ0ItNnZkU0tGV1BGSXFBVXNkUHE5QzFtSkI3X3ppa29aQlFiWE1tbWhJeWotYkdOdjhWTHdGU0tKSmc5S0FXYVN5cXZfdExBRVF4MEoxS0lEcW1fcnJxWEZ2aFRKbkFYWFJheG5TVzRvYWJPMVVCSy1DOHItSTZfckQ2aURYTzlOWi1Ib0NidXVYTjJ4QVZkN2dqVXA5aV9GcVNwZ25BQVkzWGFnNXk2UjFUOHRYZ2xv?oc=5",
-      "title": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل",
-      "youtube": "",
-      "body": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "١٤ تشرين الثاني"
     }
   ]
 }
