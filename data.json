@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T07:31:01.834Z",
-  "ticker": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا • دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026 • كأس العالم 2026 - وثائقي يكشف خطة دي لا فوينتي السرية - قناة ومنصة المشهد",
+  "updatedAt": "2026-12-16T08:43:49.206Z",
+  "ticker": "يامال يكسر كلمة «دي لا فوينتي» • دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا • دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797410627750,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "عكاظ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLODAweDNVM2xUWnNHOU1WOENYVk8wZjhJLTVMa3I4MzMzd09pN0doSVk2QW1pemsxNHl0WW1JNHByOENtNkVwVmc1SHU3T19xZGc?oc=5",
+      "title": "يامال يكسر كلمة «دي لا فوينتي»",
+      "youtube": "",
+      "body": "يامال يكسر كلمة «دي لا فوينتي»&nbsp;&nbsp;عكاظ",
+      "date": "٨ تشرين الأول"
+    },
+    {
       "id": 1797406260121,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "ضربة جديدة للمنتخب الإسباني قبل موقعة إنجلترا&nbsp;&nbsp;Kooora",
       "date": "١٤ تشرين الثاني"
-    },
-    {
-      "id": 1796768070210,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الجزيرة نت",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWjd5Wm9VVDV3T3N2ZV8tWHBESE5PMHBzdTFsSDZGbU1TYklicTN6MFNOdzBLU1Z4WnJ1NTY1VkhrZzZJWTU1MTNFbV8xUkt2bFpfeXZLY1FPR2luOExuWElLUWJrSjR2Ukd6ZjVrMlJVMEU3WjNPOVdHSzljYUk0VjEtanZCZFNFVWNTbUo4LUZXV0NJdmxyU3g2VEYtV2pGV3dRX2dIZjFTRXpVd0l5ekdFbFJVRlhJclY0bnBmLU10c09NWVFXTDJSZHk4b3lWT0d6M3ZtRFhfb3BfQWh1cVVPa21YZnZiNXJZWWtlbUQtbXJJQWM0TE1GUHladWpvNGJ2TnVfdEhfckx1SDgta1kwdzNTVG5jNWQ2N25feHVsZ1haTnkwcmZQVnk?oc=5",
-      "title": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
-      "youtube": "",
-      "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
-      "date": "١٢ تشرين الثاني"
     }
   ]
 }
