@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T08:43:49.206Z",
-  "ticker": "يامال يكسر كلمة «دي لا فوينتي» • دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا • دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026",
+  "updatedAt": "2026-12-16T09:41:05.114Z",
+  "ticker": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال • يامال يكسر كلمة «دي لا فوينتي» • دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797414064237,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWjd5Wm9VVDV3T3N2ZV8tWHBESE5PMHBzdTFsSDZGbU1TYklicTN6MFNOdzBLU1Z4WnJ1NTY1VkhrZzZJWTU1MTNFbV8xUkt2bFpfeXZLY1FPR2luOExuWElLUWJrSjR2Ukd6ZjVrMlJVMEU3WjNPOVdHSzljYUk0VjEtanZCZFNFVWNTbUo4LUZXV0NJdmxyU3g2VEYtV2pGV3dRX2dIZjFTRXpVd0l5ekdFbFJVRlhJclY0bnBmLU10c09NWVFXTDJSZHk4b3lWT0d6M3ZtRFhfb3BfQWh1cVVPa21YZnZiNXJZWWtlbUQtbXJJQWM0TE1GUHladWpvNGJ2TnVfdEhfckx1SDgta1kwdzNTVG5jNWQ2N25feHVsZ1haTnkwcmZQVnk?oc=5",
+      "title": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
+      "youtube": "",
+      "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
+      "date": "١٢ تشرين الثاني"
+    },
+    {
       "id": 1797410627750,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع&nbsp;&nbsp;العربية",
       "date": "١٦ تشرين الثاني"
-    },
-    {
-      "id": 1796768070211,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPTTl0cEtqN09EVjJxejFPcmNWRmNfZ2EwdFA3dXdSZWliNE1KbVg1S000elhVNmJnRllBMkFQa0U5dnc4Z0Z1Ymw5cUY5cDFPTnNSUjVWdjhCVVdLMnI5alpueTJPS1VKSWlFNHZ1ZjZOU1hWMmJuVVczd21ma0kwSWdRN1RHR0M2RXVmQ2FMaENNcXQ3UjNtRXhab05Rd3F3R1prTkJZdWdkWDF4WVVjWndnUEtBYzczUmVZYkxwa0RPWHpnY0RMcXp2azVfdkl6ZWxpSDJ5X2dBVG5iaWJmXzVFU1BkNkJVcW1pZ2dGNUVEeEozbFVrQk9ad2N5Z2pPazQ4QmhaeWNjUGZRZWVGSlhGd0pyUVlTdGJyVW4wZVA5R3lfWUxiS2lqOGJET05OenF3NWxvbVdmWExPYTZQZU84WFI0RVJJZVU0SjZ2cFBkamlEZVpOa2J4c3l5eTBUNFJtTlktamxoLTZ6c3p1dHVjWDdFcGRxRGFMSnoyYzQ4Um9FUVJRcG5CYXprNU5lNjhhZ2FkS0s5N0F0VUhkXzh5Mlo3c3pjczFkUXFGS1l5S1Z1LWNsa0dxR1VfeU81Sjc1SU1GLTNJNWVlM05CT0c5bHBPMjBPdU9YcXl4cmRwSjlOS0JpWDltazc0WVUxS3JSMDBpalBMOGlxRzZKdld3?oc=5",
-      "title": "ضربة جديدة للمنتخب الإسباني قبل موقعة إنجلترا",
-      "youtube": "",
-      "body": "ضربة جديدة للمنتخب الإسباني قبل موقعة إنجلترا&nbsp;&nbsp;Kooora",
-      "date": "١٤ تشرين الثاني"
     }
   ]
 }
