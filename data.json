@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T02:34:31.729Z",
-  "ticker": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع • دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل • \"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
+  "updatedAt": "2026-12-17T03:29:10.710Z",
+  "ticker": "بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي! • مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع • دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797478149032,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Goal.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQak1UV2wtc0N4bXU2SVcxbE5tNVQ4M3J6cDlaSjFENTJ4TFJZRlBBRUZyWlZBV2t5QWlENlJuSm8zUUptVzhOakpNZERyOWpOYjNoZnE0ZjZmM2VkVFAzaXFOTkVLNWRkb0JhR1hLVXV4U0czQ2pUd0xPSHhaemdVRVhMQWp2SzVPeUZacVJESk5BSkRDU3ZrSGFVZV9qMzVqaWpTc1hTUHIwT0hGT3NxQ2tkV2x4bHRIU18ycjlOcHRfMEF3LS1fNE9sOVVvX3JfZ2c2SnNWT3VfSWJVeHVvX2hKcUV5TkZwOEVfSzB0SEljUzBXeTVhYW4tclZpOFdQbHYwWElRRmZjR0NrdHJHQ182ZzVlNFFaU3M5X2h5LVBiaFhQMTNLZk9ZYVh6NXNTSXM2X2lDSFBSaWxmeVZXdUx1clAzTUVxSG1tbHhLWGQweUExZDR2WGttOUt0N2NhNEgyY0NRRUxLWllaeU9UQzFVZndMNjdJWElVaFFsTVRsQ25aZXF6cWVUYTh0WGtPTkxzb1BaSzJSSHViXzEwc1VtVmh0TFRuTVRsY0w1N1FxOWZMM2NTSWRKQnRqZXctSTRjWHBZc0RSM1RjTHdONVF6Uk0wNmFPOEQ4VGtoN3dyU1VEUGhYMzRMTmpKSllQd3QtVnB2WFB5WVBQLTJmMHJ6cF9pQUxoUWoyVmdwSTd1b1U0azFpVVE2RUVGRlI0eEhjWE5DWUd1Mms0bnMxcnYtZ09zYVB5bXJEbGJ5ZTlxb2pSdHEtNTVvSWktR2prWEN1a1JNQQ?oc=5",
+      "title": "بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي!",
+      "youtube": "",
+      "body": "بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي!&nbsp;&nbsp;Goal.com",
+      "date": "١٢ كانون الأول"
+    },
+    {
       "id": 1797465391448,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين&nbsp;&nbsp;Kooora",
       "date": "٢٤ تشرين الأول"
-    },
-    {
-      "id": 1796768070215,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQS1BBc0RqNlFBcUhSWEJIUFZwUUpMSjNfMThyU1hJY2Q0WFY3cUVQdC1LVDdSNW9QX0tnbUdaT3RCdWVvTUhnRTl2TlpubjZHeHJWM0pZUWxfTHoxSFBsVjlfQ2dXekdhenNxTTJ2cjduWmE0Tmt1UGx2bF9VUzRacDlLLVRpUUl4THFOLU9NYjNPV0p3VElTYnQ5MkdLZlVlTVZGMjB0S2FQcUU4LU5ZaWFuZFZxZTNabmFLWUY3QXFsY0FqQzNjMF9oblFkTlF5YVpzbktCMmhwWUFlbTlYQlV0RjU5Q1NKVF9IOVlhUV9wRF9wRkplMTRia2p1Tlo4cTRuc2wwR2E5SGp5ZFN6RnBiTE9BcDZCMjY3SDQtb3NwMmEwa0pEbnVvVDVrVk10Z2J0ZFlSdXgxVEFfajJzYklndndtS0hwX2tfaWxPandPYkpMMWtvcTJDazhSMy10ZkJtUEJfU0RuWFowR3p2UUR6TlBnWmZKRzAwTjlFZjA2Zw?oc=5",
-      "title": "بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان",
-      "youtube": "",
-      "body": "بعد الخسارة الأولى.. دي لا فوينتي يطمئن الإسبان&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "١٦ تشرين الثاني"
     }
   ]
 }
