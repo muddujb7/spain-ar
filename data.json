@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T19:32:47.546Z",
-  "ticker": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين • فابيان رويز.. الجندي المجهول الذي يحقق بطولة كل 75 يومًا • بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي!",
+  "updatedAt": "2026-12-17T20:25:18.065Z",
+  "ticker": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم • دي لا فوينتي: إسبانيا لا تريد التوقف! • تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,32 @@
   ],
   "news": [
     {
+      "id": 1797539116757,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOOHlrcDNsdjlvTFRLREJuV0UzWDN0dHVkaEpGYTJnTkgxTEtlVW1MMS0yU3A5OHdBM0h4Zm5XTzFQQ19yMWlkNjNlVjZoZ0psVW5JU2daZnBjcU9kRkcxRDVqcllMblVfT1R0QllaeS04UTBTejhyVU92YmtFNGY3b0pKZ0hhQTA4M3FvWDlDX28weXY5X1I0d21JWGJnTHJESXlIcm9TLTdaeFJuRXBERWZJd2Rvc3UzaTJLckM5U0VKR3hQLTVVM1lpbWZsSXN3dmhxcWdVNE90QTQtX3FjMVNzQUhWYlh1NXdDcmVKWmgxX3BDNWJDSUNUTXd2WlpVQjlNTU9HNEw2cXZXOVZINTlYN2JlZllYLU9iWG1QSGVjcnNYaVJyaXFib0pqVFFBdjEtOXRvb3d5aHBHZ05pQS1fYUhEeFNTY0VpbFk2bUQ4M3kycl9mV1RWWGUyTGFLcnM1bGVFcDIxbF84V0R5Y1VhcXpsMzdrNmNDY3Y2cGRsR0NOOFFESEpzR3RfeHFqZHJaZ0doUUMxY0s3bGV0d001bVRjME9tRnlKZG9KZU1xVmpDRVhkbVdGZDZER3ZReEp2dS05aHpHaXUyX01IdnpJQkwwOHVvenlvNHJJTWdZZzBOMjN2TFRtMmtmb2d2MnpSM3o3a0dnemlsWnF4SlR1QTljOUtYcS1veEQ0MERlR0xFeGJNdlp2alFQa0M5QVFCcHJPcXRRQlV4V0syakFrcTVZTUQ0Uk9zbmNVZDE3dVVuTzR5aTh5MW1xb2kzbk51UXg0X2I5M3htSl9lTzlpTEZGcXp1QktjTjNUOWY1MGdpQXFoc2R0YjJJVWpzMzM3SldsdDJ3NzdoR01xM2tlX2pfSXRuZ3VtY2hrMnhJMVMtbVVZY0FYdnM?oc=5",
+      "title": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم",
+      "youtube": "",
+      "body": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
+      "date": "١٧ كانون الأول"
+    },
+    {
+      "id": 1797539116755,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixANBVV95cUxQMmxaTHh3Mi1aUjBDZUg4a1FGY1ZCZ1FRTXBLeFRyZVdNTG8tN2FoU2k1cGE2bDlXUmNJdXRJR3loOWxfVVhKTmFibi1YR2lGaS1IRmowM29fYlRXQnliQVZRZkpKNjdkQTFiVWF1dmNsZkI3NnhDRUlsYjFNWnEwTWRGSzRsQkhBUDFuNi1WV1pyU0pqUFBBcUt4ZWtIalFSWVgxLVpHamtwZkhtQ3lVb21VRzVFSFdUeHQ2cnU3b2NOckhYNzl6d2F3eGtCaEpnUmlkNDRSeVNSR2xvRW5XNFFrZktqQXFOUHNNX0p5VTI1Y2FtVngxWlQwVFJyd0tRVzVSa2FSSWZaMUZZRmJDd1A3MmItYVlKd2E4ZWVVTjF6N1huUWwxWGszclAzLTR2Uk9JeXZiTExPNWRfMU9IVlMxSlFrZ29KT1NRNzRkeENUS3h6SFdHTkIyaVd5T0JJUmpQSXVqTnQ2TVdfdlBEQUdhLTRxZWt0VXk3ZWM1QWVleU5kNk52SU8yZnhaRE0yZVFxUXFYcVBlOWVoNkc0NVZUNFpOa2pTdnB2QzEwWTFEeEsxMXVwQUI0cE5yOG5uaW9sSQ?oc=5",
+      "title": "دي لا فوينتي: إسبانيا لا تريد التوقف!",
+      "youtube": "",
+      "body": "دي لا فوينتي: إسبانيا لا تريد التوقف!&nbsp;&nbsp;الشرق الأوسط",
+      "date": "١٧ كانون الأول"
+    },
+    {
       "id": 1797532397944,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -744,32 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
       "date": "٨ كانون الأول"
-    },
-    {
-      "id": 1796775916151,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "العربية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTzdxY3pobzhTd0MyVVh4d3VDZDNySjg0V2lFOVZJLV9jQkNWX2tyZDRnamFBNEZXRGl4d1lXMWE2UUhrWEZUUjZINlJ3YVB1MzlkRXRTeVdNa1hOdmt1dXhJM3NseTlJYWdka0EtV0IyVzRqNlVCMjJYWm1YSU9vVTNXUmlvVC1nb0xRLTU5aXMwZElCQi02aWRfNGRjdkJHUmhxWE9Ha0ZlNUxwcHBNZXlvOHJDRGVkVVFDVTE3cDFSWFRpYUZMVl9WUmg0ZnpzS2ZycmtZQUlCb3ZmdEFtNDNSVTQwVFlVejlLS3BCR0NrbEoxVzNyMzRMRzFZYXNBZGJ1TDRKXzJEbEtKRldzRWVUcThFWWwtLUxHTlpVb2xjRndPTmdwaU9abXJkeDNpNzVtOVh3ZjJiQ19wbW1UVDREWWthVHd4VEhacEo3dHp4U3c2OVJjS1RZUk43QkswZEZGNGNPSk5zbXV6NWdiLUd5OXZRZ1ZjZUF0N0tkRmdHMjJUUGhGaFVvc1U4Y1JwQTBVREE5RnFqX1c5aUpyUmY4R0JKeDctZXlBRkFwRUViT2VqRkFVc2VXcHhOMDl6dnV5QUxTZ3NOd9IBzwNBVV95cUxQWHF0NkhvVkt6dFppLXpMTHFOVkNZdVpzd0MtTzhWRnFnV2NkTURWRTRsRFh1b3l6cWVLM3dXNWdxb1MzTlN0QVY4M1BuNE82REw3Z2twUHFxUkUzUzRldTc3V2o2dmk4Y3lyMEt5cU1pTXhkMkVGYVJNby1hb0lHbWlZUDl6QVNPeEVBdXVocl9tWk1ZSllwUjlmOXFwRmkxWjN4ODNGa1p2RVFKeENCR1Zncm1ZSkpSZzM0aVQwTmlEY3lBRGsyN2hOeDdycjRzVUxlbm1pZE1GWjRSLXRtZFlWODJFN3M2bVRKM00wcUdDeWFmTEN1V0tibmpPUWpHUHBXejAyUGp6cGdmNjZfbTdHTHVTMVVROVBEYVhMNGFCckFLYi1YVUFDc2p4UjduMzBGc0VhaXlwTFJkYmYwRjBhaHYxTUEzSlJ5VDBsNDBnTXVreFpXcEdYaFpZSE9wSnREc3pvMENKeVVIZy01ZV8wWnNGN1J2d3NjemsxRTlxSUJuSWdMcVdLV2haX0pJZXV5bzFPTFVEM3dEOEZ1SEQxSkg1c1dpSkdxMW13cmZ3NXU0LTlNaE9UUTdFangzQ3dienl6Q1p2LXliUmI0?oc=5",
-      "title": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا",
-      "youtube": "",
-      "body": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا&nbsp;&nbsp;العربية",
-      "date": "٦ تشرين الثاني"
-    },
-    {
-      "id": 1796772404247,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "العربية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNbEVET2VodVMtcjdJVjQzV0l6MW9qdENMMy1oLU44aHA1VXR0d3dZU1JoLXU0MWtrX1dvR1R3dVNBLWR5NEo0QjQxT011OWNjZWloMExkUUNOcjh1VnRaMWVvQlhGYmhtZjhKMmNXMDdtNzZVRXNNdHVuaHdOc2lKWmRMQ2haUnpyaWFOaFRhQzhpeXl1TXp1SDBlb3hoOVN0TVFMWmx6RHRBNVBLbTVoLVpKUGhuQmp1TUt6YlpTRVpsU1AtMjJoOTBCcHV6Nkh1aEpvWk1SWkJZbFgtd1dIaDNiZXRFQ2FiTTlsR2tJeTZwck12MmVKcERxY082XzVTZ0Y5SHBtcUxWNF9EQnFhVmZSdjEzLVJ0Mm9lVmxEWmRDWlFlNVAzbktQd0ozb05OQ3owaFVaQ2x5VlpIWjd3NnFFNnlNTlluX2dFNS1yWVlqaFB0NFBudXFwWGhERGhEWjhhZHNrTkVlSi14YU1acEF2SEhIM1VaRG1yWnZEdUIyTDduVjdWejdqek9jempjcms5TzlybTZPZU1qMmpuektsZGpLREhm0gGuA0FVX3lxTFAtc2djRUd5SnkyZ2F4SnRQUEZRZWdfZnJNZDhNTG9uTm5XUVVDekh2YVJhY0oyYVV2dGdOMDRzVGlkVEhhLU1jQUxQYjdUbW9MbG1wblR3TjhLSmFLX0dtaVNvMVpPTFY4Q0xEUmhocEI0cXlfWEFJemtYWFVIb19CTHRkMjF3WEkyQTEtempIUFhrTHVXek1uUlRzWnVsNlB4TmV6ZUNFdUxyNVhrVHVTQm9KekxoYzNpbmVXQWtGc3BiMUQwcFpTSWtQUk1ncFZHTEl5WEFJWHlpaUkzOTdmT3NxT1VEQlhUamNVeVNRbmhRc2Jha3JZT0xldVRaVjF4aWNUNEtUd2c2SUJaanZaYmFBaVZ3c29DalFMVm9Vek1nU1pRbU5FNWp3MXdOZWp5ekJzZnI4WUtWWEVmS0swZkx0eWoyQVZ3cllWWGhGYVJKbHdzaVIzbHRZVWRlZU1vQ3c4OTdOR1ZXNDZLaXQwcGdUS0gwWk8tRlZJcnpiTVpNVkRIYVlBdmNNclRuX3dqWDRUYXVOR1B5RVQyb3E0WnNuMExyNjVTVzNjOWc?oc=5",
-      "title": "دي لا فوينتي يخلف وعده للامين يامال.. ويغضب برشلونة",
-      "youtube": "",
-      "body": "دي لا فوينتي يخلف وعده للامين يامال.. ويغضب برشلونة&nbsp;&nbsp;العربية",
-      "date": "٨ تشرين الأول"
     }
   ]
 }
