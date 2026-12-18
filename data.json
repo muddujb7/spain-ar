@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T21:00:01.216Z",
-  "ticker": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دي لا فوينتي: مفتاح النجاح تمثل في تحويل إسبانيا إلى «أفضل فريق في العالم» • دي لافوينتي يستبعد ثلاثي إسبانيا قبل مواجهة التشيك.. ويختار خليفة أولمو",
+  "updatedAt": "2026-12-18T21:30:22.239Z",
+  "ticker": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030 • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دي لا فوينتي: مفتاح النجاح تمثل في تحويل إسبانيا إلى «أفضل فريق في العالم»",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797629421455,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSXBGVmRqS21ZbVZkVlQ4WmR0YXBoMm54UFMxTXZKSU5tU1JMZHMyZS1DQU01N08zZy1xdDBaNmFwTDJIRjdlYk5Sa3FFMURVaUdrNGVOdjBwdDh1TGhZMVF3NzYzU0RHLS1IVWp1NlQ1TnBfeW1pbzRDNHZ6dzRrVXh2NTUzQndvUENuY0VhcG1Hc3F0S0k0LW4zRXhQUlRIZ2RXNUxOZE1lcUNiaFpsSDBjLXpjM3dEb29oWnh5TTMzbmtZRkhTUjBrdkt1RmNNQUZ0alR3U1VUVG44RjRqN0NQXzltZWpsYjVId1M0TVFHRWNOSWJpRm9ETE5ZMzZBak9JQTJKQWppYUkwLTg4Qg?oc=5",
+      "title": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030",
+      "youtube": "",
+      "body": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030&nbsp;&nbsp;الجزيرة نت",
+      "date": "٩ كانون الأول"
+    },
+    {
       "id": 1797627599316,
       "cat": "انتقالات اللاعبين",
       "status": "published",
@@ -756,19 +769,6 @@
       "title": "المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي",
       "youtube": "",
       "body": "المحكمة العليا الإسبانية تؤيد براءة داني ألفيس بقضية اعتداء جنسي&nbsp;&nbsp;الجزيرة نت",
-      "date": "٩ كانون الأول"
-    },
-    {
-      "id": 1796842206229,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "جريدة القدس",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eDhqWWdVRVBqRFFGSGlhdDE3S0JpQW9aNnZ1TDgzSWlLMEFaQjlnVVBTeFRmUnpVUmstNFVGRFJaLVJtQjFMdkRIYldweGZIM2kxVWxneXpuWjhZcGRjQzJlMnhSNE5YdktFRzVnMU4yWjNtdHVheW41ZFJLQ2s?oc=5",
-      "title": "دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030",
-      "youtube": "",
-      "body": "دي لا فوينتي يجدد تمسكه باستضافة إسبانيا لنهائي مونديال 2030&nbsp;&nbsp;جريدة القدس",
       "date": "٩ كانون الأول"
     }
   ]
