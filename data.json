@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T06:09:58.710Z",
-  "ticker": "إسبانيا تُمدد عقد دي لا فوينتي حتى 2032 بعد فوزه بـ«كأس العالم» • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم",
+  "updatedAt": "2026-12-18T07:35:47.346Z",
+  "ticker": "دي لافوينتي يستبعد ثلاثي إسبانيا قبل مواجهة التشيك.. ويختار خليفة أولمو • إسبانيا تُمدد عقد دي لا فوينتي حتى 2032 بعد فوزه بـ«كأس العالم» • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797579346535,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPbTVvQUtzMlctMkEzZUlvUHF0NWZvajN4M0VyU3V0OWRjYjFSb2VOMDhhemp2LWNKQmVzUktaQmxSUnIwSDF5MnQyN0MtdGtiN2VrNmN2V3liTk04QUFDZVRFN1M4dnU5M0lfQ3hGUkxrOWpUaTQySkFSNGNyTWxsYk80U1FqWnlDT0dONmo0eE9wSm91cXE1akhXb2Rha3J5VjZ5U09UaUVTZnhBcm5JMGNkMHJnaHN4MnpVUHdPSzQ5c2JSSXhQM1REUWk0SFZyekxYSkJfUkQ4RHRMZC12RVRkZERTQ2hiTVdzbXBUQXpXUUJWTzJ0WVZNMjVmekViUVZWNzBDLV9oc01SVE4wMUpPZU16RlZxZDk5MUVwSEJ3aFY3TVYwRXJVWS1qZ3dyUkZ2Ujc5ek1kb0w2QV9jTFFySFJ5bjdBRUdWVTlNMnJxM210MEdxRVVNaUw5THJyRXVnV2RwTEJ2Z0tyaGRwWk4zY2czQ3J0aGtnTmNlaU42RFNSdWRqUmx3QW5FSUxZN2hNM1lKM0F3T20xWVA4eGlsalNpN3RxVlBIUTllbFZuQVlZLVRZRjNrV0t6dnpmSDYzbzV1RVVxaEtGOElQT3hVZTNzckwyVUc1UTZ2Y1d6emNPbGh5YVNKelpKMWk0U2tkbDFheDNoNE9fNHV0NmJOeVQ4TmVLUFV6V3lURmxwWG80VlFGWXo1ZUJuVF9icFF5c2doeUJZeDFLYnZkbEM5TWRFcmdMam1GbkFPd0g5NktmWXVyVzlvT2hadWNiZTRaZWF4RHV4bC1EOVNPb3pRRmY5dHZSdGhYN1o0ZFNSX3l4MEtuMXozbGtHMVZxV2dKTEdfMVRDTGEyYTNoamswZXRndWJNZ0Jha3lvT3UtVl9FQkpmbw?oc=5",
+      "title": "دي لافوينتي يستبعد ثلاثي إسبانيا قبل مواجهة التشيك.. ويختار خليفة أولمو",
+      "youtube": "",
+      "body": "دي لافوينتي يستبعد ثلاثي إسبانيا قبل مواجهة التشيك.. ويختار خليفة أولمو&nbsp;&nbsp;Kooora",
+      "date": "١٢ تشرين الثاني"
+    },
+    {
       "id": 1797558207526,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا&nbsp;&nbsp;الشرق الأوسط",
       "date": "٩ كانون الأول"
-    },
-    {
-      "id": 1796796128050,
-      "cat": "انتقالات اللاعبين",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الشرق الأوسط",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPWi04RC0wX2d0bXpuaDYyb3BfUFRjWlkzaUh6Tlk1ZmlrTHQ1bHlBdnl4NnVqMzBHUjJySDBwT1BIOU1RQlFZQkN0S1Fyckk4NlBRbm1hMlB6dGZOc0FFQk9BUkw2ZWR1RTJEdXU5X2Vocmxqa3kxTHJ5VldQeVdnNEZESVJqVHBTNGotcEFyWkFEUFgzZzc5NEg5Zi1WSUhwTzkydF9WQ25sMDNHZ0tQUDd6ZlphNjB5RHpkb2JsdmtSTzhpQ2xUQ0VVZm1vMVFqakxtMXZnWHR2dks2NWIzYlVTVGUwS1JkY0pTVWpTRmFyY1hXQktHT2s3U2RSRDZmSGJhVW9QajFLRE12VjdhM1Zkam40bEdsbEd2a0x4bW82d1dVYnlxZGRWN2VoU0VLNEFIYXdhbk51Nl9ZS2s2eTAwUVNIV2pHVXEzVmJMYmpvYW1ibkdQYUpiY0l1THZPTTVpQUxEVU1JSlVaTWF3bVNNY3QwM1ExZTAwWUV1NlhWSWV5bkg2MVJOb0dvR2I4Mnp1Nlh2TDR2d1BWamNON29jemRLLThCeDdGNXNLRkxWcllsRjBBNGlvLUFNcG9PSUxRZ3ZvSDgzQzliUDh0UnNpT212dk1tRmsxa3B4OHhiVUVwWEJ0QmVXb1c5LWIyUDBNUUN5UmNNcldWMVE?oc=5",
-      "title": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة",
-      "youtube": "",
-      "body": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة&nbsp;&nbsp;الشرق الأوسط",
-      "date": "٨ كانون الأول"
     }
   ]
 }
