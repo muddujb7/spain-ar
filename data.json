@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T00:34:48.667Z",
-  "ticker": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم • دي لا فوينتي: إسبانيا لا تريد التوقف!",
+  "updatedAt": "2026-12-18T01:43:28.721Z",
+  "ticker": "إسبانيا تُمدد عقد دي لا فوينتي حتى 2032 بعد فوزه بـ«كأس العالم» • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797558207526,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxOdm4zejFoWmg5clhSM3g3SWdxUjVjUmYwZlZkMGdOTVE4cENfYndrQWxEUU9UWGhpbUV2VHhSM1QzRTE5VVlocTItRVpLRGZHN0xQZTZEeC1vb1dUQTEybEpSdVQ4TFdfYWRJSWRqRnZGbFg5a0lYc1NZRFFjTnlUcFE2c1preGZzZzh6QXRkakRCRk9KdnMzNEtuT0lkcEJTc3JJQ3ZuZ21fdHNQM2NvOXNWaTZOZ1N2RXh1dHNMNzdsblNGc3diMVBldzlTb05hamU3azREZ3l5Y3ZIRWNzMFBINlVDRjAwMC1GSGlUY3RKR2FlMjNqZ3owMURxX1BFS3RUbGNHdXM2b1FjeGZ0dUNIVDV3UjVPWEp1M2pEUlhZdkt4YVh6Y1JOS1psaFczNy1LYTFqeFpMQTNuM2tKcXhNdzVrbUExX0FaV0hQMlVkenc0Z0JibkxJZG0ydE9KNDFNbTZmc0tZaURTYTVib0RDUmd5NjdMUE5JNFNxdU5EeEFaUlFMYzJEU0Q2X3lJc0RXUGpZRkxRVTVNWGdpaE9nejlUcTFWeFJpLVpaZzZpVGNPUEUxLTNUU0F1QmlMdW9zVVZOWlZNV1VZa3F3R2U1QU5TVDZpbHFVR25VYTZXaDRESkc4dkhPMDdMcHo5OURRc0FLdnR2LTNFcXFDODNRUGxBRWx6b1F2YkJSMzBiQWFqMm56Nmd4cEpWaWVrSXN0bUlGdGJnR25aMmlKS2Zvbm9LTklGV0szQTA3ZHBCX2duTHNuMG41MGZkaDhrbGprSzdYV3M?oc=5",
+      "title": "إسبانيا تُمدد عقد دي لا فوينتي حتى 2032 بعد فوزه بـ«كأس العالم»",
+      "youtube": "",
+      "body": "إسبانيا تُمدد عقد دي لا فوينتي حتى 2032 بعد فوزه بـ«كأس العالم»&nbsp;&nbsp;الشرق الأوسط",
+      "date": "١٧ كانون الأول"
+    },
+    {
       "id": 1797541341698,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة&nbsp;&nbsp;الشرق الأوسط",
       "date": "٨ كانون الأول"
-    },
-    {
-      "id": 1796785000924,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "مونت كارلو الدولية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPa1lDRjdKcWdTTHVnYWdWaHpFNHJjRmlHQmtQdGhkYTVpcUpja1B6cHJtQWMwY3FCYV9FQzN3Y3JzdFBiZGVXUWY1Q0dkbUZWNnBWSDNGMVN4T01zdjFVaDFnc2FMUFVrLXJaUl83OG1iRndYaVVNaDh0TTY4MlQyNlpxS1JXMXVmZExlUENFYVh4UDZHNXhoenkzR255bVhkYWVqdUtwcGUtNnZQX1AxQ3lXUEEwZUl3SG1wRElhWUxHOWprWkpuLXBHTEpDRGRzSnd0RTJoanRpbjJ1aDY5SUpka0FBY1ROeFc4NlRNUkRXSzJ2TTFVaWwxcUFGM3FCOE9DZDZrREg0RG1rUHE4d1QwejhOeWluSGRrS0FaeENsOTZyLWhUYXpSbGdXdFFoeTlWeTVkbjlJRUVnRDBsbDBRMmJfdncxWXp3dVBuVXhJaG0wUXVydlUzbmdTTjJmYk8wWXQ5YWEzOHA0UlNZM3h0T0p4bUcyYjF5c3dOTl9maXV0YkN6TjdyVXM4b3oya2V6SnZXWWQ1UV9uVDhaU3RXVFRrd1p2TXdxMDlsaVE1QnUxb3h2Q1RjNExZWFQwUlBGYWc3OG1RbXBDR3RKb2pkTkMzbVNKemxQRjEwTTJ4cGxwdTlUdDFuNDFtRWUtVUl6RFlTckJjWUxhOGhPa0ZxVGJiNTdqOXJfVTBURk94eU9TbFZXZXE5V2N4R2ZtWkJVVWpaWVVtRk5kcXBxQlFlREl5OUdJRWx1bmZ1NThRNVNJQWVyeFRkR0psS0NCMl8zaEhxUjNkQ0VFU3lvcWI0bGV0NG9OTVFqTGFjX0FkQ2tMVmxQWDRMQUNhbHJxNVM4VjNSMTJKNXRONmtmd3hYbmkxWWxtZHlMOGhkZ2RkcFZkVkE?oc=5",
-      "title": "دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا",
-      "youtube": "",
-      "body": "دوري الأمم: دي لا فوينتي \"إسبانيا ستتألق مجددا\" بعد الهزيمة أمام إنكلترا&nbsp;&nbsp;مونت كارلو الدولية",
-      "date": "١٦ تشرين الثاني"
     }
   ]
 }
