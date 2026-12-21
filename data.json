@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:17:56.130Z",
+  "updatedAt": "2026-12-21T20:03:03.877Z",
   "ticker": "دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • \"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "o1Klkl0xo10",
+      "title": "🎮⚽ Las Navidades son fechas para compartir, así que... ¿echamos un #FC27? | 🔴 SEFUTBOL",
+      "date": "٢١ كانون الأول"
+    },
+    {
       "id": "5-qqzVr4u0g",
       "title": "Un equipo. Un país. Un mismo sueño. Mañana queremos hacer historia | 🔴 SEFUTBOL",
       "date": "١٢ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "fuVzSjiJkoA",
       "title": "La locura en el vestuario de la Selección tras lograr el pase a la FINAL del #U17WC | 🔴 SEFUTBOL",
       "date": "١١ كانون الأول"
-    },
-    {
-      "id": "4gcApeol53M",
-      "title": "La euforia de la Selección española tras la épica remontada ante Argentina en el #U17WC | 🔴 SEFUTBOL",
-      "date": "٨ كانون الأول"
     }
   ],
   "spanishPress": [
