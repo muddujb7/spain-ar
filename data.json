@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T19:39:19.141Z",
-  "ticker": "يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
+  "updatedAt": "2026-12-22T20:30:26.588Z",
+  "ticker": "من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية • يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797971425902,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الجزيرة نت",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOWUlMal9qa2FDRTM0eW5wZE1FR1FfeHBFam9OZVJsWDQ0cEh4cjdEaGJ3ODVza2pCLWhQRHFTaFBER0VCUUxKc0pkT3ZhaXNwcFRLbFhLZjFzLUVVdVlCeUtCeHc1blNYRlFySUFDWFBXQ2U0QUd0VVJFUVdlcFNIVFhKd3J3QTZkZEo4V3lKZnpURE5YTXUzQkVkTE5wMXVxNERQcWlpVmdkNGliTFk5QnVPb1J3NGFwRVdEMW9hNnEtbnY2RUJ0SnJLdDZuLTFtelNoNDBOYkVVVE9ZU1R4anRZRy1KUzd3bmx2UjhFLWVuV0F4QWxYQ1RoUzNyRkU4ZHVFMHU2T05xUUt4dVFsb1BKb213QmVwZy00X3hxZE1WcG9NaXBTa0ZxUEc4MHJ2b2ZKbkJ4clMzTVk3cDh2YmVWY25uVFFlZDBn?oc=5",
+      "title": "من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية",
+      "youtube": "",
+      "body": "من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية&nbsp;&nbsp;الجزيرة نت",
+      "date": "١١ كانون الأول"
+    },
+    {
       "id": 1797938998743,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة&nbsp;&nbsp;صحيفة الرياضية",
       "date": "٦ تشرين الثاني"
-    },
-    {
-      "id": 1796980908868,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Real Madrid CF | Web Oficial",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnhzNnIybUJJaUVGRjRnOUhKNkZnVU9WbWtWYVVTWXg0b1NVSFNqeHkzS2JjTGRfVWZib1JEc1Y3NGY2RGhjRGkzT3N0b0RsNVBOaUJJNEMtbmQzWksyRl9YQ0NLR2FaYmFDMjB6UjZQY1RKa1R4MFRZMS1tdnQ1M3BrR3c5ZE1MVjB5by1BNHZSYzI2eUN4bl9PNHVFaU1hYlQwbVl3cE5nNXRQVnhyWUhBbU9GYnhnN1JaNzJLcmZ5b0RRb21SVEtQUnRGRjR2X0FN?oc=5",
-      "title": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني",
-      "youtube": "",
-      "body": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني&nbsp;&nbsp;Real Madrid CF | Web Oficial",
-      "date": "٢ تشرين الأول"
     }
   ]
 }
