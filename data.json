@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T10:37:28.351Z",
-  "ticker": "دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • \"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030",
+  "updatedAt": "2026-12-22T11:30:01.592Z",
+  "ticker": "يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1797938998743,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswRBVV95cUxOUlliTWZ2WUhHRlJRczBWMGdydlVabUxYXzgxWERFNklXUEJDdXhMblJJUXZadWM0Zzd5OTBSX2JBd3ZlOWdsUTVtT0J1eFpWNU1YenJ1RG5XX2RoaUpaS1FCTm9OcHlrVk8zc3lENFZlQ2MtblJfc2Y2X1dkWThnRnBEdjBzdHJXcmVveFpIUXlycFNWTUdrS3hkUjdscGsyWDRjMDM3aF9uR1otN2NHSnJQd1RtbzJFbFVlblBEaHd5SkRKQjZvNGZBT3J0ZUNXWFcwdWl5akRjMFNKV3ZkMDJaUXFpVEFRYXd6RkRFSVhZTFVWVXdnYjQ0NXFaSDBFd0NtbDVINmRYOXNHRTRBUWpoU0RqME5BUnNjbDRhQklrZExFa1AzNmJSYk5QRnBjVTBBa3VxdjlBcmRFUGwtS1d6WFJqTUVmWVlCelJOa2xwaG43ejlKU19iS3NyYjZTeDVnbE12WnlQV3VoUlB6V2VwUFBxZUFCX1F5dDFCZ2YtNzFBbkVpZlc4NHZjb21zdC01eUU0eXlNcUdFWVF6dHcwQkowYV9US1VmSmNzbXM0cV80Z3J6ZTU2UFlORmNvRGhNc3FsWVNxYmxlMzBWRHVXTFkyTVQ4ejE4VFowZ3o4NVJRakM3R0U1UUtKSTI0YVFONVQwbDYtUjQzQWx0NkttdjREd1BabUJFQ2tBMmxOR28zQ280NHU2QW5TZVBhbWJleUhQc0ZRRzhMOVh4enlvaw?oc=5",
+      "title": "يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا",
+      "youtube": "",
+      "body": "يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا&nbsp;&nbsp;Kooora",
+      "date": "١٥ تشرين الثاني"
+    },
+    {
       "id": 1797832206044,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "كارلوس إسبي، يتم استدعاؤه إلى المنتخب الإسباني&nbsp;&nbsp;Real Madrid CF | Web Oficial",
       "date": "٢ تشرين الأول"
-    },
-    {
-      "id": 1796942672671,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Goal.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwVBVV95cUxPMFpHZkpHSG4xMGt1OWxqc1pVY1ByNEtDa1h3UVRpRWlLQUk0ZlBzdXRSMTJtd2FEeVllZ19XLTk2dV9XdEpqUVZ1a0pIeHA0eUNKYklGb2JCQ3NnSEo4UDJQbHNNdkctcm4tbGRrNXVKR1ZxOFpKOVJ5WTNzZ2JrREl1WmhRMDZPamM2S1k5UTR3VlJzLTlCbUgxazlySTF6bTdfVXplT0lGNXpSOG9fTW83ZEZpeUpEUE44Ul91T2Q3YThtamhmQTBMS3Y2S3M2RmY3bFkxSno0ZktHMVd6bkk1MlIzamF2S3hVN244UUs5c1pWTUhDd3gtcV9VRjVlUjdMU3U1bGU0SGI0VUZSRkdXNnFkSHFQN0t3bk11YlB2ZzRHdEdnTXc4ckR2VEVoam5MQW5adWtVZlQzZ2ZpUk5sZlZxZ0g3TExHZmRJVTNSd0RsUm5qXzQ0VXpaWm9oSndmZi1tWGRlQW5mMEpydGRJb1FibXMzY2ZOODdvQlNUcDNydDllZmQ1aEVzTkwyT3RwSE9ScUtrejNvTFRGcXJaSDNMTDZiQUh0TjRhbFhaN1cxSVoyMGlQb1cwelB3Yi12VUZwdG16NktocDVjV28yUFhqUVlzbmtsVXl0TjJrVFJCbzBvXzVzMXJGd3lvSWN1ODZWU1dSaVZjVC1jd2Rwd0Zrdnlra3lLLWFCai12dWQzeHkwM0l5MFk4NkcydWJ0YVI4ZnI1aGUyNTFacElTYmJ0SGhMd0gyRzdzb24zZ0laVWdWeWxmTFZQZXhPSUpzQi1zSVZRWkk5ZlBkSl9sZGEzWGRTbmRfSHJrM2xGcVZWTVRpR0tRNERoa0NYR3UtalpkTnVJeEN5RzF4YS0zbWlaNEk?oc=5",
-      "title": "استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا",
-      "youtube": "",
-      "body": "استبعد ثلاثي برشلونة واستدعى نجم كومو .. ديلا فوينتي يعلن قائمة إسبانيا&nbsp;&nbsp;Goal.com",
-      "date": "٦ تشرين الثاني"
     }
   ]
 }
