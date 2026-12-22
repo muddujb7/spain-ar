@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:31:57.596Z",
+  "updatedAt": "2026-12-22T19:39:19.141Z",
   "ticker": "يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "BdxLG4vH5SA",
+      "title": "A veces, la vida te da segundas oportunidades para lograr lo que sueñas, ¿verdad, Unai? | 🔴 SEFUTBOL",
+      "date": "٢٢ كانون الأول"
+    },
+    {
       "id": "o1Klkl0xo10",
       "title": "🎮⚽ Las Navidades son fechas para compartir, así que... ¿echamos un #FC27? | 🔴 SEFUTBOL",
       "date": "٢١ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "H17ZEqh8mxw",
       "title": "Iraia Iturregi: \"Nos vamos a enfrentar a tres estilos de juego diferentes\" | 🔴 SEFUTBOL",
-      "date": "١١ كانون الأول"
-    },
-    {
-      "id": "fuVzSjiJkoA",
-      "title": "La locura en el vestuario de la Selección tras lograr el pase a la FINAL del #U17WC | 🔴 SEFUTBOL",
       "date": "١١ كانون الأول"
     }
   ],
