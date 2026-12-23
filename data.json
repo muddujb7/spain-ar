@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T19:37:50.829Z",
-  "ticker": "من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية • يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
+  "updatedAt": "2026-12-23T20:27:41.302Z",
+  "ticker": "بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا • من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية • يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798057659068,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNdzRadFgtTGVQb1drdmo5RVBNcndfcnc1RmRYR2FfQ2tBNWRkeGhjSGh6cXBfRkJtVzhzc2JFNFhMdy1nWmhoYUNsSlZKWC1sSGNvOUx2Z0NNcDdGZkpOU3ZhM0cyQ2lIS3puRHRaTEhOX2FQa3BRdFpRUF9OeFVzTW4tN3VwQ0RqODZIcVdBdGFRaHF6UEc0TGhQS2EzV2NDdEZEZ1MtMWkzTEpsMlF1a2Y2MUQ0WnZ0cUg4NHVEMkZvTXFpWVhkWE5uUEg4OWRod3lDc1o4U2NnVFBlUTJYZDNoOGxZLTU2Rms3T3cwblVpdVEtdXh4emotWldlMkV2OXljUDZGcTJMTWRfLTRoZ29lendFZEExdGs5UlhJQUtXWkRNTFcxekdBbU84V2NVcDFhbUd3M1hwT2RDcnpWalpVcjlSNzNpbTNZZFZDS3puT1U4S1J3blMwUjVjVWZmel94ZmFISV9yU0FhQUJSV0ZMd25PT3BHbWs2LS1wSF9mVmtBRUNNR2RvTlpKdFhqc2VEUzZxTVMtWU5DUGFlNHR5cThBaGNhcGVXQVNjQ0VvRkVpQXA1QzVZU3AxR3dOTGdNRUZzdXliV0tTdWd2eUEzbmhybG9mdkQ2cmFlY0tOUXNNa25vUjEzdGNyaW4teWdLZlMyaHhjZFltRFl2YlFiNVV1SVhEeV9TWXZONkRaSGRtOHhLVTA3cWp1RE8ta0wxcmxEbkJHNHBVQzhTYy1HNDA3ZXNLQWc3bVQxaW9kdjVrblc3amNIN1VYakZ5bENBbXVsdVg1UkZEUnF3NnZteWxMZW8wM2ZBWktfWmhKbExUdTRCNGNIb3ZybDlB?oc=5",
+      "title": "بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا",
+      "youtube": "",
+      "body": "بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا&nbsp;&nbsp;Kooora",
+      "date": "٩ تشرين الثاني"
+    },
+    {
       "id": 1797971425902,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال&nbsp;&nbsp;Goal.com",
       "date": "٩ تشرين الأول"
-    },
-    {
-      "id": 1797029858884,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxON090YWw5RG10QmpxbmY0c05kLVBybGFrZ19OMy1UbjJfbjE2VGV4NXBQT0JWSUtxMDQ4WHlpdThrTjB2ejE4cHpFUWVxRWpvZ0ttb2d4TzhEQ19PN0dxa25lN2ZwRTlsZWs5V0d2dW5DX3hBQ28xQU5mRGxackRBVGoyX1ZQTzI1djlkNVk5SjEyNjFsRU9uZjFOSG5ySTJYUk1uVmJ4N1JLR3Y2cVRyN1ZkYUg1ZkFKTXZtTGU2Ri0yY3Y2TV82azV0NkhWTkJHUjBUY1B0VU5IUFp6Q2M4SVg0QWJKcm5uMEpvVWZuQUlrM0JUT2hhZ1VaaEZidU40OVVBYnlyb0dnT18yaE5JaEhRZlp6bzBLX09YaHU4TVFRRXhPZ2dTaWlaaFI3bVV0cnNLLVliaTlJbzNwUUNCSmMxcHM3eXNwMFBGa2FoazA2cGxjeWVZb1RVVUQ2U2c?oc=5",
-      "title": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
-      "youtube": "",
-      "body": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "٦ تشرين الثاني"
     }
   ]
 }
