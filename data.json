@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T20:27:41.302Z",
-  "ticker": "بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا • من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية • يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا",
+  "updatedAt": "2026-12-23T21:08:45.852Z",
+  "ticker": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة • بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا • من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798060124770,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الرياضية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxON090YWw5RG10QmpxbmY0c05kLVBybGFrZ19OMy1UbjJfbjE2VGV4NXBQT0JWSUtxMDQ4WHlpdThrTjB2ejE4cHpFUWVxRWpvZ0ttb2d4TzhEQ19PN0dxa25lN2ZwRTlsZWs5V0d2dW5DX3hBQ28xQU5mRGxackRBVGoyX1ZQTzI1djlkNVk5SjEyNjFsRU9uZjFOSG5ySTJYUk1uVmJ4N1JLR3Y2cVRyN1ZkYUg1ZkFKTXZtTGU2Ri0yY3Y2TV82azV0NkhWTkJHUjBUY1B0VU5IUFp6Q2M4SVg0QWJKcm5uMEpvVWZuQUlrM0JUT2hhZ1VaaEZidU40OVVBYnlyb0dnT18yaE5JaEhRZlp6bzBLX09YaHU4TVFRRXhPZ2dTaWlaaFI3bVV0cnNLLVliaTlJbzNwUUNCSmMxcHM3eXNwMFBGa2FoazA2cGxjeWVZb1RVVUQ2U2c?oc=5",
+      "title": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
+      "youtube": "",
+      "body": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة&nbsp;&nbsp;صحيفة الرياضية",
+      "date": "٦ تشرين الثاني"
+    },
+    {
       "id": 1798057659068,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "كواليس لم تُروَ من قبل.. ماذا حدث للامين يامال قبل 24 ساعة من مواجهة فرنسا في المونديال؟&nbsp;&nbsp;365Scores",
       "date": "١٢ كانون الأول"
-    },
-    {
-      "id": 1797044433138,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Goal.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNV1BsOTBnTGxXbmRVMnV5a3FLVUdpejNSRHhEZWRFUGtDdXhueGZRUGZRLTd0dVBKQTliMHYxdzlYZkYzdkpoVW1oZUNSOGtReUg0alJfSHlGMkUwZXVHWkNlRWtSWVBSaXlxeTQ4cmpJOElWc19YaVlJRFJfaWRnNHE2djJ6ZGZlN2tPZ2ZJbG0xQkJJT3VZX2NndUtscldYaG1yOFFTcElQWlVuQ0tRVHE3Wjdwc1NzaUl6VHBrNmFTaUM1VFJkd3YxUmlXdjBVMDRnYlBqQlBGZjM1bEJYb3dMbk5INEhYcVc3RE43aHpMUzdOWHJEcVY2RThmU2tNT19OV1A4VDctMEdNeVE1WEwyRmNvSWd5VnZDOHVtMVU0c2xXTkxyWU1HcXAyamFKa2RKMGVUNlloZ1JuVkpVbTBmeVB0SWVKRDctVU9Ob0NvVE84MEhHRkkxZWFPdEcxcTk0?oc=5",
-      "title": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال",
-      "youtube": "",
-      "body": "بوادر أزمة جديدة مع برشلونة .. دي لا فوينتي ينقض اتفاقه مع لامين يامال&nbsp;&nbsp;Goal.com",
-      "date": "٩ تشرين الأول"
     }
   ]
 }
