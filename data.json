@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:33:23.644Z",
+  "updatedAt": "2026-12-23T19:37:50.829Z",
   "ticker": "من أمجاد 2010 إلى نهائي مونديال الناشئين.. \"لاماسيا\" تواصل صناعة أجيال إسبانيا الذهبية • يامال يخطف الرقم الأسطوري قبل صدام إسبانيا وإنجلترا • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "j3ItDHaOxDw",
+      "title": "España reafirma su dominio mundial en 2026 en el fútbol playa | 🔴 SEFUTBOL",
+      "date": "٢٣ كانون الأول"
+    },
+    {
       "id": "BdxLG4vH5SA",
       "title": "A veces, la vida te da segundas oportunidades para lograr lo que sueñas, ¿verdad, Unai? | 🔴 SEFUTBOL",
       "date": "٢٢ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "kRFcpQnQte8",
       "title": "David Cubillo: \"Queremos abrir la puerta de la gloria\" | 🔴 SEFUTBOL",
       "date": "١٢ كانون الأول"
-    },
-    {
-      "id": "H17ZEqh8mxw",
-      "title": "Iraia Iturregi: \"Nos vamos a enfrentar a tres estilos de juego diferentes\" | 🔴 SEFUTBOL",
-      "date": "١١ كانون الأول"
     }
   ],
   "spanishPress": [
