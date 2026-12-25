@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T16:03:27.138Z",
-  "ticker": "رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026 • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027",
+  "updatedAt": "2026-12-25T17:04:48.782Z",
+  "ticker": "«أبرزها تدخل ترامب».. 5 مشاهد لن تنساها جماهير كرة القدم في مونديال 2026 • رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026 • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798218288136,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الخليج",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQTDNLNGtHblJKZWRNOE5LcHI0N1FJME9rN2syNWxicUMwUHc3eGNqMXVNS3BvWVpfZjdQN2E3dWFNeHVkWGtTQUR3bkNMeDZWbDhBYldyU0dNY0RoWS1GN09xX2ZETHFRNFNpb0lrNFVtWERQaGhhcy0wWlVCb3NQMXA5dXpEOHlUeDhxRkh6c1RzRjctY3N6ZWJ6RmFsUTBTVXgyUXB5cll5dDFRZ3h1VzE1RUxkaUJ3U1JxY2pjNjdMYUdaV1dqZmtQVVlVbkstSkVleW1CMXd3X1VvOFlDNmticTc3enVPWXN4M05KSFFGbjhyYkxQWDlicTYyMnhGSmVmX0dmS094c3ZOd1VxeENBR0JwX2JLUVFMNEN5Q2FQV0dtaHp0bTlMaHd6QnhwNkxXMUV3MGtQSG5zV0hUZGFLVFRNZVItYXBkdjk1ZUJNM1g2M3FGTlFVQUFGU0ZjRUhHeUNidnFSTjZlQktJY1JfZjV2OHZaMVp3Q3l6TG0yZk1uM3dzZFM2TExfdEhVNWpuWkJ6N2VkSDBzLVI3d3FrUHdoVEhEM1Y0MGRzSVdNNUhtTE9iR1ltaElCVEFiOS1fU0I5Tmhab1hJZjRzQ3NuZFUteXZ6czFzUE95Vy1Ka0FLLW95djlLNEFCRElsYU9CY3hDaU1zbW9zV25VM0QxLU1NOUtqQjItR1dzU1Rva2JOaUZTa0tDemNOU1k5THp2TkVWODVkc0FPNGtUMFFfVTZBU3l2aXRTdlpVaVFXWHNENFpiLW9aemJmQnQ3ZlFuOVlSaEhXdUthNGdCV3hRWjN5UDhIX0hxWFYyVDZrOFhqd1MyMU9QTWwzeFU?oc=5",
+      "title": "«أبرزها تدخل ترامب».. 5 مشاهد لن تنساها جماهير كرة القدم في مونديال 2026",
+      "youtube": "",
+      "body": "«أبرزها تدخل ترامب».. 5 مشاهد لن تنساها جماهير كرة القدم في مونديال 2026&nbsp;&nbsp;صحيفة الخليج",
+      "date": "٢٥ كانون الأول"
+    },
+    {
       "id": 1798214605386,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "إسبانيا تحصد جائزة «آس» الرياضية ودي لا فوينتي يعد بالمزيد&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "date": "١٥ كانون الأول"
-    },
-    {
-      "id": 1797255268355,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AVBVV95cUxNUUFBWkpCSWltYTliRDg2ZnNpYk43amxlekhtZldwQU9nUjFqV2tuaXFNM21aSzdkODJJS0c3ekw1VEMyYWlLNTEyTDJ5dnBQZDJzYlBWVWhZWV9vRk1EM291RzktS1RTc0Zlbk1GcV9SZ3VrUUZuY2lKQTlUV2lRS051ZFZQVVd4dXlkRzBaWEdsall2bTY0b0E3V0Z2bnNfbGVaMUduamgyVzZxS2dmQVM4ZDQ5cmJ4b2lqa3dwVEVnaG9EUTNKTzluZFhhNXppNENjeFQyZ1FjVWxyaTdOS1F2TEVaQjZXLWV3cEFXOEUzWUFvaDdfdlR2bUVXbnlwY296NlFlV01VVzFWZGJId2ZBeVRaY0pzVWItNXlwU05nenVidVhSaW5sQWZsemhNT2xTd2d0QklLSGhJY2w0UU55VVU2NWhDX3RtelVlZlltUWw5THBtbW5tcTR6am9hMGVRTTlsRkJ1MEE5b0ZYVHNMeGdVbzBqb1Z1d2JmV25wNzZMZkh0Yy1zVGVGOV9OTW5mVVpBNmtjb2NHX3Z6ZDJLa2ItMGk2cXRzT2Y2R05KekNXbXNoS25NLXZGNEk3ekN0Qzd5cEFmN2Nqb0MtbnFHaHZ2YVV0M0xwZHp1VVRjY3RiZ1lUNEpBYnVibWZZcHM5OXlXaHdfYy13Tl9sZUVUOV9ncUV4ZWZNOFBoRGZaWm14RGJkcGtYaDJhVGlRTmhoUFo0bmFqajN1ZW9qMHJIUXVJSWFSX2tlN3NoWUdIT0dLOWJablJXVkREdklfLTBzSUlCYWh2RlF2NWU3eDRXY1VweHNNVElGNHVTQ25DWTZ6bUhFNUNNLTA3eHJ4c2FaQk9xRmN4WmpxVlprR3dROHRTNUJibmpFZE00UWlVSGF1bHdheHpzcVRfMUEwWThEczJMbFFxTnIyMVJVUzR6eTR2aVhZbVRWbjk2UDJzSXBXVFJCbm9XUC04TWZEYWZFSlBzdkF5bElSLVZ6VkFTLXM?oc=5",
-      "title": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟",
-      "youtube": "",
-      "body": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟&nbsp;&nbsp;Kooora",
-      "date": "١٤ كانون الأول"
     }
   ]
 }
