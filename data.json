@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T15:06:57.897Z",
-  "ticker": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027 • إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
+  "updatedAt": "2026-12-25T16:03:27.138Z",
+  "ticker": "رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026 • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798214605386,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الخليج",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNUGg2c0NxdE1IRUwzY3BMY0JYN0FMRnV2a1I5cWxManlNRkFMdnEwZ0NvTUxIODByZTl3QmhCajVHSmZsTEFDNTFWQl9sQzVQSEVwRDRlV01DZl8yTUE4M3BoWVlRUGFhblJvc1dESVU1RGEzWGxXOUNJVWZOOXk3NXlPeGNWMVpWYm9uZnc0VG04Y1F0UmJySk5PZGdpU012WlF0VTZGYTJ0T3NIc3FKSldoUWlKd2ZxMm9ScjU3ekJIbVJwOWdGVHFVVmNXaTRjUlFuVFJlc0ZQdXREMHFjTjhKemVQMGJ3ck81THNFVXFLUzZXVGdFTUp3dEdobmZmblBVbHZnTTBycjBaR0g4Q3B4aGJWclpibXZFY2U3aDViYzF0NzRsX1F0N2NuaXZVUmJDR3FnQ0NBUUtfdTQ5NmVFNy1fbFdRSDNrSkswSzlIS0FDVkkwZUNod2szS1FERHc2MXEyUUNRcWlxUzFFaXVkYWJRd2NEcVNuLV9Cazh0bXc4UktaMVllaldFUlBndlBHNDNJaUhPNllhbDJWR3ZDWWh4UUpiVTI1NzRkV1dLRlpxSTZVXzFjTVNXSEJRakpVUVRZLURpR1l0SHI1aDF3WkdhSUowMVJ5eDZmTUNudHNNOHhZVlBqSHBfZVhtRWdDSkZGY1N5VjNGT1QxR1RQU0xPTEhUeGNVUFV1cUlHRERnYVc0VjhSOXJ1dVhJVE1jUmlKX3NxM2RoUmlGeHVocVpJMmZ4c0JwWThGOWludGFyR0sxcjRGV3lSOXZ3NnJXSU1ZQi1XQ2NrNUxOMDVWQXNiUnlXeWtVTjM4SDlzWVRzcmt5VUUyY0N5Qjh6MWdDYjJHUDVIX1RrT1pz?oc=5",
+      "title": "رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026",
+      "youtube": "",
+      "body": "رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026&nbsp;&nbsp;صحيفة الخليج",
+      "date": "٢٥ كانون الأول"
+    },
+    {
       "id": 1798208004734,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "شهادة مفاجئة من غرفة ملابس إسبانيا.. كيف أنصف دي لا فوينتي كريستيانو أمام منتقديه؟&nbsp;&nbsp;Kooora",
       "date": "١٤ كانون الأول"
-    },
-    {
-      "id": 1797119602206,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "شبكة تواصل الإخبارية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tLXNoeThjRkkycGlzWGpWWFhpcDczTXBtb2F6eXpnSEtXZ3V0YWdBZXIyMzFqcVpxeEYxRmlxM3NuYjhrU0Q0dXBmRlA3VENYTm1B?oc=5",
-      "title": "لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي",
-      "youtube": "",
-      "body": "لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي&nbsp;&nbsp;شبكة تواصل الإخبارية",
-      "date": "١٢ كانون الأول"
     }
   ]
 }
