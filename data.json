@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T13:23:21.515Z",
-  "ticker": "دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027 • إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة • بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا",
+  "updatedAt": "2026-12-25T14:13:25.223Z",
+  "ticker": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027 • إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798208004734,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Goal.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQamJoaGd0a293VTlSbXBPRXdmRXo3VWVaV0dxdl84S1dIYzVwbld0ZW14dmUzS3luRzJhWHgwakp0OGtmZWctTUN3aHRJUTgxWVU0NEJJOEpTS2pXYTBSb3VWZDhZbF90WmZXVlhJamFtQ2tFaDdhQl9Kd0lnOTRlMThiVlA0NmlrcGMxZXhyZGtwVUtUVm5oWW1vbS13RVk5ZzhHYmR1VjN3M1JHdzZoVHZubVFNTk9nRzJocmpJS1IwT1p2cFN4RGVPODJ2RUZWdDFzSnpBTFNXbDdUZGJOUDJjeGJzXzhxbUFtd09tYlFoVGJsWF9LcndfUXV1a2pZSktKaGtZd0k3U3l5SmczeFB5cERLa2d6Vng4NUpaaFNOWFBoMWNyRkI2OWViMFFGelZXY0cwYWVJbm5nSUhidEMxMTVHOVVjMy1SbVMzVVZ3OFZEQTgzUGkyX0h3aWpCVU90MUthMURVaUJMNF91MGVvWXYwS3Z0NVFQaTl3OUFCcldFWmFmeGF4UHFFWnhwTDh6Y1lsWDIwQjhZUHZNT0lfb0M1OHNVTllwek80ZGRQVjlGcy1RbWNCMEczbWswb3lZTnpTYjlZQi1YOVJLOFd3?oc=5",
+      "title": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027",
+      "youtube": "",
+      "body": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027&nbsp;&nbsp;Goal.com",
+      "date": "٢٥ كانون الأول"
+    },
+    {
       "id": 1798204999518,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -756,19 +769,6 @@
       "title": "لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي",
       "youtube": "",
       "body": "لامين يامال: حياتي ليست سهلة.. ودي لا فوينتي يعرف معاناتي&nbsp;&nbsp;شبكة تواصل الإخبارية",
-      "date": "١٢ كانون الأول"
-    },
-    {
-      "id": 1797085346679,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxOb3N1Z0tQNGRXaTVHMExhLTg0Yng1dkxpZW5ScTk2M1ZMTUg3X2RfZmgtdEZoS091RzluTks5V1pkUzBuMlplcTBYM0w1a2FsWHB3b0lyekJGeW94NFNXZ3VMekJrVDZ4SVpJc01lU3lxb0tXRnFZX3VRaU8wM1hSM3g3aUgtd3JnOExNRGhZRXlYOFhneHlQbEVsVml1cHIyZ3NHdXdsQ2FjOExwOXJhZHdTM3pnZ1pRSWtraDNWVEtfNUVxdDFfdmVGNVdqVHA5LXBEREVqRnNadG9BcGZ3Vk1aVEUyQWZMbEJzOU16b2NyQ0xLdFpRTEZNTUJtSGJNelZaWVhWZEhBUmQ1VzlVR3QxZlNwQVRJQ0hmTVpBVE9wUXRQX3BJX2Qxem9QSGFuYXFRT0VyQ08xMHg2WElZV1FBdWk5cGQ5a2NSZ2NsRE9TTXJrLU9RSlZOOWpGdXdQb3NXaVJScFNEejF6b212MHlKYzBhSzV6SFkyUkduZVktWVI4bU5zeUVfdzdsY2lHS3FzcmlhaXB6Zy1kei1aVW1Yam9qNnVqb0tfUGNhN0FmWmVJWDRuSFFwMHlKMVF1Sl8tUUpBUHpqU2hldW5RWnEzNmpSdUhYT0Q2RG5rX0J3YnU2c3puZGpuRFBBN1FYdnZtc2NGWURsQ0FxMHd1VlFGazZBM2ZNcmtoY1FCRnlwazhLNG1Xb0RjcVpqWjV0ZEUzeTFfRHdYbUl4NV9XeGVjWEQ0elFaR2ZPMExOQ3VnTW5qaVcyVkJkYjRGY2dtcTFTV3hmblc?oc=5",
-      "title": "\"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم",
-      "youtube": "",
-      "body": "\"حياتي ليست سهلة\".. يامال يكشف الوجه المظلم لرحلته في كأس العالم&nbsp;&nbsp;Kooora",
       "date": "١٢ كانون الأول"
     }
   ]
