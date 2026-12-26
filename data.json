@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T09:04:52.793Z",
-  "ticker": "أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي يعلن طموحات إسبانيا في 2027.. مواجهة فرنسا والدفاع عن عرش أوروبا",
+  "updatedAt": "2026-12-26T09:59:48.100Z",
+  "ticker": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي • أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "sf1lUIizWKk",
+      "title": "Sidi Omar: dos títulos en 2026 y la ambición de seguir creciendo en 2027 | 🔴 SEFUTBOL",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": "tExVNbYFvn4",
       "title": "La felicitación navideña de Luis de la Fuente: el Mundial, motor para seguir creciendo | 🔴 SEFUTBOL",
       "date": "٢٥ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "j3ItDHaOxDw",
       "title": "España reafirma su dominio mundial en 2026 en el fútbol playa | 🔴 SEFUTBOL",
       "date": "٢٣ كانون الأول"
-    },
-    {
-      "id": "BdxLG4vH5SA",
-      "title": "A veces, la vida te da segundas oportunidades para lograr lo que sueñas, ¿verdad, Unai? | 🔴 SEFUTBOL",
-      "date": "٢٢ كانون الأول"
     }
   ],
   "spanishPress": [
@@ -381,6 +381,19 @@
     }
   ],
   "news": [
+    {
+      "id": 1798279186399,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "بوابة الأهرام",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUlJobHdIU0FTU2FkdG9KcFNPZ1AtN0xnUnNwbXVQNllKUktoLTA1dHV4TFIydEhFMU5Bd0hMay1NOUtSa2ljLXhpbVprRHI5X2lZT0Rn?oc=5",
+      "title": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي",
+      "youtube": "",
+      "body": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي&nbsp;&nbsp;بوابة الأهرام",
+      "date": "٢٦ كانون الأول"
+    },
     {
       "id": 1798245206526,
       "cat": "أخبار المنتخب",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا&nbsp;&nbsp;صحيفة الرياضية",
       "date": "١١ تشرين الثاني"
-    },
-    {
-      "id": 1797406260117,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "شبكة تواصل الإخبارية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MNElnRVBuWG9UM29aajcxbEVwUnVNem52SXQzNFlaRnEtNFNQWGNPYUt1WFg4ZkJaZ2h4ZnowRlRqWllzcVhHdWM1Smd6c1pVS0lN?oc=5",
-      "title": "دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026",
-      "youtube": "",
-      "body": "دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026&nbsp;&nbsp;شبكة تواصل الإخبارية",
-      "date": "١٦ كانون الأول"
     }
   ]
 }
