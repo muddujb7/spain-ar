@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:25:03.390Z",
+  "updatedAt": "2026-12-26T15:56:47.701Z",
   "ticker": "دي لا فوينتي: لن نكتفي بكأس العالم • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي • أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "gAag6Iz72t8",
+      "title": "Un 2026 a ritmo de golazos en las categorías inferiores femeninas | 🔴 SEFUTBOL",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": "sf1lUIizWKk",
       "title": "Sidi Omar: dos títulos en 2026 y la ambición de seguir creciendo en 2027 | 🔴 SEFUTBOL",
       "date": "٢٦ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "fTmN3riPUMg",
       "title": "La magia de la Navidad llega a la Selección | 🔴 SEFUTBOL",
       "date": "٢٤ كانون الأول"
-    },
-    {
-      "id": "j3ItDHaOxDw",
-      "title": "España reafirma su dominio mundial en 2026 en el fútbol playa | 🔴 SEFUTBOL",
-      "date": "٢٣ كانون الأول"
     }
   ],
   "spanishPress": [
