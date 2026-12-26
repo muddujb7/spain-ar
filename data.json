@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T20:57:52.737Z",
-  "ticker": "دي لا فوينتي: نريد البقاء بصدارة التصنيف • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم • دي لا فوينتي: لن نكتفي بكأس العالم",
+  "updatedAt": "2026-12-26T21:25:38.282Z",
+  "ticker": "فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا • دي لا فوينتي: نريد البقاء بصدارة التصنيف • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798320335342,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "aljadeed",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQU0Zvakx4djlXTmdqRkYxM0JVTFBaUmpycHRncnlGZjNpREVTb1BQUU5OcnFkTHBNYjJtOUE5WmVQei1nczlCbTVNcWk4dFBaT2h1NzNTZElDeTZXTWFJSHJoeml2dWQxdTZVRS10eXUydWl1cExwSTFBN3k5R0kxMTNBVjJabncwdTlQWkVoQ3FTZVZjbGZHM0ZWZXZZQndtaEg2QXlUZ1d6STdxM0tiZ3lreEQyZ2Zsb0QyeVROS0JCeWFIYlpiTUdiVFVGWUxWTDJJWS0zeDhEWkl2bkhlLW40eEtJS25rRWFCTUNpSnZMNXJjdUNvX1hoLWhpbFJHcDlTTjZLdm9NTVMtekJ0UXIxbmRpcUpTdVdqQ1B3VVE4OFNBNzBseVkxb1lybG9zUlpJS2pxLVhIT2szaGsyNG9ka2IzRng1aVlKdVlPbFBZLUNvM3BqM2t1TlBqYk9XWlhQMFBfeW5FeVAxMUZKT1U5YUFMdHhaMU5abEZ4d1p4RmdFTTF6MDVuSk9OTFZrZDhVclg1NGp6ZE1aelNBZXdUd3dwRWcxR1VYQnEwRTBqSThaa3BmN2V2dWstNHFnbHBSTGFXX1ZIZ2VvdDR0MUhYQ2c?oc=5",
+      "title": "فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا",
+      "youtube": "",
+      "body": "فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا&nbsp;&nbsp;aljadeed",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": 1798302350941,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع&nbsp;&nbsp;العربية",
       "date": "١٦ تشرين الثاني"
-    },
-    {
-      "id": 1797461818011,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQbmhjeHZjYnFueGR5YjJQQ0tPTUI4VjlieWstSGJGRlFTaVZIby1KMm1VRTNjbUZSUGV0cEFmdDJFSUNfUlFsdGU4QnB3ZW5MT0djcTZmamhMRHVRMUNGT0tTS1Nxd0o5Y2pFUVpfSk9qanJKMTVQQWlSakN1NTUxQ1VuMWhEYVVob28wN2FfM056eW9vRFFjMDBnTTNuSm9xOTVRalMtWWp4NngtSFJaUERSQjh1dHQwcDBYZkZuSXpJVE91LXQ1NVZoNzNlMnlRRFhGSHNiWGJZblpGNC1QdHJncV9SNjI3WEVRdUFScDVZRTdVSUNRaTlLZ0ItNnZkU0tGV1BGSXFBVXNkUHE5QzFtSkI3X3ppa29aQlFiWE1tbWhJeWotYkdOdjhWTHdGU0tKSmc5S0FXYVN5cXZfdExBRVF4MEoxS0lEcW1fcnJxWEZ2aFRKbkFYWFJheG5TVzRvYWJPMVVCSy1DOHItSTZfckQ2aURYTzlOWi1Ib0NidXVYTjJ4QVZkN2dqVXA5aV9GcVNwZ25BQVkzWGFnNXk2UjFUOHRYZ2xv?oc=5",
-      "title": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل",
-      "youtube": "",
-      "body": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "١٤ تشرين الثاني"
     }
   ]
 }
