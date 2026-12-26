@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:56:47.701Z",
-  "ticker": "دي لا فوينتي: لن نكتفي بكأس العالم • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي • أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
+  "updatedAt": "2026-12-26T16:25:51.912Z",
+  "ticker": "دي لا فوينتي: نريد البقاء بصدارة التصنيف • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم • دي لا فوينتي: لن نكتفي بكأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,32 @@
   ],
   "news": [
     {
+      "id": 1798302350941,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "جريدة الجريدة الكويتية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zblNTR1RpelVpZ05zRGFZcXR6VlFMdHRlcktzVGk5XzhMUWl0RWdSUl9jSWlwc2NGN1pPSEhWbk1qN2hWejBZaWtIZGR2RUt50gFWQVVfeXFMT2tZS0s4MFJGSmNxZ1E1MUN2Q1RIendPNkpUX04teUlTakJodlZVdWVSSEphTVdzSFVEZGc4bVUxWWM2SmR3YXB2Z28yTlRQSnpPS1dYTVE?oc=5",
+      "title": "دي لا فوينتي: نريد البقاء بصدارة التصنيف",
+      "youtube": "",
+      "body": "دي لا فوينتي: نريد البقاء بصدارة التصنيف&nbsp;&nbsp;جريدة الجريدة الكويتية",
+      "date": "٢٦ كانون الأول"
+    },
+    {
+      "id": 1798302350935,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "يلاكورة",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQT2lmeUtXRmkxWmxjRHkybnltWEs1UUZWbEZHN2VSQlVKMnh3MU1SdGRTWlp0RmpTMWxPSDlwYnNNT3lJbFFMVS1vRDNYMTNxMGNaSUI2bzJmaWJkMV9VdVpjSkkwS01GaWM0anlOV21QQjVKRmt5YW9GTXQxMW9KbFZia1Z6Nm9OT29VN2FvMnhWY01kZDFHTzJFS1I4cFJNVHJXMEdVSzFLamtqZVBuMHczLS1qYm5mNmZNTkN1T3M2VnlCRTk4b2JaOTJJMG9iNTdGLW5RdHNJQ19Nd1hQamE0UVo0cWlXUjJUbG5MVVBVTWZpTFNlZUFCSWk1SERaWDJfN01aV3Q5UHU4enZWRkk0MDNSd0tmbGUxNHpObHQxS281RjBWeWdwY3dNeW5WSWw0aWJEMGZIR2JoTGZUTWMtWW5KaTFYVWtVT1VHSGVwdDR1VnhrYUFJYU1KckxDRGVUXzhsWXRYaGxxODQ1QnM5dTNwN3IwbnNOUHFRMjIxSms2WktzRXJKdnpPU3pTdU05Qm9n0gGbA0FVX3lxTE1OOG9EODNpaWU0QnEtQlJzbG9qTkE5MnJzN3lkdTFqN3hnVjNqbzNjaEE1S2dXUGhEQUpFbTA2YWhOYlE0SF9vNVBsdmEwWTUteDBjek1BblhzLTdMNDNWSlg2QnFZUmROV0toWFhWNGhqbjRIdTJvWnNlVk1zV3VYaTVPSFNsamNlWTRweGVhWnF3SWtyM1NWaUZTNWc2MkJtS3ZDR0FWSkFpZ1lLOHZKb0kwRUhGblMtSmN4cnFjQllIbkhjRC1Cd2lJWERjVmU4NHh2Uk9qNm1hWExFeWRIYWE3NjFidFowV2JmdEhDYlI0UXVWSGVRSmdOcHc4UHFCcEJLVHI5QzBQeWlya2laV0t6Ym9FdVpMbk13YVNteDZEVkZOV3pablBTU0dobmR6V3hvczlPY2pBYVNIREc2YkxBb1JoMjRaYWtuRDN1Tm5NODhqN3ZfcURNREpvNkUtdG5PcFRSNGVYNWZjVWg4ekdyUnRpNnpaT3pxb19oSXlOM2c1SG5xTVFJM1dPaGs4Q0ZhT2k4X2xZUQ?oc=5",
+      "title": "دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
+      "youtube": "",
+      "body": "دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم&nbsp;&nbsp;يلاكورة",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": 1798286186404,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -744,32 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل&nbsp;&nbsp;صحيفة الرياضية",
       "date": "١٤ تشرين الثاني"
-    },
-    {
-      "id": 1797414064237,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الجزيرة نت",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWjd5Wm9VVDV3T3N2ZV8tWHBESE5PMHBzdTFsSDZGbU1TYklicTN6MFNOdzBLU1Z4WnJ1NTY1VkhrZzZJWTU1MTNFbV8xUkt2bFpfeXZLY1FPR2luOExuWElLUWJrSjR2Ukd6ZjVrMlJVMEU3WjNPOVdHSzljYUk0VjEtanZCZFNFVWNTbUo4LUZXV0NJdmxyU3g2VEYtV2pGV3dRX2dIZjFTRXpVd0l5ekdFbFJVRlhJclY0bnBmLU10c09NWVFXTDJSZHk4b3lWT0d6M3ZtRFhfb3BfQWh1cVVPa21YZnZiNXJZWWtlbUQtbXJJQWM0TE1GUHladWpvNGJ2TnVfdEhfckx1SDgta1kwdzNTVG5jNWQ2N25feHVsZ1haTnkwcmZQVnk?oc=5",
-      "title": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
-      "youtube": "",
-      "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
-      "date": "١٢ تشرين الثاني"
-    },
-    {
-      "id": 1797410627750,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "عكاظ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLODAweDNVM2xUWnNHOU1WOENYVk8wZjhJLTVMa3I4MzMzd09pN0doSVk2QW1pemsxNHl0WW1JNHByOENtNkVwVmc1SHU3T19xZGc?oc=5",
-      "title": "يامال يكسر كلمة «دي لا فوينتي»",
-      "youtube": "",
-      "body": "يامال يكسر كلمة «دي لا فوينتي»&nbsp;&nbsp;عكاظ",
-      "date": "٨ تشرين الأول"
     }
   ]
 }
