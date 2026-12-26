@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T23:55:59.357Z",
-  "ticker": "دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي يعلن طموحات إسبانيا في 2027.. مواجهة فرنسا والدفاع عن عرش أوروبا • «أبرزها تدخل ترامب».. 5 مشاهد لن تنساها جماهير كرة القدم في مونديال 2026",
+  "updatedAt": "2026-12-26T00:33:28.106Z",
+  "ticker": "أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي يعلن طموحات إسبانيا في 2027.. مواجهة فرنسا والدفاع عن عرش أوروبا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798245206526,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "FilGoal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNa1YzdUc5dl9oMkdyNDhWYXdrNUdVZWlLYXJhNVdmMVFtQklyU2U2bEE5ZGc1d21RTmZUeUhQdkxtbFg2czFCS1hqeS12NVZk?oc=5",
+      "title": "أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
+      "youtube": "",
+      "body": "أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا&nbsp;&nbsp;FilGoal",
+      "date": "٢٥ كانون الأول"
+    },
+    {
       "id": 1798230381579,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي يكشف سر إيقاف كريستيانو رونالدو في كأس العالم 2026&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "date": "١٦ كانون الأول"
-    },
-    {
-      "id": 1797397667312,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "أخبار العالم اليوم",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxOU21ZWTVNYl8wTEpYRDdMdkZIVUFTSm5HR3c2dnppcFVlVmdaN040UmViblhDSlVBUXRoalZIUV9TbmEwSFJMamw4OERFZUtMZTdIRXFnMUNRMlNUbGNRclJ1R053VnNYbnBPcTRTaUJxSzZJa1JLME9laGE5UlZNWmRwVEJnSE1vUGtPaHJEcGNQTlBDSWpEaEIwTFMwRHNnOXJBUDM3YWdjTDRsVjcwLU80WnRhb3V1R2RiTU1OTS1jYWZtdFJJdlVReDZGdXlkeW1NcXUxMVNyNVd5aEJOUTd2LU1hZ21PeEw0NkdsNG5BNS0xVHVxc25aX1B0dUhkMVBEQklCUXhDSXp2TGtBNzRjQ0xnYnA4N1I5V1NQNm9IcDNWWGlLa1I3V2dxSGFsSDRVdXdOSFdOczc4d21MVTdwd2lTdkZ1dmx4VVZSUmtKa0xuUldVVmRjUHh3bTZsNnNNY1VpZ3ZRbW9lYUtYOVhRMkl0djNjQ0lzOGNFS3RLLTRNQTdVajNya05PTGZ5dS1OWXUwbFd3MXhXMUVwdTFNZ0RBVHlUMDdHdU9NNElsczMtLUxFRFkwaEhsQUFyRHNkT3VhLWp6cFhodFNsZ2ZPSlZzemFxa0dWMUV1aFdTRjR6djB2OC0wMjJsbF9uYmQwZWhvOXJ4NWltWE9NU20yTnM0WTdRZmFSRVRKTWJjdkdPQVhzYlFtOGQ5ZldtZUkxWHNaNW1Sd2ItRmlsSGpUMnNVTlE5eXM5c3k0cWI5ZWVjSzhsN21XN0tySGh1ZHdjcVJGUVEzbk1oTGlyejlwdVAxU3BWejlrenRaT1Vzd2t4WTdKVNIB_gRBVV95cUxNWDZHZmJuS3NtUWJpbi1oYnk3UHl2akdOV1BTaHRiTEFzTG8xT0ZFWkNyUGlld2F1b2VoTmgteld3SlBQVWo5S0FHOTRhdlR0RjIwTmxSUXMydWlrRXp5cGJJaFhiR0s3SGw4Zmc1ME1JODhmcDNCSEFIdzZHdmR4YzJTV2RpVHhFX3E3WklENko5RTBWTzFqVm5jaDl2WTV4Rm5NY0VqZnNzUEQwcHU2UGQtWmtmc3pqOXoyNXBycUgtYTFGLWgwc0w4cWl2NXUwYWk5NjlaLThnMy1XNjM0bU9MSldzQ3hwZjVmU3RnR1ZzaEExQ1ExNFd3NWpNWWZ1cU92YmRmbmZhSklmcWdQQlZ2WHpNZlpOVC1iSFZIYmhsTDdoUUxsb09PWnpyaEpLZGltZy11aDR1bGlvaEV3RERMYzVnWnhsUldGZ0RCWTBWZ2pZODlKMFhzeXUzUU5ra0JKZUdhMWVhUGZmT0lsN00xb3pMbE5Lbk0weXpUNFNVdTJzd0s3TkFhTHpUanY3M01jTmZDeTgzNnBYM3g2QlFJalJNM3NfQ2UtWDd0bk93YjdRUHRLZ3F0LW9YUVR5LTZYU2RQckhYMjVTOVRUM0M0WU9ZRnFIZVRHVFVCVExaRUh4V3IxdnZkaFl0Y1FfcE5YOWVIYnByakdYSU4ybzdwQm5NVndnQ3ZmN1dpNzBGR0NMamJxWGstOUlHQlcwbG0xQzlQZkxaOVZsTmVJWTRQb0dYenk4RWtvdzh5UzdncDZWS0NTa3hHQ25RMGtURGNhOUNvUFNwTzljc0JEZlFZTDBOSy1WQUVSdXVaRzlKV2NoOHkyeHd4UHdxZw?oc=5",
-      "title": "كأس العالم 2026 - وثائقي يكشف خطة دي لا فوينتي السرية - قناة ومنصة المشهد",
-      "youtube": "",
-      "body": "كأس العالم 2026 - وثائقي يكشف خطة دي لا فوينتي السرية&nbsp;&nbsp;قناة ومنصة المشهد - أخبار العالم اليوم",
-      "date": "١٤ كانون الأول"
     }
   ]
 }
