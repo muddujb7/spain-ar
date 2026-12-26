@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T11:01:31.956Z",
-  "ticker": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي • أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا • دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
+  "updatedAt": "2026-12-26T11:56:27.383Z",
+  "ticker": "دي لا فوينتي: لن نكتفي بكأس العالم • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي • أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798286186404,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitANBVV95cUxPcFF1UDY2ajNNdGprLTgzY0syWlBXSFNDMjhLaGdNdVNHZVlEbWVrczR0blZUa21nS29Bc0RURmdST2ctWkgzcmVFMUxwR3pJaHBrT2FZQlV3SUpDZ0FObkVtb3c4Um91X09JVWNWQV9MVUlKckM5ZVk3amlERkxoaTYwVmdpanVXQUs2LUlrTk4wOW8wTV80SFZaV1ZqWlBiUGZPZEtHUkI3ei1BelpnWnlmVzN6Q2pZa0ZKZ01IbFk0Ym5aVDVGanV3bk9PRUdOSUxTMnJzWTItTXYzSjBFOWQtT0NNeGdwRU80OHZkRF8wdkdLa042c0VraENYS3dwTlNyOUFlcU9HVVQydWpicEppN3RMaXJZTXMyWThKa3pBaEdmUXh5S2Jxa0drWDl5V2U5d2pxWGp6UUVhUGU2QUZPNm5xS3I3OFNnTXBJS1FTNHFaMjFtQVVIbko5VzJ1MnNEX0lreEZLZ3B0c1RIUDB5bVY3bXJGcUVqTmVPN2NxZGhfcDRDRGswR1lsb2tKZElNQ3dtN3JjSnVPT0EyWXQybjZGdGlNRnltejZZdHhuN1d5?oc=5",
+      "title": "دي لا فوينتي: لن نكتفي بكأس العالم",
+      "youtube": "",
+      "body": "دي لا فوينتي: لن نكتفي بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": 1798279186399,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "يامال يكسر كلمة «دي لا فوينتي»&nbsp;&nbsp;عكاظ",
       "date": "٨ تشرين الأول"
-    },
-    {
-      "id": 1797406260121,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNRDdYX0I5eHB6RUNSQ0xiRWhCSm0xdlJRVkY5Rm9NWUJiTmlwalZOQlVJY1VZaFpuMWN4NnMtM05pZmYzd3ZQbHJia0FlVE9hMURENmRhU0pST2E5bXNvUk8ydmZFZ29UNFJOc25SbjNuc2d5d2htcTFuOG5iMVhDRk5GV3NlRnM3YXA5SVJDd3dEeVZGRzV2MV9kbmlSLVd6ZUMxbkdDWmMyYnJ1S0hzdXRVaGZKcWlqYkI1MlpSWVZHRWhYdWJRRU1wblNUOE5FbHpyWmROZ21OMlNjSkJqclFuR05mX1BNbHpPM1hLMnZBd1FXcHFTMzRmYmZlRi1JWEZ4Q1ktaVNzUGZoZmRnSFB4NF9YSU5LdDR0NkpHbXdIY2w4c3N2ZVhxWUg5RDZ1ZHpsbkFxdXZ1NEtXWS1zRXJoRXJGWXcxOGpuaU04UmZvTTF5NWZHWWpja205MmZob3hiZWhCRGpSc2FlYkhGOVI4LUN4bFZUSTlGQV9rRGxRUzA2emkw?oc=5",
-      "title": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا",
-      "youtube": "",
-      "body": "دي لا فوينتي: متفائل بمشاركة يامال أمام إنجلترا&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "١١ تشرين الثاني"
     }
   ]
 }
