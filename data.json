@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:43:04.471Z",
-  "ticker": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي • فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا",
+  "updatedAt": "2026-12-27T08:31:29.426Z",
+  "ticker": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي • المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798360289106,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Tembah Football",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4yMU9VdnZObC1jeW1MNzhIeC1NSVIwMkd6ZlBKSVl3R2Y5a3FVS0JhaWJjYW9VQkdsMXBtWW1jeGJhMGZJdmxoRktB?oc=5",
+      "title": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي",
+      "youtube": "",
+      "body": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي&nbsp;&nbsp;Tembah Football",
+      "date": "٢٧ كانون الأول"
+    },
+    {
       "id": 1798353135414,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين&nbsp;&nbsp;Kooora",
       "date": "٢٤ تشرين الأول"
-    },
-    {
-      "id": 1797530293765,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "شبكة تواصل الإخبارية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzSnBuWmpZSkV6dVNRNzgxNFlRc0gzb2NYLVB5b2RXWk83aDZjam9tSU1QVEYtTGh1MGhOM3RtcXZPaU9nMjZndU1vcUJWMXE1a0pr?oc=5",
-      "title": "فابيان رويز.. الجندي المجهول الذي يحقق بطولة كل 75 يومًا",
-      "youtube": "",
-      "body": "فابيان رويز.. الجندي المجهول الذي يحقق بطولة كل 75 يومًا&nbsp;&nbsp;شبكة تواصل الإخبارية",
-      "date": "١٧ كانون الأول"
     }
   ]
 }
