@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T00:28:52.142Z",
-  "ticker": "فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا • دي لا فوينتي: نريد البقاء بصدارة التصنيف • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
+  "updatedAt": "2026-12-27T01:33:32.346Z",
+  "ticker": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي • فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا • دي لا فوينتي: نريد البقاء بصدارة التصنيف",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798335211160,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "جريدة البلاد السعودية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPOHJiUnZaa1lRTElRTkE0dXRCemRLUFZfbFFmMThCLXAwREpkc3FnUkw5eHBuYm9Oa201SnRXVWg5dmZVZFNqLXVxSmpNdkFJRmptWEpNaEFjNmt4cHd1Ykl0TWhmQW9JY1BGWXZGcVp5aVN6YTZCNE1tQ2Vvc21hSk04U292V2pockF3NVhFTjZNN3ZwQU1nOERoWlZXUnc5V3p5OW5rWWFhUE5lSUtXM0NTSGlEQ3doN1R6UjRScEZzOEM3MWxCSW56c08tYTNRN2ZQaWVKaUROZUQ5N3d2UTlhZ3Z4blhlejI4UGRGcVlzTDVZR0EwMVAtWGw3eUxsZVBXVVQxTHBGM3RmaVowTG5ub0NEY0RncElzTmZRVXFMZEtYLXJiOUc2ZGMybTI5SnpYZ3hFZzVVZFpGMHBVR2dHUmlSU213cmMyNTdDZjBPa2s4Wmc?oc=5",
+      "title": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
+      "youtube": "",
+      "body": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي&nbsp;&nbsp;جريدة البلاد السعودية",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": 1798320335342,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي!&nbsp;&nbsp;Goal.com",
       "date": "١٢ كانون الأول"
-    },
-    {
-      "id": 1797465391448,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "العربية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPSWxfd1d1M1h6ejVyTll2eDFqNFlDSDZmLVJrSnFyWjQ3bDAtYmVYVGVzSVZMRTB3cmF1YVJzMWRTUFpHRGYtUUdUY1g0YW4zWDNCay1ldS10SWlCOTdlLW9mV3VkNHhnX1ZRUUwxbFNCN1Vnc0lkRmNvaEJsMWFUSm45YldDbE5HWkF0RzBqR0MtQ1RCa21JbXBFUm5jVzJCYms3UkprVGUyUU42TFpCYWF2SlhsUkhnRzdidFZVNVg5VHdxcWNrZDk5dHg3dXFMZ205NzUtbXRQNkNnbWtuQVpHZnAwdnd6NnBwZlROMThUMjlEbmpaSDdzbWc2MHNOLWRVeDhtVDNpcllUdDdWdi0zR2pOTzJsRWN0aWdaNW5EWjVFOUJVVHhmUy1SV2VKN25JUXJDbFM1QlVIcWF1X0JLOWY1NDFrRXplMXZWcklUX0ZNZ3BNeF9qNnAyemVNM0RjcHh4M3pTY2l2T29jTnFUcEZGQVo5eHl1dDBhUmtnaXlodUpEbmxTZmp1RGhYMDl3bFpMVk5TV04zX1dPQjJhTVRVeE1JNUl2b0lSbG5lb2VLenBudW9GeXdNRXl3RnFnVnNWd1E0QWlPbjBtb0R2RVFhQnRVMlhEdlZjVzRNSTA2Z2g3NWxxR0xLZ3JZcmg4eGNXbDBOVzR6c3BjcERESXpJRXV0WlhKekNhdVltUHdYU1A1bUlGeVF3cnZua09Da3Q4UmJjMmI3bjVaNzdLNW1LLVpWa3fSAb8EQVVfeXFMUEpEUnpHYjhtR1hIUWhzM3FRZjY3a3VsZVBEcFNDOG1iM3JtWURnaTNaY19NT1pkdVJpQUxEWWw3REV0bjFoWTEyQ3ZYa1hrcmxpR0pnOExDVGFrRHhYR2tTMHdLMl9YSG9lSWtWMkItSFR5VmNoU2xHcTVkQlFSbzBCdGNfNzFDX3FFYUFBQ2owTWh1ZmdwNmN6Um1ZejVBS1FPN1dGeUdSWkpSWmZzZENzVGJFbXJ2Nml5eFJ3STdsaGJYRnJjREpWTWQwZDVVS1h2WERROTRQSm83YTQ3ZlJDSXIyZVd3Q1AyWElYMEVERmVqdmdHSVphWXlWMm1CaDJaVHFnTDBFcTFWcS11cjVMVmhQS09PMlJaNjJFSlR6c1RzeWZrTVZCUDlCMjB5cHNtbjJwM3Z0OUJOMHJodzJMMHJLNUl4QnhYb2Y2MU5PcTNiVmhISzhSRHZjTE1RS1hoYzA0OWxkSmtUNUdDaE44TlBPMmRIVFlhZ1hLNGxHZnYxNm5wdkFJa0E2OU5iZ3c0QTZCd05GelZzREhHV19OZEhzdllNVWJSMU4wRGllaDN6MlItbXZRN09fd3VDRWpxbmVCTERqZFZhVXd1M3R6SDhrbEN1MVRtSEl6Q3preFROeFZuV2I0UmRIN1JFZHJMeklCeGI3Vzlield4ZVBHdVAtdkxzcHdCUl95eDhuUDZYUUNIdk1BeGpkNUpQUGNoSXFUWllaZlNxUkJRVW9Dclp3STd6dDE4UkhhM2s?oc=5",
-      "title": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع",
-      "youtube": "",
-      "body": "مدرب إسبانيا بعد نهاية السلسلة التاريخية: إنجلترا أعادتنا لأرض الواقع&nbsp;&nbsp;العربية",
-      "date": "١٦ تشرين الثاني"
     }
   ]
 }
