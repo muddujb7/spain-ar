@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:26:50.718Z",
+  "updatedAt": "2026-12-27T10:04:47.168Z",
   "ticker": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي • المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "TlHa8J-rvgo",
+      "title": "2026, año del quinto Europeo sub-19 consecutivo | 🔴 SEFUTBOL",
+      "date": "٢٧ كانون الأول"
+    },
+    {
       "id": "gAag6Iz72t8",
       "title": "Un 2026 a ritmo de golazos en las categorías inferiores femeninas | 🔴 SEFUTBOL",
       "date": "٢٦ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "B1Ju6gVpxm8",
       "title": "2026, un año cargado de golazos en #NuestraBase  🔴 SEFUTBOL",
-      "date": "٢٤ كانون الأول"
-    },
-    {
-      "id": "fTmN3riPUMg",
-      "title": "La magia de la Navidad llega a la Selección | 🔴 SEFUTBOL",
       "date": "٢٤ كانون الأول"
     }
   ],
