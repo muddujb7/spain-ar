@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T05:32:20.070Z",
-  "ticker": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي • فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا • دي لا فوينتي: نريد البقاء بصدارة التصنيف",
+  "updatedAt": "2026-12-27T06:32:16.728Z",
+  "ticker": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي • فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798353135414,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة جدة 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jRnU4bHhMSEoxVW56azhMdEdqS2E2ZFB3ekJPSWNUMHgzd1FLUkpGUXloMTA4LWRUU3NmdTNrZ1huekdKUDZfMkZfa2U2dEJHVHhDOXpjTGpVSHc?oc=5",
+      "title": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية",
+      "youtube": "",
+      "body": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية&nbsp;&nbsp;صحيفة جدة 24",
+      "date": "٢٧ كانون الأول"
+    },
+    {
       "id": 1798335211160,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "فابيان رويز.. الجندي المجهول الذي يحقق بطولة كل 75 يومًا&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "date": "١٧ كانون الأول"
-    },
-    {
-      "id": 1797478149032,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Goal.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQak1UV2wtc0N4bXU2SVcxbE5tNVQ4M3J6cDlaSjFENTJ4TFJZRlBBRUZyWlZBV2t5QWlENlJuSm8zUUptVzhOakpNZERyOWpOYjNoZnE0ZjZmM2VkVFAzaXFOTkVLNWRkb0JhR1hLVXV4U0czQ2pUd0xPSHhaemdVRVhMQWp2SzVPeUZacVJESk5BSkRDU3ZrSGFVZV9qMzVqaWpTc1hTUHIwT0hGT3NxQ2tkV2x4bHRIU18ycjlOcHRfMEF3LS1fNE9sOVVvX3JfZ2c2SnNWT3VfSWJVeHVvX2hKcUV5TkZwOEVfSzB0SEljUzBXeTVhYW4tclZpOFdQbHYwWElRRmZjR0NrdHJHQ182ZzVlNFFaU3M5X2h5LVBiaFhQMTNLZk9ZYVh6NXNTSXM2X2lDSFBSaWxmeVZXdUx1clAzTUVxSG1tbHhLWGQweUExZDR2WGttOUt0N2NhNEgyY0NRRUxLWllaeU9UQzFVZndMNjdJWElVaFFsTVRsQ25aZXF6cWVUYTh0WGtPTkxzb1BaSzJSSHViXzEwc1VtVmh0TFRuTVRsY0w1N1FxOWZMM2NTSWRKQnRqZXctSTRjWHBZc0RSM1RjTHdONVF6Uk0wNmFPOEQ4VGtoN3dyU1VEUGhYMzRMTmpKSllQd3QtVnB2WFB5WVBQLTJmMHJ6cF9pQUxoUWoyVmdwSTd1b1U0azFpVVE2RUVGRlI0eEhjWE5DWUd1Mms0bnMxcnYtZ09zYVB5bXJEbGJ5ZTlxb2pSdHEtNTVvSWktR2prWEN1a1JNQQ?oc=5",
-      "title": "بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي!",
-      "youtube": "",
-      "body": "بعيدًا عن الأضواء.. لامين يامال يعترف بقسوة رحلته نحو المونديال ويكشف ماذا فعل معه دي لا فوينتي!&nbsp;&nbsp;Goal.com",
-      "date": "١٢ كانون الأول"
     }
   ]
 }
