@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:03:57.851Z",
+  "updatedAt": "2026-12-27T14:57:45.573Z",
   "ticker": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي • المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "eWUVH91rbJU",
+      "title": "La Selección de fútbol playa despide un año de éxitos y prepara nuevos desafíos | 🔴 SEFUTBOL",
+      "date": "٢٧ كانون الأول"
+    },
+    {
       "id": "tfFZGLdEEGc",
       "title": "Jesús Velasco despide 2026 con dos títulos | 🔴 SEFUTBOL",
       "date": "٢٧ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "sf1lUIizWKk",
       "title": "Sidi Omar: dos títulos en 2026 y la ambición de seguir creciendo en 2027 | 🔴 SEFUTBOL",
       "date": "٢٦ كانون الأول"
-    },
-    {
-      "id": "tExVNbYFvn4",
-      "title": "La felicitación navideña de Luis de la Fuente: el Mundial, motor para seguir creciendo | 🔴 SEFUTBOL",
-      "date": "٢٥ كانون الأول"
     }
   ],
   "spanishPress": [
