@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T20:24:03.580Z",
-  "ticker": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي • المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
+  "updatedAt": "2026-12-27T20:58:34.593Z",
+  "ticker": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل • دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي • المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798405113965,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صحيفة الرياضية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQbmhjeHZjYnFueGR5YjJQQ0tPTUI4VjlieWstSGJGRlFTaVZIby1KMm1VRTNjbUZSUGV0cEFmdDJFSUNfUlFsdGU4QnB3ZW5MT0djcTZmamhMRHVRMUNGT0tTS1Nxd0o5Y2pFUVpfSk9qanJKMTVQQWlSakN1NTUxQ1VuMWhEYVVob28wN2FfM056eW9vRFFjMDBnTTNuSm9xOTVRalMtWWp4NngtSFJaUERSQjh1dHQwcDBYZkZuSXpJVE91LXQ1NVZoNzNlMnlRRFhGSHNiWGJZblpGNC1QdHJncV9SNjI3WEVRdUFScDVZRTdVSUNRaTlLZ0ItNnZkU0tGV1BGSXFBVXNkUHE5QzFtSkI3X3ppa29aQlFiWE1tbWhJeWotYkdOdjhWTHdGU0tKSmc5S0FXYVN5cXZfdExBRVF4MEoxS0lEcW1fcnJxWEZ2aFRKbkFYWFJheG5TVzRvYWJPMVVCSy1DOHItSTZfckQ2aURYTzlOWi1Ib0NidXVYTjJ4QVZkN2dqVXA5aV9GcVNwZ25BQVkzWGFnNXk2UjFUOHRYZ2xv?oc=5",
+      "title": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل",
+      "youtube": "",
+      "body": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل&nbsp;&nbsp;صحيفة الرياضية",
+      "date": "١٤ تشرين الثاني"
+    },
+    {
       "id": 1798360289106,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي: إسبانيا لا تريد التوقف!&nbsp;&nbsp;الشرق الأوسط",
       "date": "١٧ كانون الأول"
-    },
-    {
-      "id": 1797532397944,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPbkNoQzdDWFBFdXJJRUpkelUwSmhFNTBZQWRXSjdpTERpbEZnWlZzNDNVSk9aeXdqWFFuMldjTVBlSUFrRy1DbVRYVU03NGZjQnAyay1tVE1FcHBHdTZGOTZmMGFtbnRzZ1ZkU01NM0FfYVFYSlNJRmpULWxXMTRSVDVnU2hQOURBODdNdGoyajc0cmE1c3BUeGMyc09qWkJidm1OR01vVjJRM0F4d2RNTjJCUmJ5MENOWnhNN2JKQ1puTEhWWXFScjlJSzZkM09ETnU2QjloaXpBeUNjSHBPcDhfZjFBeWhKR1NGNnRtVEtBNDM4TGZYRjQ3MXRRb0xIY1dKRkluVXlnaWpxV28yWV9vUHcwcVZySFNJMnFGNXBnZ3pFUFBGT1NsS3BnWERvX2RqYmpyMXRtZm1GbzZiX1lsM0FTZEI5LXREcDBjTEF5aS1nek5tWUR2WkRYMWRWQ2lpSndNaG15NFJERzJiLVh4a3hSamQwc1ZCTGRFb0syTkJzLW1kaUFMUzRmaXRtUm5aeEo2dmhDZ2VBNTZBd0FYb3dxM0ZmZHp4Y3FDQXZjREVuNllZNUpSMlJTdEY5OFhsVklZaUtzQUFQUmd4UXlmaXB6cTNPVncxWjdDazc3U3Y4NHFGR1l0TnVVOW5PaTFzSTZMZUxTUFM0TS1UTGF3dlNuREV1dlcyaFJwMzNiOFhLd0UtNFZjTDY3RTl5S21od2c3dllKd3lYUDh1bGJfNkxBdFBKVFhYR2tMMHAwUW1qTzIxbEZFbjdYejR4VTNJVGlTRGlUTFVOTFRyUEliQmwwZ3EybzNqSUlpWQ?oc=5",
-      "title": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين",
-      "youtube": "",
-      "body": "تسريبات الكرة الذهبية.. دي لافوينتي يهزم إنريكي في سباق المدربين&nbsp;&nbsp;Kooora",
-      "date": "٢٤ تشرين الأول"
     }
   ]
 }
