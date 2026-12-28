@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:32:25.753Z",
+  "updatedAt": "2026-12-28T10:42:54.736Z",
   "ticker": "دي لا فوينتي مدرب اسبانيا: عام 2026 سيظل محفوراً في ذاكرتنا.. ونريد الحفاظ على صدارة تصنيف فيفا • دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل • دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "Iuvyl3rXurE",
+      "title": "El Mundial desde dentro: seis minutos para revivir un torneo inolvidable | 🔴 SEFUTBOL",
+      "date": "٢٨ كانون الأول"
+    },
+    {
       "id": "eWUVH91rbJU",
       "title": "La Selección de fútbol playa despide un año de éxitos y prepara nuevos desafíos | 🔴 SEFUTBOL",
       "date": "٢٧ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "gAag6Iz72t8",
       "title": "Un 2026 a ritmo de golazos en las categorías inferiores femeninas | 🔴 SEFUTBOL",
-      "date": "٢٦ كانون الأول"
-    },
-    {
-      "id": "sf1lUIizWKk",
-      "title": "Sidi Omar: dos títulos en 2026 y la ambición de seguir creciendo en 2027 | 🔴 SEFUTBOL",
       "date": "٢٦ كانون الأول"
     }
   ],
