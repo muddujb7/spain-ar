@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:06:07.361Z",
-  "ticker": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • \"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
+  "updatedAt": "2026-12-29T13:29:42.225Z",
+  "ticker": "دي لا فوينتي يكشف رحلته من البطالة إلى التتويج بكأس العالم عبر إعلان صغير • من البطالة لعرش العالم.. دي لا فوينتي يكشف كيف غيّر إعلان صغير حياته • يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,32 @@
   ],
   "news": [
     {
+      "id": 1798550979873,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "جريدة القدس",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhTUlDb1RWNFFzeG9OT3drN3M5Y0R5QUw0WWNEMVZHNjFRTVZGQkxVUHFEV21XN1JPN091NDhmdjc3YzRHMVN1NU4yOERIYldrMVF4OTJFclVDY3VyQ0RoR1M1ZFFfTTNoNkpmUmdraHNkQQ?oc=5",
+      "title": "دي لا فوينتي يكشف رحلته من البطالة إلى التتويج بكأس العالم عبر إعلان صغير",
+      "youtube": "",
+      "body": "دي لا فوينتي يكشف رحلته من البطالة إلى التتويج بكأس العالم عبر إعلان صغير&nbsp;&nbsp;جريدة القدس",
+      "date": "٢٩ كانون الأول"
+    },
+    {
+      "id": 1798550979870,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "www.ajnet.me",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPSnd1OXpDOGhvajBWNHpzaGROemFYdHVUc1JFbW1GS21HT0hSbEZXY0ptU2EtU1NHSkRkQmZmNHpjRGpnMzZZOTMyVV9EQWFwcDdVTkFnTko0VmVfbWtkVUFlXzE2ckFEbFh1bXRITURPbmJ1bzFiallBWWxrX2FYQnZ1RlEtNWpmZzJuOWl4ZzBWVHNTZFBaX0Y1VklJRXJxTlM5cDdRU21lZ1czUURDVVZGaE5XXzlCNlJ4MnJsWW0tMmVsc2duWjVvNFZtQjZaX2FGWEtmSWUxbTh0Qjk0bGF0amNZLTd0NGN0VTBMZU1SWXVTWnRVRXd1REk4d3NwTFpDbWhmODB1aE1MMzV3NHowSXMtUjlxSXhhSWpiWXpYNk95ajZHb0R3Vnk3RHM3ZnRJMVVTOHduZXFzUVJwaDR5VkozZ0ZMNU9OeGE5em0?oc=5",
+      "title": "من البطالة لعرش العالم.. دي لا فوينتي يكشف كيف غيّر إعلان صغير حياته",
+      "youtube": "",
+      "body": "من البطالة لعرش العالم.. دي لا فوينتي يكشف كيف غيّر إعلان صغير حياته&nbsp;&nbsp;www.ajnet.me",
+      "date": "٢٩ كانون الأول"
+    },
+    {
       "id": 1798514092605,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -744,32 +770,6 @@
       "youtube": "",
       "body": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030&nbsp;&nbsp;الجزيرة نت",
       "date": "٩ كانون الأول"
-    },
-    {
-      "id": 1797627599316,
-      "cat": "انتقالات اللاعبين",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الشرق الأوسط",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPWi04RC0wX2d0bXpuaDYyb3BfUFRjWlkzaUh6Tlk1ZmlrTHQ1bHlBdnl4NnVqMzBHUjJySDBwT1BIOU1RQlFZQkN0S1Fyckk4NlBRbm1hMlB6dGZOc0FFQk9BUkw2ZWR1RTJEdXU5X2Vocmxqa3kxTHJ5VldQeVdnNEZESVJqVHBTNGotcEFyWkFEUFgzZzc5NEg5Zi1WSUhwTzkydF9WQ25sMDNHZ0tQUDd6ZlphNjB5RHpkb2JsdmtSTzhpQ2xUQ0VVZm1vMVFqakxtMXZnWHR2dks2NWIzYlVTVGUwS1JkY0pTVWpTRmFyY1hXQktHT2s3U2RSRDZmSGJhVW9QajFLRE12VjdhM1Zkam40bEdsbEd2a0x4bW82d1dVYnlxZGRWN2VoU0VLNEFIYXdhbk51Nl9ZS2s2eTAwUVNIV2pHVXEzVmJMYmpvYW1ibkdQYUpiY0l1THZPTTVpQUxEVU1JSlVaTWF3bVNNY3QwM1ExZTAwWUV1NlhWSWV5bkg2MVJOb0dvR2I4Mnp1Nlh2TDR2d1BWamNON29jemRLLThCeDdGNXNLRkxWcllsRjBBNGlvLUFNcG9PSUxRZ3ZvSDgzQzliUDh0UnNpT212dk1tRmsxa3B4OHhiVUVwWEJ0QmVXb1c5LWIyUDBNUUN5UmNNcldWMVE?oc=5",
-      "title": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة",
-      "youtube": "",
-      "body": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة&nbsp;&nbsp;الشرق الأوسط",
-      "date": "١٨ كانون الأول"
-    },
-    {
-      "id": 1797583124989,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الشرق الأوسط",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAVBVV95cUxNakRxV1oxbEZBTUFIZXZvOUtEU19NT09wNHdFRXFFb09EaERKU1VpRVJ3aS1oSURVRUxxSnVBQ18yUm1ubkFTTDJoaEdQNmpQWlNkRVduWk0wVWVDQ3VUN3podUlubXZEcktVZ1RQU3pWcDJBMVVlckppaDhQRmdlY1EtSlZjSExNTmNvMDlsMUUta1dSZEh4NDNlR0E3bkZmbWxCOHMtc19FOG1BZ0doaV9FcThZdHBfSkhhNEhVSnZGWHZ5U184dkd2ZWhCdUtwVjVXTW1JTGZEQlVOUHFFeEZWMEdPcnRIblJZUVoyeWx5Z1A4U0pqZ3JzOWV1S3lzX29ncDFrQTN3OWRIUUJfVEdydFBMc0pUeXE5eU01bkNBWV9ueWlWZ054QW1RaTBqWldYSUtndjl2aUZEcXNwMnNILU8tVkVpVHF5cXBvY1dTaTJEaVBwX0VlQ0pEQ3hjekRYT1lIdUV1NGtWX2UtOWdpeTZrdnZKZzdRYzVOY1pIMlNlZ0thcFhvTC1oWDZfRllIOGp2SWsxazMwbmdrY0dJenlVVVdfdXlBNGRyNTNMUHdaRmNjT3Mzb29WLVhLbVUwQzBjWi04S2hKVGEtemFOMUMzMmpMM3JNNWJRR1lmS19kZFlGbGV2bkloQXdHVjlpLUtQcHVLd1V3empMT3hzaXhSUHk1alBtaVRROFlhQjlUV0hzTEowQVptd25UZ1BGdTUyelM0Y1lfQU1UR05fZURVMUozVUk0RTQwRENlVTY4UVd5MlFCVC1DaGVfaGpVMjdGQjBPeHRaMkM2LWNRcjNvYVVpTEx2cnY0WDFsdzBWSkpSWUUtdU84bkNtSjk2cA?oc=5",
-      "title": "دي لا فوينتي: مفتاح النجاح تمثل في تحويل إسبانيا إلى «أفضل فريق في العالم»",
-      "youtube": "",
-      "body": "دي لا فوينتي: مفتاح النجاح تمثل في تحويل إسبانيا إلى «أفضل فريق في العالم»&nbsp;&nbsp;الشرق الأوسط",
-      "date": "١٧ كانون الأول"
     }
   ]
 }
