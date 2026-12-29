@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T15:14:17.390Z",
-  "ticker": "دي لا فوينتي يكشف رحلته من البطالة إلى التتويج بكأس العالم عبر إعلان صغير • من البطالة لعرش العالم.. دي لا فوينتي يكشف كيف غيّر إعلان صغير حياته • يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا",
+  "updatedAt": "2026-12-29T16:13:11.028Z",
+  "ticker": "كيف هزمت إنجلترا إسبانيا بسلاح «البريميرليغ»؟ • دي لا فوينتي يكشف رحلته من البطالة إلى التتويج بكأس العالم عبر إعلان صغير • من البطالة لعرش العالم.. دي لا فوينتي يكشف كيف غيّر إعلان صغير حياته",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798560789881,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxNaEJhUWFlWWxHUEhKd2ZfZWJ0eTE4a1BjWGMxZWdzdG1ScjRjS1ZRRE5uc1NRRk5SQXZDZGdJUEk1eFJpbjIwWnY2RHJyZnplTTJ4Z1hsdlh4SnBJc0R3b3l2WWNpZE5DdnlDVUJ2dXFhdEJVMkdDdHBwejZMdVZ1Q2NqcmVhZGhXLXZOa3NSRDRaUC1ybmlMN0N2NFd2U3A0NnNaUWlQT3dYTENmeWF6bC1WQnYtNHNwUFRaSFpjcEt1WEptdVBYcTlKaDM4dHNRUWlrdEVkc19pRW40LVRzU2FrLXE4eGJwYXhrX2lXWUl1c2ZLYVgzVXVnWW54QjZnb2FJTVZqSTE5cjh1QXJTTlFOeVRNQ3EtX0ZJTnNBRkFlWVdxZWFVZGc3ZHFKeWU4RnI4UzVCZjVRbzh6dUdLd0pQMGRvWnpzZ2FwX1lGaWNHWGZIWlhkQkVGUHdwZHk2bV9jN3lmdXA5N1YzcWh0Q0pBcDM5dTdVTGp6cWxpVUNMQnJQM2drX3JnNXR4S3RkYlJNeENBS1hUc3JudHA5c2R3eWsxcW1EV3kzTXVGQzBIdXcxZWV6Ykx5ZWJGVFdxOHVtTFJOR1V4V0ktZFhzUjJRLTJ2MjBSZXJGSHRpTW9lQ01Hejk0N3JOY1RiMU9Oa3g1bTZLYm40M2Y1dGY5bGpGTWtMUEp0TmNN?oc=5",
+      "title": "كيف هزمت إنجلترا إسبانيا بسلاح «البريميرليغ»؟",
+      "youtube": "",
+      "body": "كيف هزمت إنجلترا إسبانيا بسلاح «البريميرليغ»؟&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٢٨ كانون الأول"
+    },
+    {
       "id": 1798550979873,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا&nbsp;&nbsp;الشرق الأوسط",
       "date": "١٩ كانون الأول"
-    },
-    {
-      "id": 1797629421455,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الجزيرة نت",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSXBGVmRqS21ZbVZkVlQ4WmR0YXBoMm54UFMxTXZKSU5tU1JMZHMyZS1DQU01N08zZy1xdDBaNmFwTDJIRjdlYk5Sa3FFMURVaUdrNGVOdjBwdDh1TGhZMVF3NzYzU0RHLS1IVWp1NlQ1TnBfeW1pbzRDNHZ6dzRrVXh2NTUzQndvUENuY0VhcG1Hc3F0S0k0LW4zRXhQUlRIZ2RXNUxOZE1lcUNiaFpsSDBjLXpjM3dEb29oWnh5TTMzbmtZRkhTUjBrdkt1RmNNQUZ0alR3U1VUVG44RjRqN0NQXzltZWpsYjVId1M0TVFHRWNOSWJpRm9ETE5ZMzZBak9JQTJKQWppYUkwLTg4Qg?oc=5",
-      "title": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030",
-      "youtube": "",
-      "body": "\"يجب أن يقام في إسبانيا\".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030&nbsp;&nbsp;الجزيرة نت",
-      "date": "٩ كانون الأول"
     }
   ]
 }
