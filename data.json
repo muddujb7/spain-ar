@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T01:15:02.240Z",
-  "ticker": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • \"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال • إسبانيا تتطلع لتمديد عقد دي لا فوينتي واستضافة نهائي مونديال 2030",
+  "updatedAt": "2026-12-29T03:14:53.434Z",
+  "ticker": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • \"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798514092605,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQRmJFWGlHSGtjeEt2MzA3Tl82QXliR3N5R3BrVEVNMzV1RWc5SGxEYmtiNExLM3M3eGljUG5NWXdVVVNRWE9sbUJXTmVDSFR5TXZJbXdrb3ZBeEMyUEl5VUN6NkVJQ1M3dUVoMUZJR19wY2JRQmZtSVEwZ2xORGV0S0p6dGNkQnZWQkZzaTc3a1hQWUlDNUNZcE1jZkRvdGtYYk1GRENfbUVCT2ZtdzNsNkVScTJIejhpMUhsbmYtTGd1Z2hENmFOaXMwU3lpQmVxQjFBMVJLUXVFM3RyZkFTWUZHcnlUUVB4TjVwdGxHWmN1WFJ1Q18yc1RiaUZxY3NqUlBHWlgzMkhPT3hXeTRrbURvWURwR28zZjNTcXVOY1AxMTNpN2VlT2IyRHpQcTNiT2E1Qnh0dGthTUJOaGZyYlpXcFM3YXg1cUtTNndMTkMzeDdtS0pNOXhhMTBHaGctR0ZKZGFxQUJJbEQ0UF9YQ3gtOVRfWDh4MXNMSEtERi03MllKR3ZGU0NNMWJ6bEM4Tld4bzdERzN0bE0yUFRNT1YwTEU4dEt1VWltbVpqLWVBRnhzWTBROW5EeFlPT1NWaElHSXVzT0I3Z09NZ3c4UklwUDFoeTBsbjVMOHltQ3R0ZGE5azhCYzVYdzl1cXpGZi1xWm4xM3NjM0VObVB0ZmZmcHByLVBXQ3FySjlkalhOT2lDOVRhWWhPYjFYUUxnWUJDTlVnQXhYREJGZjNPMzltSnNUbXFpYnY0d3dxNEc4TUdKNW1sV0lmSjJUempZVVh4cHBWb2NWbmdPazdLVVhQc3hEUm43S1RKQU9MZXNBc05VamU5NXFZZ21nZEZo?oc=5",
+      "title": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا",
+      "youtube": "",
+      "body": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٢٨ كانون الأول"
+    },
+    {
       "id": 1798506901676,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لا فوينتي: مفتاح النجاح تمثل في تحويل إسبانيا إلى «أفضل فريق في العالم»&nbsp;&nbsp;الشرق الأوسط",
       "date": "١٧ كانون الأول"
-    },
-    {
-      "id": 1797579346535,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPbTVvQUtzMlctMkEzZUlvUHF0NWZvajN4M0VyU3V0OWRjYjFSb2VOMDhhemp2LWNKQmVzUktaQmxSUnIwSDF5MnQyN0MtdGtiN2VrNmN2V3liTk04QUFDZVRFN1M4dnU5M0lfQ3hGUkxrOWpUaTQySkFSNGNyTWxsYk80U1FqWnlDT0dONmo0eE9wSm91cXE1akhXb2Rha3J5VjZ5U09UaUVTZnhBcm5JMGNkMHJnaHN4MnpVUHdPSzQ5c2JSSXhQM1REUWk0SFZyekxYSkJfUkQ4RHRMZC12RVRkZERTQ2hiTVdzbXBUQXpXUUJWTzJ0WVZNMjVmekViUVZWNzBDLV9oc01SVE4wMUpPZU16RlZxZDk5MUVwSEJ3aFY3TVYwRXJVWS1qZ3dyUkZ2Ujc5ek1kb0w2QV9jTFFySFJ5bjdBRUdWVTlNMnJxM210MEdxRVVNaUw5THJyRXVnV2RwTEJ2Z0tyaGRwWk4zY2czQ3J0aGtnTmNlaU42RFNSdWRqUmx3QW5FSUxZN2hNM1lKM0F3T20xWVA4eGlsalNpN3RxVlBIUTllbFZuQVlZLVRZRjNrV0t6dnpmSDYzbzV1RVVxaEtGOElQT3hVZTNzckwyVUc1UTZ2Y1d6emNPbGh5YVNKelpKMWk0U2tkbDFheDNoNE9fNHV0NmJOeVQ4TmVLUFV6V3lURmxwWG80VlFGWXo1ZUJuVF9icFF5c2doeUJZeDFLYnZkbEM5TWRFcmdMam1GbkFPd0g5NktmWXVyVzlvT2hadWNiZTRaZWF4RHV4bC1EOVNPb3pRRmY5dHZSdGhYN1o0ZFNSX3l4MEtuMXozbGtHMVZxV2dKTEdfMVRDTGEyYTNoamswZXRndWJNZ0Jha3lvT3UtVl9FQkpmbw?oc=5",
-      "title": "دي لافوينتي يستبعد ثلاثي إسبانيا قبل مواجهة التشيك.. ويختار خليفة أولمو",
-      "youtube": "",
-      "body": "دي لافوينتي يستبعد ثلاثي إسبانيا قبل مواجهة التشيك.. ويختار خليفة أولمو&nbsp;&nbsp;Kooora",
-      "date": "١٢ تشرين الثاني"
     }
   ]
 }
