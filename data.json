@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:11:38.841Z",
+  "updatedAt": "2026-12-29T21:09:00.339Z",
   "ticker": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • من البطالة إلى منصّة العالم.. دي لا فوينتي يكشف كيف تغيّرت حياته بسبب إعلان",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "FbQWnWgqiyM",
+      "title": "𝟮𝟬𝟮𝟲: ‘𝗧𝗵𝗲 𝗲𝗻𝗱’ | 🔴 SEFUTBOL",
+      "date": "٢٩ كانون الأول"
+    },
+    {
       "id": "QDwU9SuBmo0",
       "title": "Christian Méndez felicita la Navidad y mira con entusiasmo al 2027 | 🔴 SEFUTBOL | 🔴 SEFUTBOL",
       "date": "٢٩ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "eWUVH91rbJU",
       "title": "La Selección de fútbol playa despide un año de éxitos y prepara nuevos desafíos | 🔴 SEFUTBOL",
-      "date": "٢٧ كانون الأول"
-    },
-    {
-      "id": "tfFZGLdEEGc",
-      "title": "Jesús Velasco despide 2026 con dos títulos | 🔴 SEFUTBOL",
       "date": "٢٧ كانون الأول"
     }
   ],
