@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T02:39:59.378Z",
-  "ticker": "دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم • من البطالة إلى منصّة العالم.. دي لا فوينتي يكشف كيف تغيّرت حياته بسبب إعلان",
+  "updatedAt": "2026-12-30T03:42:23.126Z",
+  "ticker": "دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت» • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798602141600,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOeldQcUtmUUZyY1piLVhVTU85YXgybFFES2lSU1FxeDFfT1lob2JRaUpEV045Z09kb1RsbVduZVp1T0d5SGdtVkN0akxQUk5SZzRUYUcxbVItV2l1am5wbzFmelNGQ3Q4M0dZblQ3M0NEVko1RzBlWU10aHJhRGVXY0Rqc0gxT1N6S2ItMWtiZE1hdG9haHRRMWZtcEc3MmFwOTd0RE9qejE4ZV94SEg5blZlMVltOEdzelF4NlFMcmo2Wk5wX01EYklvb1MxVjB2Y3RlUFJUbFI1bkJMZ0RMVEpEYlBxNW9OUXQyU2NQR1JpZDhpVnlNd2pzMG1vMkFKSHF2dC14eGFaUDdsRFUtS1g2N1pLV2xqUC0tQWprNTBVWk9pYVlZYnRoNmFGajhlaFlrUlZFc24ybXRhNDZnX0FrdElxMkMzakNtOXZyNmFiWWpFTkVHZkdtZzVta2RjbTlWZUZDampQRG0yUXFndXd4cnliX21oemkzcFhXLVFaUm5vcklQOFdBM0MzRjJSMUJoMkhBMnZJZTdsY0czVUliRDhrcnNLN25IX1hPMnN2M2ZDVlpHaW56R0VUdG9iRGFvc01nZV8zX1lmeDhsQ0RvUnp6VmliMnZ1X1FiSWFCbVd5U1ZHd05IRUV0ZWJ0V0QwbzdRTS1sVHBLMFE?oc=5",
+      "title": "دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت»",
+      "youtube": "",
+      "body": "دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت»&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٢٩ كانون الأول"
+    },
+    {
       "id": 1798575098267,
       "cat": "انتقالات اللاعبين",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة&nbsp;&nbsp;صحيفة الرياضية",
       "date": "٦ تشرين الثاني"
-    },
-    {
-      "id": 1798057659068,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNdzRadFgtTGVQb1drdmo5RVBNcndfcnc1RmRYR2FfQ2tBNWRkeGhjSGh6cXBfRkJtVzhzc2JFNFhMdy1nWmhoYUNsSlZKWC1sSGNvOUx2Z0NNcDdGZkpOU3ZhM0cyQ2lIS3puRHRaTEhOX2FQa3BRdFpRUF9OeFVzTW4tN3VwQ0RqODZIcVdBdGFRaHF6UEc0TGhQS2EzV2NDdEZEZ1MtMWkzTEpsMlF1a2Y2MUQ0WnZ0cUg4NHVEMkZvTXFpWVhkWE5uUEg4OWRod3lDc1o4U2NnVFBlUTJYZDNoOGxZLTU2Rms3T3cwblVpdVEtdXh4emotWldlMkV2OXljUDZGcTJMTWRfLTRoZ29lendFZEExdGs5UlhJQUtXWkRNTFcxekdBbU84V2NVcDFhbUd3M1hwT2RDcnpWalpVcjlSNzNpbTNZZFZDS3puT1U4S1J3blMwUjVjVWZmel94ZmFISV9yU0FhQUJSV0ZMd25PT3BHbWs2LS1wSF9mVmtBRUNNR2RvTlpKdFhqc2VEUzZxTVMtWU5DUGFlNHR5cThBaGNhcGVXQVNjQ0VvRkVpQXA1QzVZU3AxR3dOTGdNRUZzdXliV0tTdWd2eUEzbmhybG9mdkQ2cmFlY0tOUXNNa25vUjEzdGNyaW4teWdLZlMyaHhjZFltRFl2YlFiNVV1SVhEeV9TWXZONkRaSGRtOHhLVTA3cWp1RE8ta0wxcmxEbkJHNHBVQzhTYy1HNDA3ZXNLQWc3bVQxaW9kdjVrblc3amNIN1VYakZ5bENBbXVsdVg1UkZEUnF3NnZteWxMZW8wM2ZBWktfWmhKbExUdTRCNGNIb3ZybDlB?oc=5",
-      "title": "بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا",
-      "youtube": "",
-      "body": "بعد إصابة يامال.. دي لا فوينتي يستدعي \"بديل الطوارئ\" لمعسكر إسبانيا&nbsp;&nbsp;Kooora",
-      "date": "٩ تشرين الثاني"
     }
   ]
 }
