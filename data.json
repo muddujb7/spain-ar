@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:00:31.186Z",
+  "updatedAt": "2026-12-30T23:56:50.817Z",
   "ticker": "دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "Fabián Ruiz, el oro del fútbol español: \"Miro las copas y aún no me lo creo\"",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/31/fabian-ruiz-oro-futbol-espanol-miro-copas-aun-me-creo.html"
+    },
+    {
+      "paper": "Marca",
       "title": "La segunda estrella de España, de la gloria a las viñetas",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/30/segunda-estrella-espana-gloria-vinetas.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "Paco Díez, contundente con la final del Mundial 2030: \"No podemos permitir que nos traten así\"",
       "url": "https://www.marca.com/radio/2026/12/29/paco-diez-contundente-final-mundial-2030-permitir-traten-asi.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "El fútbol español (y el PSG) acaparan los Globe Soccer Awards de Dubái: De la Fuente, Lamine, Luis Enrique, Mbappé, Alexia...",
-      "url": "https://www.marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html"
     },
     {
       "paper": "AS",
