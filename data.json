@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T04:44:24.829Z",
-  "ticker": "دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت» • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة • دي لا فوينتي يتطلع للفوز بأول مباراة لإسبانيا بعد التتويج بكأس العالم",
+  "updatedAt": "2026-12-30T05:42:20.872Z",
+  "ticker": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم • دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت» • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798609338710,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOOHlrcDNsdjlvTFRLREJuV0UzWDN0dHVkaEpGYTJnTkgxTEtlVW1MMS0yU3A5OHdBM0h4Zm5XTzFQQ19yMWlkNjNlVjZoZ0psVW5JU2daZnBjcU9kRkcxRDVqcllMblVfT1R0QllaeS04UTBTejhyVU92YmtFNGY3b0pKZ0hhQTA4M3FvWDlDX28weXY5X1I0d21JWGJnTHJESXlIcm9TLTdaeFJuRXBERWZJd2Rvc3UzaTJLckM5U0VKR3hQLTVVM1lpbWZsSXN3dmhxcWdVNE90QTQtX3FjMVNzQUhWYlh1NXdDcmVKWmgxX3BDNWJDSUNUTXd2WlpVQjlNTU9HNEw2cXZXOVZINTlYN2JlZllYLU9iWG1QSGVjcnNYaVJyaXFib0pqVFFBdjEtOXRvb3d5aHBHZ05pQS1fYUhEeFNTY0VpbFk2bUQ4M3kycl9mV1RWWGUyTGFLcnM1bGVFcDIxbF84V0R5Y1VhcXpsMzdrNmNDY3Y2cGRsR0NOOFFESEpzR3RfeHFqZHJaZ0doUUMxY0s3bGV0d001bVRjME9tRnlKZG9KZU1xVmpDRVhkbVdGZDZER3ZReEp2dS05aHpHaXUyX01IdnpJQkwwOHVvenlvNHJJTWdZZzBOMjN2TFRtMmtmb2d2MnpSM3o3a0dnemlsWnF4SlR1QTljOUtYcS1veEQ0MERlR0xFeGJNdlp2alFQa0M5QVFCcHJPcXRRQlV4V0syakFrcTVZTUQ0Uk9zbmNVZDE3dVVuTzR5aTh5MW1xb2kzbk51UXg0X2I5M3htSl9lTzlpTEZGcXp1QktjTjNUOWY1MGdpQXFoc2R0YjJJVWpzMzM3SldsdDJ3NzdoR01xM2tlX2pfSXRuZ3VtY2hrMnhJMVMtbVVZY0FYdnM?oc=5",
+      "title": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم",
+      "youtube": "",
+      "body": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٢٩ كانون الأول"
+    },
+    {
       "id": 1798602141600,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -757,19 +770,6 @@
       "youtube": "",
       "body": "دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027&nbsp;&nbsp;Kooora",
       "date": "٢٥ كانون الأول"
-    },
-    {
-      "id": 1798060124770,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxON090YWw5RG10QmpxbmY0c05kLVBybGFrZ19OMy1UbjJfbjE2VGV4NXBQT0JWSUtxMDQ4WHlpdThrTjB2ejE4cHpFUWVxRWpvZ0ttb2d4TzhEQ19PN0dxa25lN2ZwRTlsZWs5V0d2dW5DX3hBQ28xQU5mRGxackRBVGoyX1ZQTzI1djlkNVk5SjEyNjFsRU9uZjFOSG5ySTJYUk1uVmJ4N1JLR3Y2cVRyN1ZkYUg1ZkFKTXZtTGU2Ri0yY3Y2TV82azV0NkhWTkJHUjBUY1B0VU5IUFp6Q2M4SVg0QWJKcm5uMEpvVWZuQUlrM0JUT2hhZ1VaaEZidU40OVVBYnlyb0dnT18yaE5JaEhRZlp6bzBLX09YaHU4TVFRRXhPZ2dTaWlaaFI3bVV0cnNLLVliaTlJbzNwUUNCSmMxcHM3eXNwMFBGa2FoazA2cGxjeWVZb1RVVUQ2U2c?oc=5",
-      "title": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة",
-      "youtube": "",
-      "body": "إسبانيا.. دي ​لا فوينتي يستدعي 3 وجوه جديدة&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "٦ تشرين الثاني"
     }
   ]
 }
