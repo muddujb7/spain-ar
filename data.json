@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T06:46:23.091Z",
-  "ticker": "كأس أمم أفريقيا، عودة إيمان خليف، اعتزال ميسي ورونالدو، إسبانيا: الرياضة في 2026... إعجاب واستغراب • استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم • دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت»",
+  "updatedAt": "2026-12-30T07:56:19.830Z",
+  "ticker": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027 • كأس أمم أفريقيا، عودة إيمان خليف، اعتزال ميسي ورونالدو، إسبانيا: الرياضة في 2026... إعجاب واستغراب",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,32 @@
   ],
   "news": [
     {
+      "id": 1798617379265,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOSTBuV0NleGM5OVhDejdldjdEaTNKYkxwWjU5dm8yTGtwYWI2NHRwUjlIX0N5LU83dG92TzFOcjY4VlNqUlNTZGZHaU8wVUVKQWM3OGJkREVHRUtZSi1EeGdmZ2czYzZoS09yQnhvWWMzSjUzT1RIR1FRaGJ2YTc1cTB3dUV0S3BlVmVtN0tTSXhFeEduZzRPLUxSeE4wNlJtQ193VG5TYV85R1N6MXAycXA2NEp3SmNRZXU0T3JFZDRIazd2bERLTVJCbDZrZlRsSG1mMXRiUWdGY0NDbFJTQWN0YXZxWDJ3NllVXzZ1S3F4bDVsMkQtOGFTeTJTUk14SnB4NE9aTVh2QmpHcC1oSnlaanVVUkhVSXhyWWlKRkZMc0VkYzNFVTBIeE12aW0xUHdTelVMc0FuMjVldVVheDc1c0xKS3VQcHpfQmdjbHpSbzVkUVZzRGlJNmx5VUxMMDhSbXdhMDg4N0FfZHZ6Zl9NZU01NkstUDVSZFhZWWlKWGVSaXhVNkY5czRDMlJnc2V2bG85NngxaklDR0lGbTZweDBEMnlwT09ZZ1Joc19xUXdZRFpteEdCemt5V0o0YTlxOE11OVhZUG5jbnAwU0tsYjNxYTFSdGtsR3piS2J4STN5VXo0U2xxbXdDWDJpVENucGpBcjJkWjdESVloZGUtcnl4UEJxRzIyWWMwYXhGalhDTDdWb3NxZGxoaWJEeEhzaHJGREtiYUpWbHppWWlWeXNBMmRpNmJ1Wk1pTFhYckxBcVprSXA1bFM3Z2VMNkVaRC1NYVZBa0pCdGNzMA?oc=5",
+      "title": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
+      "youtube": "",
+      "body": "دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا&nbsp;&nbsp;الشرق الأوسط",
+      "date": "٢٩ كانون الأول"
+    },
+    {
+      "id": 1798617379264,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOZWN2VFdVNXM3c1IwT0VIalF2WC1UeWxJMV9kbTZTdWhBV1ZUTVFnOG5JREI1cGRMd2hiUXg4LU9TWFo3WHkzVVRTZm13UHEwVExaQjlnLWt5SUJLSUZxdWFGTFB1WTZLdUFUWFI3SU5ybzdMb0NtSFZyeG1NWURoTmJNdjNJNm81UnktS1JqUXUtSmZhSG5JZHNLektScnVFaTVuY3NLa2V0emstUzZ1NTZtRUJBMjhQNjdoUUw3UGlBdklXaFlqWkxiV19wRVlxRS01VFIya29nd0dXaUJONkZibWp5a0dtSmRqYTd4elRzcHdzVjBWdVFzalZMRjVFaFIxMXFpMVFELVhIVjFVNk8xblM2anlYXzdKcWVXRk1SWnhncmZyUDJMQzlnSDhDNTc5SndlMVBCTEZpVVg0Q09CNTBNSEZzRnFOdEFxSUtaMGlIYmNuVmZxNE1ZYkQ0UkthYTY2VWNIYkNveDhyS3BaSUo0ZkRnTWVzTEx5OHdRWnYwWW9hUmQ1bDJMWFpOREp5N2RxS0owZngwVnJTbGwtVGhMYUg4amlhY2tmOU5OZXFVZVVsLURXNUtTMmxBSjZ6a3p6ZWlRT1ZFaGJGZjRCb3FlUlZkdC1GUkZNRUJKRGdkb0JDaWRTVjl2aVdSclhkQkYyRm9BSUxKT2RVc0J5bnZ5VENBY00xSzZtUm82c25yX2FzZWllSXo0c1oyaEdtSHdZeXAyMlRRTTRGYmtBOHJQMjBsOHRRYU9TTHVNR00?oc=5",
+      "title": "دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027",
+      "youtube": "",
+      "body": "دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027&nbsp;&nbsp;Kooora",
+      "date": "٢٥ كانون الأول"
+    },
+    {
       "id": 1798613181560,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -743,32 +769,6 @@
       "title": "«أبرزها تدخل ترامب».. 5 مشاهد لن تنساها جماهير كرة القدم في مونديال 2026",
       "youtube": "",
       "body": "«أبرزها تدخل ترامب».. 5 مشاهد لن تنساها جماهير كرة القدم في مونديال 2026&nbsp;&nbsp;صحيفة الخليج",
-      "date": "٢٥ كانون الأول"
-    },
-    {
-      "id": 1798214605386,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الخليج",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNUGg2c0NxdE1IRUwzY3BMY0JYN0FMRnV2a1I5cWxManlNRkFMdnEwZ0NvTUxIODByZTl3QmhCajVHSmZsTEFDNTFWQl9sQzVQSEVwRDRlV01DZl8yTUE4M3BoWVlRUGFhblJvc1dESVU1RGEzWGxXOUNJVWZOOXk3NXlPeGNWMVpWYm9uZnc0VG04Y1F0UmJySk5PZGdpU012WlF0VTZGYTJ0T3NIc3FKSldoUWlKd2ZxMm9ScjU3ekJIbVJwOWdGVHFVVmNXaTRjUlFuVFJlc0ZQdXREMHFjTjhKemVQMGJ3ck81THNFVXFLUzZXVGdFTUp3dEdobmZmblBVbHZnTTBycjBaR0g4Q3B4aGJWclpibXZFY2U3aDViYzF0NzRsX1F0N2NuaXZVUmJDR3FnQ0NBUUtfdTQ5NmVFNy1fbFdRSDNrSkswSzlIS0FDVkkwZUNod2szS1FERHc2MXEyUUNRcWlxUzFFaXVkYWJRd2NEcVNuLV9Cazh0bXc4UktaMVllaldFUlBndlBHNDNJaUhPNllhbDJWR3ZDWWh4UUpiVTI1NzRkV1dLRlpxSTZVXzFjTVNXSEJRakpVUVRZLURpR1l0SHI1aDF3WkdhSUowMVJ5eDZmTUNudHNNOHhZVlBqSHBfZVhtRWdDSkZGY1N5VjNGT1QxR1RQU0xPTEhUeGNVUFV1cUlHRERnYVc0VjhSOXJ1dVhJVE1jUmlKX3NxM2RoUmlGeHVocVpJMmZ4c0JwWThGOWludGFyR0sxcjRGV3lSOXZ3NnJXSU1ZQi1XQ2NrNUxOMDVWQXNiUnlXeWtVTjM4SDlzWVRzcmt5VUUyY0N5Qjh6MWdDYjJHUDVIX1RrT1pz?oc=5",
-      "title": "رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026",
-      "youtube": "",
-      "body": "رحيل الكبار وصعود الأبطال.. 4 أحداث تاريخية زلزلت عالم كرة القدم في 2026&nbsp;&nbsp;صحيفة الخليج",
-      "date": "٢٥ كانون الأول"
-    },
-    {
-      "id": 1798208004734,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Goal.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQamJoaGd0a293VTlSbXBPRXdmRXo3VWVaV0dxdl84S1dIYzVwbld0ZW14dmUzS3luRzJhWHgwakp0OGtmZWctTUN3aHRJUTgxWVU0NEJJOEpTS2pXYTBSb3VWZDhZbF90WmZXVlhJamFtQ2tFaDdhQl9Kd0lnOTRlMThiVlA0NmlrcGMxZXhyZGtwVUtUVm5oWW1vbS13RVk5ZzhHYmR1VjN3M1JHdzZoVHZubVFNTk9nRzJocmpJS1IwT1p2cFN4RGVPODJ2RUZWdDFzSnpBTFNXbDdUZGJOUDJjeGJzXzhxbUFtd09tYlFoVGJsWF9LcndfUXV1a2pZSktKaGtZd0k3U3l5SmczeFB5cERLa2d6Vng4NUpaaFNOWFBoMWNyRkI2OWViMFFGelZXY0cwYWVJbm5nSUhidEMxMTVHOVVjMy1SbVMzVVZ3OFZEQTgzUGkyX0h3aWpCVU90MUthMURVaUJMNF91MGVvWXYwS3Z0NVFQaTl3OUFCcldFWmFmeGF4UHFFWnhwTDh6Y1lsWDIwQjhZUHZNT0lfb0M1OHNVTllwek80ZGRQVjlGcy1RbWNCMEczbWswb3lZTnpTYjlZQi1YOVJLOFd3?oc=5",
-      "title": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027",
-      "youtube": "",
-      "body": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027&nbsp;&nbsp;Goal.com",
       "date": "٢٥ كانون الأول"
     }
   ]
