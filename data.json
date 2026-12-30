@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:36:49.503Z",
+  "updatedAt": "2026-12-30T11:31:10.117Z",
   "ticker": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "9pn63eTzQD8",
+      "title": "El amigo invisible de la Selección con Cucurella, Pedro Porro, David Raya y Alex Baena | 🔴 SEFUTBOL",
+      "date": "٣٠ كانون الأول"
+    },
+    {
       "id": "RWSPB9h6pgs",
       "title": "Los deseos de Clàudia Pons para estas Navidades y el 2027 | 🔴 SEFUTBOL",
       "date": "٣٠ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "rKS-JExbDXc",
       "title": "España volvió a tocar el cielo en 2026 en el Mundial sub-20 femenino | 🔴 SEFUTBOL",
-      "date": "٢٨ كانون الأول"
-    },
-    {
-      "id": "Iuvyl3rXurE",
-      "title": "El Mundial desde dentro: seis minutos para revivir un torneo inolvidable | 🔴 SEFUTBOL",
       "date": "٢٨ كانون الأول"
     }
   ],
