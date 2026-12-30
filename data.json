@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T05:42:20.872Z",
-  "ticker": "استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم • دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت» • دي لا فوينتي: لم أتوقع انتقال رودري لبرشلونة",
+  "updatedAt": "2026-12-30T06:46:23.091Z",
+  "ticker": "كأس أمم أفريقيا، عودة إيمان خليف، اعتزال ميسي ورونالدو، إسبانيا: الرياضة في 2026... إعجاب واستغراب • استبعاد ثنائي برشلونة من تشكيلة إسبانيا مع 4 تغييرات بعد التتويج بكأس العالم • دي لا فوينتي يشيد بكرواتيا قبل «مواجهة سبليت»",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -382,6 +382,19 @@
   ],
   "news": [
     {
+      "id": 1798613181560,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "France 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizARBVV95cUxNcC1kUXpkZ2Utd1Vyd0s2NHFjSlVMWjJiajZNNEdVd0NGVndfWlBDVWI4YTRCdW90dEF5QTgyZnNOb0NWSTVjOWtvQnROOEFNMjZXY1RVWlQtcGNhM1VjeUFnY2htREo4dDRiTU16U1ZJRDF2M2lacGVDS18yS1d3ZWhmangxSjhxVG5EUHdqY2sybVJTdHRPV1lFNGhVMVIyQjlORFhwWTFnZTFtbGx3bGhHdm5GWUIyRUhMY2FVSjFDRFBaZXJ0dWRjWkQ4Z1ZyNlo0cFJJRXd4RmFvNHY0WEFKaUx5SFhOcTNlNW1GQWk3S0J0ZFc4NVVSZ2NrRDM5bW1fUGNROVFhVWR0VU14MU9YVVdxUm9ucEtFcS1ZVUpQU25ZMmRaek8xYXk5QXc4S0F5bUlvcVJzZ2NNS2ZwOEI4bWZ1VkplYzQ3QlZCbVVtc1NJcXdNTUtQU01DNDFwMWwxeW5EcGJGUDNEMzVDNG1aWm5veUd4NjRFUWtNTzdkbzFoZEJqX0NjVE9veGZoako2ek9FVE5TQzVJSERRNjN2ZVVncEdCbVRjVllwVzQ0eGtVejA0NkZjZnpqZTZtc3E2UmVrYjVRWmZYTWNCOWk4eG1IdWVReWFiUjhyNFI0TFVQaERodVpVaG5Ucmt2QUFva0ttTmNISG84Y2ZqSXBKTUtNb1E0X3RleHJZWTdHNFFVMjM5dDNRUEdzY3pCVzJ5MHhMNHloOEtkZlc2QThlb3pwTEJHX0xWVU5NYXY5d3gxeGowazY3T2M?oc=5",
+      "title": "كأس أمم أفريقيا، عودة إيمان خليف، اعتزال ميسي ورونالدو، إسبانيا: الرياضة في 2026... إعجاب واستغراب",
+      "youtube": "",
+      "body": "كأس أمم أفريقيا، عودة إيمان خليف، اعتزال ميسي ورونالدو، إسبانيا: الرياضة في 2026... إعجاب واستغراب&nbsp;&nbsp;France 24",
+      "date": "٣٠ كانون الأول"
+    },
+    {
       "id": 1798609338710,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -756,19 +769,6 @@
       "title": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027",
       "youtube": "",
       "body": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027&nbsp;&nbsp;Goal.com",
-      "date": "٢٥ كانون الأول"
-    },
-    {
-      "id": 1798204999518,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Kooora",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOZWN2VFdVNXM3c1IwT0VIalF2WC1UeWxJMV9kbTZTdWhBV1ZUTVFnOG5JREI1cGRMd2hiUXg4LU9TWFo3WHkzVVRTZm13UHEwVExaQjlnLWt5SUJLSUZxdWFGTFB1WTZLdUFUWFI3SU5ybzdMb0NtSFZyeG1NWURoTmJNdjNJNm81UnktS1JqUXUtSmZhSG5JZHNLektScnVFaTVuY3NLa2V0emstUzZ1NTZtRUJBMjhQNjdoUUw3UGlBdklXaFlqWkxiV19wRVlxRS01VFIya29nd0dXaUJONkZibWp5a0dtSmRqYTd4elRzcHdzVjBWdVFzalZMRjVFaFIxMXFpMVFELVhIVjFVNk8xblM2anlYXzdKcWVXRk1SWnhncmZyUDJMQzlnSDhDNTc5SndlMVBCTEZpVVg0Q09CNTBNSEZzRnFOdEFxSUtaMGlIYmNuVmZxNE1ZYkQ0UkthYTY2VWNIYkNveDhyS3BaSUo0ZkRnTWVzTEx5OHdRWnYwWW9hUmQ1bDJMWFpOREp5N2RxS0owZngwVnJTbGwtVGhMYUg4amlhY2tmOU5OZXFVZVVsLURXNUtTMmxBSjZ6a3p6ZWlRT1ZFaGJGZjRCb3FlUlZkdC1GUkZNRUJKRGdkb0JDaWRTVjl2aVdSclhkQkYyRm9BSUxKT2RVc0J5bnZ5VENBY00xSzZtUm82c25yX2FzZWllSXo0c1oyaEdtSHdZeXAyMlRRTTRGYmtBOHJQMjBsOHRRYU9TTHVNR00?oc=5",
-      "title": "دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027",
-      "youtube": "",
-      "body": "دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027&nbsp;&nbsp;Kooora",
       "date": "٢٥ كانون الأول"
     }
   ]
