@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:45:26.695Z",
+  "updatedAt": "2026-12-30T09:39:57.133Z",
   "ticker": "\"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا • دي لافوينتي: إسقاط فرنسا يتصدر قائمة أحلام إسبانيا في 2027",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "RWSPB9h6pgs",
+      "title": "Los deseos de Clàudia Pons para estas Navidades y el 2027 | 🔴 SEFUTBOL",
+      "date": "٣٠ كانون الأول"
+    },
+    {
       "id": "FbQWnWgqiyM",
       "title": "𝟮𝟬𝟮𝟲: ‘𝗧𝗵𝗲 𝗲𝗻𝗱’ | 🔴 SEFUTBOL",
       "date": "٢٩ كانون الأول"
@@ -56,11 +61,6 @@
       "id": "Iuvyl3rXurE",
       "title": "El Mundial desde dentro: seis minutos para revivir un torneo inolvidable | 🔴 SEFUTBOL",
       "date": "٢٨ كانون الأول"
-    },
-    {
-      "id": "eWUVH91rbJU",
-      "title": "La Selección de fútbol playa despide un año de éxitos y prepara nuevos desafíos | 🔴 SEFUTBOL",
-      "date": "٢٧ كانون الأول"
     }
   ],
   "spanishPress": [
