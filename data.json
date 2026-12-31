@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T07:58:57.598Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
+  "updatedAt": "2026-12-31T09:41:35.644Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • فابيان رويز يكشف سر تفوق باريس سان جيرمان وإسبانيا • دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "Las 12 campanadas del deporte en 2026",
+      "url": "https://www.marca.com/otros-deportes/2026/12/31/12-campanadas-deporte-2026.html"
+    },
+    {
+      "paper": "Marca",
       "title": "2026, el año de la felicidad",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/31/2026-ano-felicidad.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "La 'Españadependencia' del Oporto",
       "url": "https://www.marca.com/futbol/liga-portuguesa/2026/12/31/espanadependencia-oporto.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "Fabián Ruiz, el oro del fútbol español: \"Miro las copas y aún no me lo creo\"",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/31/fabian-ruiz-oro-futbol-espanol-miro-copas-aun-me-creo.html"
     },
     {
       "paper": "AS",
@@ -492,6 +492,19 @@
   ],
   "news": [
     {
+      "id": 1798710092933,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "winwin",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPdGZRWHpjVzA5cjhsY3Z3MmdzV2Q1dDZVRzNGLW1GdXdGbTZadkFJc19wa1h4RGlnbjY3RXhKWE1haV9ZYTEwTnVNLUEzRVZRdTFYSmVfNzVTeVBJaHBweUV4ajNEQ2tmWktPYkZNRFZvZ1FUZ0VQbWVrbE1nRFlncUxtZEZqelpwRW9kbTJUbkhFdjhVYjZ1TjU0S2UxZU9Ra2tXN1hhbnJUNG9BUEdSTGc0RkVYU3ZxOG5aLXJHQlRlV3RqbG1EN2Q1MHprLW1QTm9lUm9PSExCNVVLbzBudzR1YWxqSzFLc1FpZGREeGlrdUY1b3ZXaU5heWNDOXRmUjB0WWFlX1N6ZkJIbzdabzJCendxX0JTUGRqNkI4b04tMDBjcm5aMHVxRGZNbXROZVVRLUNlWkRtbTFqbC1PaVRSOUtTR3cyNWR6TUdVTUUya0I5TktsaWc1NHFNcG12OTZ3ck5ZdFJMUS13ZzdTN3hFeEFfNUxlWGszaEo0NkFzdlBvXzk1RDFwM1pOenkzTjFMcDMwUWowTnBRMnVhaHo4ZmZUVTdDa2luYjJ2VXZQNFp1SFk1ZE5QSUtBdUxZSmlyNW9QQkRScFFGVDh3?oc=5",
+      "title": "فابيان رويز يكشف سر تفوق باريس سان جيرمان وإسبانيا",
+      "youtube": "",
+      "body": "فابيان رويز يكشف سر تفوق باريس سان جيرمان وإسبانيا &nbsp;&nbsp;",
+      "date": "٣١ كانون الأول"
+    },
+    {
       "id": 1798634076629,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -866,19 +879,6 @@
       "title": "أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
       "youtube": "",
       "body": "أخبار | دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا&nbsp;&nbsp;FilGoal",
-      "date": "٢٥ كانون الأول"
-    },
-    {
-      "id": 1798230381579,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "FilGoal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPV0xKRl9jU3JlUUczd19NWTVUdEJfUzc5UWRZcDVNMnlHcnVsaEFvQmFEcENWN0ctZFRzR0dPRDA0dEtiQkF4eGdBYnpMcmpTSEY3VlVraWkxMXY1bXV6T0xXWGVYMm5mREpIdm9lQ2FxN3cyblpxWFFpTlZZMUROVXFOU2dVOHdtLWhJeTBuRXBYZU14ODVyYzA4NjJuVGwycEVsLXl0eEpLdEdLYjJ5cGVWZXhHYjVncktyNHhsRHQzbTNSTU56ZXJlS29TVjY4TW9wOW1jUDhoTlZEa2pDLVhCODNacGdKUFl3U21hLWlocDl2Q3p4OW1sLVNxOVJ6QjBSejVyS3RQcTZUUFltYW1zQVQ4TmxvVHYzMkpJVmg0Zk1aa2J4WjNKa0N6aWVqamlLaUg0U2g2Vy1JSDNrS3Y0c2NhTFZTN3N3ZFp6QnhhWDdhM2NDSGt5RXdDSEt0bF9BSm1UY0xWVVVESnlDSVNQbW5MazZfR1pLbEhPMkN3UXhwOGlSQ2czWVZQMElxSEVQcGFETkNHbmlXTVYwNmxjdTBVQVN1Q2tlWHFlUjFrRmpXNmVpUUNzZ0dfNTJaeXR1ckhHeW1nZWN6Qkx5SmsxZ1Ntc2M5VWlTWTBOY2pFWGNiMlROUEdzbzJHcnNVNV9WUmZ5ZDQ2RHExNmNKWVg2N3hIN3RFd2FOUG53M2FvUms1Tk5oOVd6ejVFT1J1NmFpWWozLTRCT1JhRHlOcFNpZWJFM196LUJ0TFN0SlB5elFVSTJOdllCUlNSck4yWHc1VnFtMXpQX0JfZVc5cVNVYTF0OVhJSTRLZy1XMNIB7wRBVV95cUxPV0xKRl9jU3JlUUczd19NWTVUdEJfUzc5UWRZcDVNMnlHcnVsaEFvQmFEcENWN0ctZFRzR0dPRDA0dEtiQkF4eGdBYnpMcmpTSEY3VlVraWkxMXY1bXV6T0xXWGVYMm5mREpIdm9lQ2FxN3cyblpxWFFpTlZZMUROVXFOU2dVOHdtLWhJeTBuRXBYZU14ODVyYzA4NjJuVGwycEVsLXl0eEpLdEdLYjJ5cGVWZXhHYjVncktyNHhsRHQzbTNSTU56ZXJlS29TVjY4TW9wOW1jUDhoTlZEa2pDLVhCODNacGdKUFl3U21hLWlocDl2Q3p4OW1sLVNxOVJ6QjBSejVyS3RQcTZUUFltYW1zQVQ4TmxvVHYzMkpJVmg0Zk1aa2J4WjNKa0N6aWVqamlLaUg0U2g2Vy1JSDNrS3Y0c2NhTFZTN3N3ZFp6QnhhWDdhM2NDSGt5RXdDSEt0bF9BSm1UY0xWVVVESnlDSVNQbW5MazZfR1pLbEhPMkN3UXhwOGlSQ2czWVZQMElxSEVQcGFETkNHbmlXTVYwNmxjdTBVQVN1Q2tlWHFlUjFrRmpXNmVpUUNzZ0dfNTJaeXR1ckhHeW1nZWN6Qkx5SmsxZ1Ntc2M5VWlTWTBOY2pFWGNiMlROUEdzbzJHcnNVNV9WUmZ5ZDQ2RHExNmNKWVg2N3hIN3RFd2FOUG53M2FvUms1Tk5oOVd6ejVFT1J1NmFpWWozLTRCT1JhRHlOcFNpZWJFM196LUJ0TFN0SlB5elFVSTJOdllCUlNSck4yWHc1VnFtMXpQX0JfZVc5cVNVYTF0OVhJSTRLZy1XMA?oc=5",
-      "title": "دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا",
-      "youtube": "",
-      "body": "دي لا فوينتي: نريد الحفاظ على صدارة تصنيف فيفا.. وعام 2027 يحمل تحديات جديدة لإسبانيا&nbsp;&nbsp;FilGoal",
       "date": "٢٥ كانون الأول"
     }
   ]
