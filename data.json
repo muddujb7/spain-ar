@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T00:35:42.996Z",
-  "ticker": "دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
+  "updatedAt": "2026-12-31T01:44:26.596Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -378,6 +378,116 @@
       "scoreHome": 0,
       "scoreAway": 0,
       "minute": ""
+    },
+    {
+      "id": "espn_401861175",
+      "home": "إسبانيا",
+      "away": "إنجلترا",
+      "iso": "2026-11-15T19:45Z",
+      "status": "finished",
+      "scoreHome": 2,
+      "scoreAway": 3,
+      "minute": "FT",
+      "competition": "دوري الأمم الأوروبية"
+    },
+    {
+      "id": "espn_401861148",
+      "home": "التشيك",
+      "away": "إسبانيا",
+      "iso": "2026-11-12T19:45Z",
+      "status": "finished",
+      "scoreHome": 0,
+      "scoreAway": 2,
+      "minute": "FT",
+      "competition": "دوري الأمم الأوروبية"
+    },
+    {
+      "id": "espn_401861137",
+      "home": "كرواتيا",
+      "away": "إسبانيا",
+      "iso": "2026-10-06T18:45Z",
+      "status": "finished",
+      "scoreHome": 1,
+      "scoreAway": 2,
+      "minute": "FT",
+      "competition": "دوري الأمم الأوروبية"
+    },
+    {
+      "id": "espn_401861118",
+      "home": "إسبانيا",
+      "away": "التشيك",
+      "iso": "2026-10-03T18:45Z",
+      "status": "finished",
+      "scoreHome": 3,
+      "scoreAway": 1,
+      "minute": "FT",
+      "competition": "دوري الأمم الأوروبية"
+    },
+    {
+      "id": "espn_401861084",
+      "home": "إسبانيا",
+      "away": "كرواتيا",
+      "iso": "2026-09-29T18:45Z",
+      "status": "finished",
+      "scoreHome": 4,
+      "scoreAway": 1,
+      "minute": "FT",
+      "competition": "دوري الأمم الأوروبية"
+    },
+    {
+      "id": "espn_401861066",
+      "home": "إنجلترا",
+      "away": "إسبانيا",
+      "iso": "2026-09-26T18:45Z",
+      "status": "finished",
+      "scoreHome": 2,
+      "scoreAway": 3,
+      "minute": "FT",
+      "competition": "دوري الأمم الأوروبية"
+    },
+    {
+      "id": "espn_760517",
+      "home": "إسبانيا",
+      "away": "الأرجنتين",
+      "iso": "2026-07-19T19:00Z",
+      "status": "finished",
+      "scoreHome": 1,
+      "scoreAway": 0,
+      "minute": "AET",
+      "competition": "كأس العالم"
+    },
+    {
+      "id": "espn_760514",
+      "home": "فرنسا",
+      "away": "إسبانيا",
+      "iso": "2026-07-14T19:00Z",
+      "status": "finished",
+      "scoreHome": 0,
+      "scoreAway": 2,
+      "minute": "FT",
+      "competition": "كأس العالم"
+    },
+    {
+      "id": "espn_760511",
+      "home": "إسبانيا",
+      "away": "بلجيكا",
+      "iso": "2026-07-10T19:00Z",
+      "status": "finished",
+      "scoreHome": 2,
+      "scoreAway": 1,
+      "minute": "FT",
+      "competition": "كأس العالم"
+    },
+    {
+      "id": "espn_760506",
+      "home": "البرتغال",
+      "away": "إسبانيا",
+      "iso": "2026-07-06T19:00Z",
+      "status": "finished",
+      "scoreHome": 0,
+      "scoreAway": 1,
+      "minute": "FT",
+      "competition": "كأس العالم"
     }
   ],
   "news": [
