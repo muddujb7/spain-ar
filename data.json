@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:48:17.824Z",
+  "updatedAt": "2026-12-31T07:58:57.598Z",
   "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "2026, el año de la felicidad",
+      "url": "https://www.marca.com/futbol/seleccion/2026/12/31/2026-ano-felicidad.html"
+    },
+    {
+      "paper": "Marca",
       "title": "La 'Españadependencia' del Oporto",
       "url": "https://www.marca.com/futbol/liga-portuguesa/2026/12/31/espanadependencia-oporto.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "Fabián Ruiz, el oro del fútbol español: \"Miro las copas y aún no me lo creo\"",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/31/fabian-ruiz-oro-futbol-espanol-miro-copas-aun-me-creo.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "La segunda estrella de España, de la gloria a las viñetas",
-      "url": "https://www.marca.com/futbol/seleccion/2026/12/30/segunda-estrella-espana-gloria-vinetas.html"
     },
     {
       "paper": "AS",
