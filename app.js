@@ -1102,21 +1102,21 @@ function updateHeroMatchDisplay() {
     const eventsEl = document.getElementById('heroLiveEvents');
 
     if (m.status === 'live') {
-        badgeEl.innerHTML = `<span class="live-badge">🔴 مباشر الآن • ${m.tourney}</span>`;
+        badgeEl.innerHTML = `<span class="live-badge">🔴 مباشر الآن • ${escapeHTML(m.tourney)}</span>`;
         cdEl.style.display = 'none';
         soonEl.style.display = 'none';
         scoreEl.style.display = 'block';
         document.getElementById('heroLiveScore').innerText = `${m.scoreHome} - ${m.scoreAway}`;
         document.getElementById('heroLiveMinute').innerText = `⏱️ ${m.minute || 'جارية الآن'}`;
     } else if (m.status === 'finished') {
-        badgeEl.innerHTML = `<span class="finished-badge">🏁 انتهت المباراة • ${m.tourney}</span>`;
+        badgeEl.innerHTML = `<span class="finished-badge">🏁 انتهت المباراة • ${escapeHTML(m.tourney)}</span>`;
         cdEl.style.display = 'none';
         soonEl.style.display = 'none';
         scoreEl.style.display = 'block';
         document.getElementById('heroLiveScore').innerText = `${m.scoreHome} - ${m.scoreAway}`;
         document.getElementById('heroLiveMinute').innerText = m.minute || 'النتيجة النهائية';
     } else {
-        badgeEl.innerHTML = `<span class="match-badge">${m.tourney}</span>`;
+        badgeEl.innerHTML = `<span class="match-badge">${escapeHTML(m.tourney)}</span>`;
         scoreEl.style.display = 'none';
         const diff = new Date(m.iso).getTime() - Date.now();
         if (diff <= 0) {
@@ -1129,7 +1129,7 @@ function updateHeroMatchDisplay() {
     }
 
     if ((m.status === 'live' || m.status === 'finished') && m.liveEvents && m.liveEvents.trim()) {
-        eventsEl.innerHTML = m.liveEvents.trim().split('\n').filter(Boolean).map(l => `<div class="live-event-item">${l}</div>`).join('');
+        eventsEl.innerHTML = m.liveEvents.trim().split('\n').filter(Boolean).map(l => `<div class="live-event-item">${escapeHTML(l)}</div>`).join('');
         eventsEl.style.display = 'block';
     } else {
         eventsEl.style.display = 'none';
@@ -1991,7 +1991,7 @@ window.openAdminTab = function(tabId) {
 
 function populateMatchSelect() {
     const sel = document.getElementById('editMatchSelect');
-    sel.innerHTML = matches.map((m, i) => `<option value="${i}">${m.home} × ${m.away} (${m.tourney})</option>`).join('');
+    sel.innerHTML = matches.map((m, i) => `<option value="${i}">${escapeHTML(m.home)} × ${escapeHTML(m.away)} (${escapeHTML(m.tourney)})</option>`).join('');
     loadMatchForm();
 }
 
