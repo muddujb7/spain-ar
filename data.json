@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T13:50:33.350Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • 2026... عام الهيمنة الإسبانية على كرة القدم العالمية • فابيان رويز يكشف سر تفوق باريس سان جيرمان وإسبانيا • دي لا فوينتي: إسبانيا لا تريد التوقف!",
+  "updatedAt": "2026-12-31T20:27:58.274Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • من البطالة إلى المجد.. حكاية إعلان صغير غير حياة أفضل مدرب في العالم • 2026... عام الهيمنة الإسبانية على كرة القدم العالمية • فابيان رويز يكشف سر تفوق باريس سان جيرمان وإسبانيا",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -81,6 +81,11 @@
     },
     {
       "paper": "AS",
+      "title": "De la Fuente: “Les he dicho cosas que no les ha dicho ningún otro entrenador”",
+      "url": "https://as.com/futbol/seleccion/de-la-fuente-les-he-dicho-cosas-que-no-les-ha-dicho-ningun-otro-entrenador-f202612-n/"
+    },
+    {
+      "paper": "AS",
       "title": "España Sub-17 - Senegal Sub-17: resumen, goles y resultado",
       "url": "https://as.com/futbol/seleccion/espana-sub-17-senegal-sub-17-en-directo-semifinales-del-mundial-sub-17-hoy-en-vivo-f202612-d/"
     },
@@ -88,11 +93,6 @@
       "paper": "AS",
       "title": "A la Sub-17 le espera un ‘coco’ después del Mundial",
       "url": "https://as.com/futbol/a-la-sub-17-le-espera-un-coco-despues-del-mundial-f202612-n/"
-    },
-    {
-      "paper": "AS",
-      "title": "¿Cuál fue la clave de la derrota ante Inglaterra?",
-      "url": "https://as.com/futbol/seleccion/cual-fue-la-clave-de-la-derrota-ante-inglaterra-f202611-n/"
     }
   ],
   "autoAbsences": [],
@@ -492,6 +492,19 @@
   ],
   "news": [
     {
+      "id": 1798748877013,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "صدى البلد",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aOTVKT0RiRmx6QU81S21scVhlSHM0VjJoZjhKd3oxRDYyMFlVdU44aEozaHRHWm5jbm4tMHZwSmFsUHRGMzd3?oc=5",
+      "title": "من البطالة إلى المجد.. حكاية إعلان صغير غير حياة أفضل مدرب في العالم",
+      "youtube": "",
+      "body": "من البطالة إلى المجد.. حكاية إعلان صغير غير حياة أفضل مدرب في العالم &nbsp;&nbsp;",
+      "date": "٣١ كانون الأول"
+    },
+    {
       "id": 1798713565689,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -866,19 +879,6 @@
       "title": "دي لا فوينتي: لن نكتفي بكأس العالم",
       "youtube": "",
       "body": "دي لا فوينتي: لن نكتفي بكأس العالم&nbsp;&nbsp;الشرق الأوسط",
-      "date": "٢٦ كانون الأول"
-    },
-    {
-      "id": 1798279186399,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "بوابة الأهرام",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUlJobHdIU0FTU2FkdG9KcFNPZ1AtN0xnUnNwbXVQNllKUktoLTA1dHV4TFIydEhFMU5Bd0hMay1NOUtSa2ljLXhpbVprRHI5X2lZT0Rn?oc=5",
-      "title": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي",
-      "youtube": "",
-      "body": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي بعد عام استثنائي&nbsp;&nbsp;بوابة الأهرام",
       "date": "٢٦ كانون الأول"
     }
   ]
