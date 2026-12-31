@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:44:26.596Z",
+  "updatedAt": "2026-12-31T06:48:17.824Z",
   "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي: إسبانيا لا تريد التوقف! • \"الهدف فرنسا\" .. دي لا فوينتي يحدد أهداف إسبانيا في 2027 • دي لا فوينتي يشيد بمنتخب إسبانيا رغم الخسارة أمام إنجلترا",
   "fifaRanking": {
     "rank": 1,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "La 'Españadependencia' del Oporto",
+      "url": "https://www.marca.com/futbol/liga-portuguesa/2026/12/31/espanadependencia-oporto.html"
+    },
+    {
+      "paper": "Marca",
       "title": "Fabián Ruiz, el oro del fútbol español: \"Miro las copas y aún no me lo creo\"",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/31/fabian-ruiz-oro-futbol-espanol-miro-copas-aun-me-creo.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "La segunda estrella de España, de la gloria a las viñetas",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/30/segunda-estrella-espana-gloria-vinetas.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "Paco Díez, contundente con la final del Mundial 2030: \"No podemos permitir que nos traten así\"",
-      "url": "https://www.marca.com/radio/2026/12/29/paco-diez-contundente-final-mundial-2030-permitir-traten-asi.html"
     },
     {
       "paper": "AS",
