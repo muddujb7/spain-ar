@@ -1502,17 +1502,83 @@ window.publishDraftNow = async function(id) {
 function renderSidebarSchedule() {
     const box = document.getElementById('sidebarSchedule');
     box.innerHTML = matches.slice(0, 6).map(m => `
-        <div class="match-row">
+        <div class="match-row" style="cursor:pointer;" onclick="openMatchCenter('${escapeHTML(m.id)}')">
             <div>
-                <strong>${m.home} × ${m.away}</strong>
-                <br><small style="color:var(--text-muted);">${m.tourney}</small>
+                <strong>${escapeHTML(m.home)} × ${escapeHTML(m.away)}</strong>
+                <br><small style="color:var(--text-muted);">${escapeHTML(m.tourney || m.competition || '')}</small>
             </div>
             <span style="color:${m.status === 'live' ? '#dc2626' : 'var(--spain-red)'}; font-weight:800; font-size:0.78rem; white-space:nowrap;">
-                ${m.status === 'upcoming' ? m.iso.split('T')[0] : `${m.scoreHome} - ${m.scoreAway}`}
+                ${m.status === 'upcoming' ? escapeHTML((m.iso || '').split('T')[0]) : `${Number(m.scoreHome) || 0} - ${Number(m.scoreAway) || 0}`}
             </span>
         </div>
     `).join('');
 }
+
+window.openMatchCenter = function(matchId) {
+    const m = matches.find(x => String(x.id) === String(matchId));
+    const body = document.getElementById('matchCenterBody');
+    if (!m || !body) return;
+
+    const t = formatMatchTimes(m.iso);
+    const tourney = m.tourney || m.competition || 'مباراة دولية';
+    const opponent = m.home === 'إسبانيا' ? m.away : m.home;
+    const h2h = matches.filter(x => String(x.id) !== String(m.id) && (x.home === opponent || x.away === opponent));
+
+    const statusBadge = m.status === 'live'
+        ? `<span class="live-badge">🔴 مباشر الآن ${m.minute ? '• ' + escapeHTML(m.minute) : ''}</span>`
+        : (m.status === 'finished'
+            ? `<span class="finished-badge">🏁 انتهت المباراة ${m.minute ? '• ' + escapeHTML(m.minute) : ''}</span>`
+            : `<span class="match-badge">⏳ مباراة قادمة</span>`);
+
+    const scoreHtml = m.status === 'upcoming'
+        ? `<div style="font-size:1.35rem; font-weight:900; color:var(--spain-yellow); margin:6px 0;">VS</div>`
+        : `<div style="font-size:2rem; font-weight:900; color:var(--spain-red-text); margin:6px 0;">${Number(m.scoreHome) || 0} - ${Number(m.scoreAway) || 0}</div>`;
+
+    const eventsHtml = (m.liveEvents && m.liveEvents.trim())
+        ? `<div style="margin-top:12px; padding:10px; border-radius:10px; background:rgba(198,11,30,0.08); border:1px solid var(--border-color);">
+             <div style="font-weight:800; font-size:0.82rem; margin-bottom:6px; color:var(--spain-red-text);">📋 أحداث المباراة</div>
+             ${m.liveEvents.trim().split('\n').filter(Boolean).map(l => `<div style="font-size:0.82rem; line-height:1.7;">${escapeHTML(l)}</div>`).join('')}
+           </div>`
+        : '';
+
+    const h2hHtml = h2h.length
+        ? `<div style="margin-top:14px; border-top:1px solid var(--border-color); padding-top:12px;">
+             <div style="font-weight:800; font-size:0.84rem; margin-bottom:8px;">📊 مواجهات أخرى أمام ${escapeHTML(opponent)}</div>
+             ${h2h.slice(0, 4).map(x => `
+               <div style="display:flex; justify-content:space-between; font-size:0.8rem; padding:5px 0; border-bottom:1px dashed var(--border-color);">
+                 <span>${escapeHTML(x.home)} × ${escapeHTML(x.away)} <small style="color:var(--text-muted);">(${escapeHTML(x.tourney || x.competition || '')})</small></span>
+                 <strong>${x.status === 'upcoming' ? escapeHTML((x.iso || '').split('T')[0]) : `${Number(x.scoreHome) || 0} - ${Number(x.scoreAway) || 0}`}</strong>
+               </div>
+             `).join('')}
+           </div>`
+        : '';
+
+    const calBtnHtml = m.status === 'upcoming'
+        ? `<button class="admin-btn success" style="width:100%; margin-top:14px; padding:10px;" onclick="closeModal('matchCenterModal'); openCalendarModal('${escapeHTML(m.id)}');">📅 إضافة المباراة للتقويم</button>`
+        : '';
+
+    body.innerHTML = `
+        <div style="text-align:center; padding:14px; border-radius:14px; background:var(--bg-main); border:1px solid var(--border-color);">
+            <div style="margin-bottom:8px;">${statusBadge}</div>
+            <div style="font-size:0.82rem; font-weight:800; color:var(--text-muted); margin-bottom:8px;">${escapeHTML(tourney)}</div>
+            <div style="display:flex; justify-content:space-around; align-items:center; gap:10px;">
+                <div style="flex:1; font-size:1.1rem; font-weight:900;">${escapeHTML(m.home)}</div>
+                <div>${scoreHtml}</div>
+                <div style="flex:1; font-size:1.1rem; font-weight:900;">${escapeHTML(m.flag || '')} ${escapeHTML(m.away)}</div>
+            </div>
+        </div>
+        <div style="margin-top:12px; font-size:0.85rem; line-height:1.85; color:var(--text-muted);">
+            <div>📅 <strong>التوقيت (بغداد):</strong> ${escapeHTML(t.baghdad)}</div>
+            ${t.local ? `<div>🕒 <strong>توقيتك المحلي:</strong> ${escapeHTML(t.local)}</div>` : ''}
+            <div>🏟️ <strong>الملعب:</strong> ${escapeHTML(m.stadium || 'سيُحدد لاحقاً')}</div>
+            <div>📺 <strong>القناة الناقلة:</strong> ${escapeHTML(m.channel || 'غير محددة')}</div>
+        </div>
+        ${eventsHtml}
+        ${h2hHtml}
+        ${calBtnHtml}
+    `;
+    openModal('matchCenterModal');
+};
 
 window.filterMatchesList = function(cat, btn) {
     matchesFilter = cat;
@@ -1547,25 +1613,25 @@ function renderFullMatches() {
     grid.innerHTML = filtered.map(m => {
         const t = formatMatchTimes(m.iso);
         const statusTag = m.status === 'live'
-            ? `<span class="live-badge">🔴 مباشر (${m.scoreHome} - ${m.scoreAway})</span>`
+            ? `<span class="live-badge">🔴 مباشر (${Number(m.scoreHome) || 0} - ${Number(m.scoreAway) || 0})</span>`
             : (m.status === 'finished'
-                ? `<span class="finished-badge">🏁 انتهت (${m.scoreHome} - ${m.scoreAway})</span>`
+                ? `<span class="finished-badge">🏁 انتهت (${Number(m.scoreHome) || 0} - ${Number(m.scoreAway) || 0})</span>`
                 : `<span class="match-badge">⏳ قادمة</span>`);
 
         return `
-            <div class="full-match-card">
+            <div class="full-match-card" style="cursor:pointer;" onclick="openMatchCenter('${escapeHTML(m.id)}')">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:6px;">
-                    <small style="font-weight:800; color:var(--spain-red-text);">${m.tourney}</small>
+                    <small style="font-weight:800; color:var(--spain-red-text);">${escapeHTML(m.tourney || m.competition || '')}</small>
                     ${statusTag}
                 </div>
                 <div style="font-size:1.15rem; font-weight:900; margin:6px 0;">
-                    ${m.home} <span style="color:var(--spain-yellow); margin:0 6px;">VS</span> ${m.flag || ''} ${m.away}
+                    ${escapeHTML(m.home)} <span style="color:var(--spain-yellow); margin:0 6px;">VS</span> ${escapeHTML(m.flag || '')} ${escapeHTML(m.away)}
                 </div>
                 <div style="font-size:0.81rem; color:var(--text-muted); line-height:1.7;">
-                    <div>📅 ${t.baghdad}</div>
-                    ${t.local ? `<div style="color:var(--spain-red-text); font-weight:700;">${t.local}</div>` : ''}
-                    <div>🏟️ ${m.stadium || '-'} • 📺 ${m.channel || '-'}</div>
-                    ${m.liveEvents ? `<div style="margin-top:5px; font-weight:700; color:var(--text-main);">${m.liveEvents}</div>` : ''}
+                    <div>📅 ${escapeHTML(t.baghdad)}</div>
+                    ${t.local ? `<div style="color:var(--spain-red-text); font-weight:700;">${escapeHTML(t.local)}</div>` : ''}
+                    <div>🏟️ ${escapeHTML(m.stadium || '-')} • 📺 ${escapeHTML(m.channel || '-')}</div>
+                    ${m.liveEvents ? `<div style="margin-top:5px; font-weight:700; color:var(--text-main);">${escapeHTML(m.liveEvents)}</div>` : ''}
                 </div>
             </div>
         `;
