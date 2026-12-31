@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:36:14.342Z",
+  "updatedAt": "2026-12-31T13:50:33.350Z",
   "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • 2026... عام الهيمنة الإسبانية على كرة القدم العالمية • فابيان رويز يكشف سر تفوق باريس سان جيرمان وإسبانيا • دي لا فوينتي: إسبانيا لا تريد التوقف!",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "LYZ-CYfUMy8",
+      "title": "2026, el año en que España volvió a conquistar el mundo | 🔴 SEFUTBOL",
+      "date": "٣١ كانون الأول"
+    },
+    {
       "id": "tYyMhARPB2Y",
       "title": "Sonia Bermúdez mira a 2027 con ilusión y Brasil en el horizonte",
       "date": "٣١ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "9pn63eTzQD8",
       "title": "El amigo invisible de la Selección con Cucurella, Pedro Porro, David Raya y Alex Baena | 🔴 SEFUTBOL",
-      "date": "٣٠ كانون الأول"
-    },
-    {
-      "id": "RWSPB9h6pgs",
-      "title": "Los deseos de Clàudia Pons para estas Navidades y el 2027 | 🔴 SEFUTBOL",
       "date": "٣٠ كانون الأول"
     }
   ],
