@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:13:23.456Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يروي كواليس نجاح إسبانيا.. ويكشف الوجه الخفي للإنجاز • دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
+  "updatedAt": "2027-01-01T11:09:08.686Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي • دي لا فوينتي يروي كواليس نجاح إسبانيا.. ويكشف الوجه الخفي للإنجاز • دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,19 @@
   ],
   "news": [
     {
+      "id": 1798801747791,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "جريدة البلاد السعودية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPOHJiUnZaa1lRTElRTkE0dXRCemRLUFZfbFFmMThCLXAwREpkc3FnUkw5eHBuYm9Oa201SnRXVWg5dmZVZFNqLXVxSmpNdkFJRmptWEpNaEFjNmt4cHd1Ykl0TWhmQW9JY1BGWXZGcVp5aVN6YTZCNE1tQ2Vvc21hSk04U292V2pockF3NVhFTjZNN3ZwQU1nOERoWlZXUnc5V3p5OW5rWWFhUE5lSUtXM0NTSGlEQ3doN1R6UjRScEZzOEM3MWxCSW56c08tYTNRN2ZQaWVKaUROZUQ5N3d2UTlhZ3Z4blhlejI4UGRGcVlzTDVZR0EwMVAtWGw3eUxsZVBXVVQxTHBGM3RmaVowTG5ub0NEY0RncElzTmZRVXFMZEtYLXJiOUc2ZGMybTI5SnpYZ3hFZzVVZFpGMHBVR2dHUmlSU213cmMyNTdDZjBPa2s4Wmc?oc=5",
+      "title": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
+      "youtube": "",
+      "body": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي &nbsp;&nbsp;",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": 1798798402780,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -866,19 +879,6 @@
       "title": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي",
       "youtube": "",
       "body": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي&nbsp;&nbsp;Tembah Football",
-      "date": "٢٧ كانون الأول"
-    },
-    {
-      "id": 1798353135414,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة جدة 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jRnU4bHhMSEoxVW56azhMdEdqS2E2ZFB3ekJPSWNUMHgzd1FLUkpGUXloMTA4LWRUU3NmdTNrZ1huekdKUDZfMkZfa2U2dEJHVHhDOXpjTGpVSHc?oc=5",
-      "title": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية",
-      "youtube": "",
-      "body": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية&nbsp;&nbsp;صحيفة جدة 24",
       "date": "٢٧ كانون الأول"
     }
   ]
