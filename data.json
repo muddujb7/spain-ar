@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T08:01:31.109Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لافوينتي: إسبانيا تلعب بلا غرور.. وهذه أمنيتي لعام 2027 • حصاد 2026.. إسبانيا تعتلي عرش العالم وميسي يودع المونديال بالدموع (صور) • من البطالة إلى المجد.. حكاية إعلان صغير غير حياة أفضل مدرب في العالم",
+  "updatedAt": "2027-01-01T09:14:17.678Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم • دي لافوينتي: إسبانيا تلعب بلا غرور.. وهذه أمنيتي لعام 2027",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,32 @@
   ],
   "news": [
     {
+      "id": 1798794855443,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "البيان",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aX3ZTSlJxRzlfSDhxLUcxZDlvZmFiQU9FTUhESXo5RXV5eHp6TDJnTDh0Z0FhTUFTT0F4TWk3MGFQYkFIQXdIZmdnVmtOUldsdU1PRnFSLXNqT3RIM2pOZE12QTN2T1czS2FxYQ?oc=5",
+      "title": "دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم",
+      "youtube": "",
+      "body": "دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
+      "id": 1798794855453,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "يلاكورة",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQT2lmeUtXRmkxWmxjRHkybnltWEs1UUZWbEZHN2VSQlVKMnh3MU1SdGRTWlp0RmpTMWxPSDlwYnNNT3lJbFFMVS1vRDNYMTNxMGNaSUI2bzJmaWJkMV9VdVpjSkkwS01GaWM0anlOV21QQjVKRmt5YW9GTXQxMW9KbFZia1Z6Nm9OT29VN2FvMnhWY01kZDFHTzJFS1I4cFJNVHJXMEdVSzFLamtqZVBuMHczLS1qYm5mNmZNTkN1T3M2VnlCRTk4b2JaOTJJMG9iNTdGLW5RdHNJQ19Nd1hQamE0UVo0cWlXUjJUbG5MVVBVTWZpTFNlZUFCSWk1SERaWDJfN01aV3Q5UHU4enZWRkk0MDNSd0tmbGUxNHpObHQxS281RjBWeWdwY3dNeW5WSWw0aWJEMGZIR2JoTGZUTWMtWW5KaTFYVWtVT1VHSGVwdDR1VnhrYUFJYU1KckxDRGVUXzhsWXRYaGxxODQ1QnM5dTNwN3IwbnNOUHFRMjIxSms2WktzRXJKdnpPU3pTdU05Qm9n0gGbA0FVX3lxTE1OOG9EODNpaWU0QnEtQlJzbG9qTkE5MnJzN3lkdTFqN3hnVjNqbzNjaEE1S2dXUGhEQUpFbTA2YWhOYlE0SF9vNVBsdmEwWTUteDBjek1BblhzLTdMNDNWSlg2QnFZUmROV0toWFhWNGhqbjRIdTJvWnNlVk1zV3VYaTVPSFNsamNlWTRweGVhWnF3SWtyM1NWaUZTNWc2MkJtS3ZDR0FWSkFpZ1lLOHZKb0kwRUhGblMtSmN4cnFjQllIbkhjRC1Cd2lJWERjVmU4NHh2Uk9qNm1hWExFeWRIYWE3NjFidFowV2JmdEhDYlI0UXVWSGVRSmdOcHc4UHFCcEJLVHI5QzBQeWlya2laV0t6Ym9FdVpMbk13YVNteDZEVkZOV3pablBTU0dobmR6V3hvczlPY2pBYVNIREc2YkxBb1JoMjRaYWtuRDN1Tm5NODhqN3ZfcURNREpvNkUtdG5PcFRSNGVYNWZjVWg4ekdyUnRpNnpaT3pxb19oSXlOM2c1SG5xTVFJM1dPaGs4Q0ZhT2k4X2xZUQ?oc=5",
+      "title": "دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
+      "youtube": "",
+      "body": "دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم &nbsp;&nbsp;",
+      "date": "٢٦ كانون الأول"
+    },
+    {
       "id": 1798790486565,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -853,32 +879,6 @@
       "title": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
       "youtube": "",
       "body": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي&nbsp;&nbsp;جريدة البلاد السعودية",
-      "date": "٢٦ كانون الأول"
-    },
-    {
-      "id": 1798320335342,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "aljadeed",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQU0Zvakx4djlXTmdqRkYxM0JVTFBaUmpycHRncnlGZjNpREVTb1BQUU5OcnFkTHBNYjJtOUE5WmVQei1nczlCbTVNcWk4dFBaT2h1NzNTZElDeTZXTWFJSHJoeml2dWQxdTZVRS10eXUydWl1cExwSTFBN3k5R0kxMTNBVjJabncwdTlQWkVoQ3FTZVZjbGZHM0ZWZXZZQndtaEg2QXlUZ1d6STdxM0tiZ3lreEQyZ2Zsb0QyeVROS0JCeWFIYlpiTUdiVFVGWUxWTDJJWS0zeDhEWkl2bkhlLW40eEtJS25rRWFCTUNpSnZMNXJjdUNvX1hoLWhpbFJHcDlTTjZLdm9NTVMtekJ0UXIxbmRpcUpTdVdqQ1B3VVE4OFNBNzBseVkxb1lybG9zUlpJS2pxLVhIT2szaGsyNG9ka2IzRng1aVlKdVlPbFBZLUNvM3BqM2t1TlBqYk9XWlhQMFBfeW5FeVAxMUZKT1U5YUFMdHhaMU5abEZ4d1p4RmdFTTF6MDVuSk9OTFZrZDhVclg1NGp6ZE1aelNBZXdUd3dwRWcxR1VYQnEwRTBqSThaa3BmN2V2dWstNHFnbHBSTGFXX1ZIZ2VvdDR0MUhYQ2c?oc=5",
-      "title": "فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا",
-      "youtube": "",
-      "body": "فيديو - مدرّب أبطال العالم يودّع عامًا استثنائيًّا&nbsp;&nbsp;aljadeed",
-      "date": "٢٦ كانون الأول"
-    },
-    {
-      "id": 1798302350941,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "جريدة الجريدة الكويتية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zblNTR1RpelVpZ05zRGFZcXR6VlFMdHRlcktzVGk5XzhMUWl0RWdSUl9jSWlwc2NGN1pPSEhWbk1qN2hWejBZaWtIZGR2RUt50gFWQVVfeXFMT2tZS0s4MFJGSmNxZ1E1MUN2Q1RIendPNkpUX04teUlTakJodlZVdWVSSEphTVdzSFVEZGc4bVUxWWM2SmR3YXB2Z28yTlRQSnpPS1dYTVE?oc=5",
-      "title": "دي لا فوينتي: نريد البقاء بصدارة التصنيف",
-      "youtube": "",
-      "body": "دي لا فوينتي: نريد البقاء بصدارة التصنيف&nbsp;&nbsp;جريدة الجريدة الكويتية",
       "date": "٢٦ كانون الأول"
     }
   ]
