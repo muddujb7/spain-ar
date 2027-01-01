@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:26:25.820Z",
+  "updatedAt": "2027-01-01T19:35:18.843Z",
   "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب • دي لا فوينتي يؤكد أن الجانب الإنساني كان سر تتويج إسبانيا بكأس العالم • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
   "fifaRanking": {
     "rank": 1,
@@ -38,6 +38,11 @@
   ],
   "officialVideos": [
     {
+      "id": "KGjEl83lWVg",
+      "title": "La magia de ser los primeros | 🔴 SEFUTBOL",
+      "date": "١ كانون الثاني"
+    },
+    {
       "id": "LYZ-CYfUMy8",
       "title": "2026, el año en que España volvió a conquistar el mundo | 🔴 SEFUTBOL",
       "date": "٣١ كانون الأول"
@@ -55,11 +60,6 @@
     {
       "id": "apQztmHR0MI",
       "title": "Claudia Pina, seguro de gol | 🔴 SEFUTBOL",
-      "date": "٣٠ كانون الأول"
-    },
-    {
-      "id": "9pn63eTzQD8",
-      "title": "El amigo invisible de la Selección con Cucurella, Pedro Porro, David Raya y Alex Baena | 🔴 SEFUTBOL",
       "date": "٣٠ كانون الأول"
     }
   ],
