@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T19:35:18.843Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب • دي لا فوينتي يؤكد أن الجانب الإنساني كان سر تتويج إسبانيا بكأس العالم • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
+  "updatedAt": "2027-01-01T23:03:09.403Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي: الجانب الإنساني سر نجاحنا.. والأفضل لم يأت بعد • دي لا فوينتي يكشف سر علاقته بلاعبي إسبانيا: قلت لهم ما لم يقله أي مدرب آخر • دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,32 @@
   ],
   "news": [
     {
+      "id": 1798844588415,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "FilGoal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBQW16azFPTUdFbEJaRmlHU2dJb0Myc01peGMybWJMZW5JVFhuRWNuR2VtYl9aU0E5dmo2c1MyN1FYalRyZU5USTFsOTVaMzZJ0gHcA0FVX3lxTFAteVhFWmtmWV80aFVvRUdVM0RfTkwxQ013QnZaN1BxSDJueTNWMy1BQ0xpMGRsWTFuSWprVi1lTnMxTXR2c1c2SkM2NWI5dGhDZjhKLTNkNTc0SkJPSXBxU0oxN0J2ZWxtTGhtQ2xwa3g3Mk0zUjd0elA1Nmo1Z1gzT1N3R19FNmFxdlY1Q1Jyb19KdXhkenVQcmpLQXhVbWE3WW1LTGx0cHh0Rk13SFdsbUZOaHNVMDg3Ty1tVi1INW5HX1NKaGlsM1Rnem5wZC05cF9NS2Zhb1p5RHE4VHBxTU5NLXZyV3BiQnVHakEtZmhwM0tsNEVhOGxIUHJfcmlEMDAwZ3FzV3FPeHpaalZ4UHhrckNEMnZKLUlaaFd2RF81M0xvcWdKNHc5aGpwMUJwYkJsT3hOcnRSQVlHVkp0czd3RlBwUmxCdlRsSGJuaVFldU5pMVdFcU02MHg1RjBhNmlOYlFiazJrOFpnYWZ4RHNMcjZ1VWhSUzFaaEh6ZHZscVBnc2dmNkJ5bE1oMVBENTVTSnBqRHBOcTh4N3pjQk1NVDlETlhFa1N3d0VWWkJrb1JGVUxOOTFNU21ocS1BU0J0M2tGaVlTLVpBUE1zQS0yakQyak5qVFdC?oc=5",
+      "title": "دي لا فوينتي: الجانب الإنساني سر نجاحنا.. والأفضل لم يأت بعد",
+      "youtube": "",
+      "body": "دي لا فوينتي: الجانب الإنساني سر نجاحنا.. والأفضل لم يأت بعد &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
+      "id": 1798844588418,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "القاهرة 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5saU5DR2wxQ0g2S0lnaFpycDBBVGZIMmJ3a29tSkN6VVo3THFaUzN1SEwtZmZjWnZLUVYtemdOYlB4NVBlYmc?oc=5",
+      "title": "دي لا فوينتي يكشف سر علاقته بلاعبي إسبانيا: قلت لهم ما لم يقله أي مدرب آخر",
+      "youtube": "",
+      "body": "دي لا فوينتي يكشف سر علاقته بلاعبي إسبانيا: قلت لهم ما لم يقله أي مدرب آخر &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
       "id": 1798809985089,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -854,32 +880,6 @@
       "youtube": "",
       "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
       "date": "١٢ تشرين الثاني"
-    },
-    {
-      "id": 1798502360691,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الشرق الأوسط",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQMzVpZVVScldtYzJId21uR183cGw1T3hGRDhqdHlicWd1Vm94ZDk3YVkwT1puX3dYaldESUdGVEZKUHdYMmVJNDhEWlQ1aEFrakkwLUJ2NmZseGwxYUNnaTNqQVNmZ3EtTjFZSVJDMkpiTzczNGpXakctQVgzVnI4SWFIVGVIam9XNGkyRU5pbTM5LVUyZmk2Y3ZMR1JsOUQ1MUxkNHpidWMxVm1JR2hxRVVqN20yejdvNk0ybUthTXhOZVRULTJ5LUZ1VXUtTGhiQWJxX2d1TnZZWVl2UUd5LVZjSldqZnRBRGt1bmZPcEIwdUF3LWYzQWJGckFkMG91ZlJ5X1V6MHk1UE5OWjVPVzJ6QTZ6R1RSTUhXY3MyOUgtT3g1VG1HYzM5SkFndFVMQ2JpazY1eXk2NlJIQzhNSEc2LUhtbE9XY3ZBTG9LQkN3TXdlNkNVUnBFVGJrWkhtRjZHY2ZwT1FPV3FpeExoTkhNTXpPTk9qdnllZnYwSlM2Mm5vMGZUZ3JmWmtKQmI0eHJTVVFiSVNPYlhfbWhkaXNnXzE0aDRsaTlHRHY5WGVEanFWNl9KTHVnTnV5VkhGUVoyWXM4andMZXJ2SDFBcWZDMXFidzlWNDVudEVPSnRNWEo1NXFEd1Y3X0pHQk5VZnZPT3NleUFzcDdLLXpEQ0JUN2lXLURFM2IwT1drY3RXR2FsSUUxTlhMVW43ZnptTXlQSDBKWEFSNTFNWXlfZVd6bC00bWpOUmpSWk12RjJXOE9WLUpRWmpGa1g5NzdRZWhXejBhcXBiQXNid0JnVmtaRWNGV3dLMlRwd19kWHRHR29maVRGcGoxNnhMZU0?oc=5",
-      "title": "إسبانيا تتطلع لتمديد عقد دي لا فوينتي واستضافة نهائي مونديال 2030",
-      "youtube": "",
-      "body": "إسبانيا تتطلع لتمديد عقد دي لا فوينتي واستضافة نهائي مونديال 2030&nbsp;&nbsp;الشرق الأوسط",
-      "date": "٢٧ كانون الأول"
-    },
-    {
-      "id": 1798418658939,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Howl.link",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80ODBNZ3g2aGJGc29qSEFZOVlOQW02aVk3OHByelQxMjQ5dzZhbjJHbDFqa2pXaXhOY0lr?oc=5",
-      "title": "دي لا فوينتي مدرب اسبانيا: عام 2026 سيظل محفوراً في ذاكرتنا.. ونريد الحفاظ على صدارة تصنيف فيفا",
-      "youtube": "",
-      "body": "دي لا فوينتي مدرب اسبانيا: عام 2026 سيظل محفوراً في ذاكرتنا.. ونريد الحفاظ على صدارة تصنيف فيفا&nbsp;&nbsp;Howl.link",
-      "date": "٢٧ كانون الأول"
     }
   ]
 }
