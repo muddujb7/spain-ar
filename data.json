@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T11:09:08.686Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي • دي لا فوينتي يروي كواليس نجاح إسبانيا.. ويكشف الوجه الخفي للإنجاز • دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم",
+  "updatedAt": "2027-01-01T13:26:25.820Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب • دي لا فوينتي يؤكد أن الجانب الإنساني كان سر تتويج إسبانيا بكأس العالم • مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,32 @@
   ],
   "news": [
     {
+      "id": 1798809985089,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowVBVV95cUxQdWpVcXFoOHJuS3h6ZXBxZjM1c1J3eEcxLTFIVEFNY2VtRWd6ampwcWtIY29tU2szNGktVUZvanlNZ2ZOMUxoZ3BGenNEOTFzVUFqUnBpMnRvMmpqXzdub3BZUE42Tk96cU1tNFRzNVF2NHctYzByU1poVURrdTBDTUJWQkV6LWpNZ0pGbF9yd29oMnhEbW1hNkdjajlBcUJ5T3RjbHE3elJWODFUV29EX2RnVmdEaUI5UlBFbTFvYU04cjFBcS1wd2lhbjVRNVR2SF9OeUk2TlFPNWN6OFJBMnFyYTJmU09CcWx3NUNlWDhWWHJHSWdjV2hNTWJaT01BVkVUMGMzajlHeXdnS3VLRFVNdHFJVk9KcTFYVmFjTE1QRUdVd2FSN2o3c0o1RWpPUThWSVp4WWlJRlUzcDJYVUxHZUFBZEhjSWVSeWdEQ1NFb0s4eDFhXzFzUzdrXzBmeXY5dXU5d09LcFowX3JJZjlTeGhYLTE4ZGxtRmxuWjVvbmxzZHBjZ3RIZzA5elVtanl0cUdlaGZJeGo2VEtoMnFhZVpNQ2dOckNjMGFCdXU4bkVCMWd2VC02NXZlb1ZTcGJxTGNPb3VRTkFxbnRBVDNnaE1waGZLeU1tTXFEQWF1T0JpV0plWXhNWThDYS0tWTVXa0Q0cHZ0SkFGTnhtMWdyZTM2VVRaUl9WMjdEVXdyTTRhMWNDeDJBbGFWaEJabWhfdUhpeDFVWXU1NlhMcjNPMVpPQkxGb2JwYjN6dWhlVlNQRWZCTXdSSkM1S3pzaS04ZWFuSHZyVExaaE5SQWZsMUdTZVJyQnFYOVROWnZQWFFWaGVRYWNORDluSXROb1E2ZFhFWXlxckVUSUtsWHpPWGpWZkNOdkZyQUY1Z0hLTjg?oc=5",
+      "title": "دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب",
+      "youtube": "",
+      "body": "دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
+      "id": 1798809985095,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "جريدة القدس",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWURpeDhyRWY0Si1COWF2bDd0MXloTVFGbzBzLVNueF9NS2dNem9vb0RSd3FzcmZOQkZwZEJuakxTUXYtb3IxT0VkTFFjRDFGZWQ2WlBVVk4tYUlVaUpaYXh1bzJDRFhUMEE5dVpoUENuMHJ2TVJsaE5xa3lIWWpic1M0OA?oc=5",
+      "title": "دي لا فوينتي يؤكد أن الجانب الإنساني كان سر تتويج إسبانيا بكأس العالم",
+      "youtube": "",
+      "body": "دي لا فوينتي يؤكد أن الجانب الإنساني كان سر تتويج إسبانيا بكأس العالم &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
       "id": 1798801747791,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -853,32 +879,6 @@
       "title": "دي لا فوينتي مدرب اسبانيا: عام 2026 سيظل محفوراً في ذاكرتنا.. ونريد الحفاظ على صدارة تصنيف فيفا",
       "youtube": "",
       "body": "دي لا فوينتي مدرب اسبانيا: عام 2026 سيظل محفوراً في ذاكرتنا.. ونريد الحفاظ على صدارة تصنيف فيفا&nbsp;&nbsp;Howl.link",
-      "date": "٢٧ كانون الأول"
-    },
-    {
-      "id": 1798405113965,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "صحيفة الرياضية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQbmhjeHZjYnFueGR5YjJQQ0tPTUI4VjlieWstSGJGRlFTaVZIby1KMm1VRTNjbUZSUGV0cEFmdDJFSUNfUlFsdGU4QnB3ZW5MT0djcTZmamhMRHVRMUNGT0tTS1Nxd0o5Y2pFUVpfSk9qanJKMTVQQWlSakN1NTUxQ1VuMWhEYVVob28wN2FfM056eW9vRFFjMDBnTTNuSm9xOTVRalMtWWp4NngtSFJaUERSQjh1dHQwcDBYZkZuSXpJVE91LXQ1NVZoNzNlMnlRRFhGSHNiWGJZblpGNC1QdHJncV9SNjI3WEVRdUFScDVZRTdVSUNRaTlLZ0ItNnZkU0tGV1BGSXFBVXNkUHE5QzFtSkI3X3ppa29aQlFiWE1tbWhJeWotYkdOdjhWTHdGU0tKSmc5S0FXYVN5cXZfdExBRVF4MEoxS0lEcW1fcnJxWEZ2aFRKbkFYWFJheG5TVzRvYWJPMVVCSy1DOHItSTZfckQ2aURYTzlOWi1Ib0NidXVYTjJ4QVZkN2dqVXA5aV9GcVNwZ25BQVkzWGFnNXk2UjFUOHRYZ2xv?oc=5",
-      "title": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل",
-      "youtube": "",
-      "body": "دي لا فوينتي: تركنا بصمتنا.. ومواجهة إنجلترا هي الأفضل&nbsp;&nbsp;صحيفة الرياضية",
-      "date": "١٤ تشرين الثاني"
-    },
-    {
-      "id": 1798360289106,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "Tembah Football",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4yMU9VdnZObC1jeW1MNzhIeC1NSVIwMkd6ZlBKSVl3R2Y5a3FVS0JhaWJjYW9VQkdsMXBtWW1jeGJhMGZJdmxoRktB?oc=5",
-      "title": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي",
-      "youtube": "",
-      "body": "دي لافوينتي يحدد طموح إسبانيا بعد التتويج العالمي&nbsp;&nbsp;Tembah Football",
       "date": "٢٧ كانون الأول"
     }
   ]
