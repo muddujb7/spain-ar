@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T21:07:01.140Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • حصاد 2026.. إسبانيا تعتلي عرش العالم وميسي يودع المونديال بالدموع (صور) • من البطالة إلى المجد.. حكاية إعلان صغير غير حياة أفضل مدرب في العالم • 2026... عام الهيمنة الإسبانية على كرة القدم العالمية",
+  "updatedAt": "2027-01-01T08:01:31.109Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لافوينتي: إسبانيا تلعب بلا غرور.. وهذه أمنيتي لعام 2027 • حصاد 2026.. إسبانيا تعتلي عرش العالم وميسي يودع المونديال بالدموع (صور) • من البطالة إلى المجد.. حكاية إعلان صغير غير حياة أفضل مدرب في العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,19 @@
   ],
   "news": [
     {
+      "id": 1798790486565,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Kooora",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipARBVV95cUxNZklBVUdFQ0NQLUVyXzllNVFQUDFkdW14ckFXNUt5ZGZMUXN3Ml9ZTG15cEVQSXZ6c1IxTk1MZFQ3N2hFTjdsSVJJZG9Jc01tc0ItSkR1dHJISVlZX0Q1YmFGZTlCQUhGeF9HLUN1WEY5NFIwV3FSQzhvX2pJbjBwYWJ4Q29VSHZ6WTZ1ZFhiMjYxZUZnblVwSzFWZDBKcjNqcmdKZml0MzVHNWJkRFNRYk1hdmI1cGxTS2dKdDBseWgzT0d4bGxsU29jY0JYdEIzX01jYjJtaVpkN1VzNGtPc2lmZk5EcC1iLXVsWkVULWhoVUtuU1pTSGlENUd4YU8ycF9nM2pGTnU4Z0tnTHQ1dlpPdzNpeWZTNlhqU0cySWMxX1E4QTJGQWNocW1EMnE5aXZlbnYtNXNxc0Q0akZDMm1qaWlqeVFCY2Q5YkhvOG1zSHJIeHlXUEJmZ3BlNl9ISTNaN1Nhd1dDVk53S2FTZzFsOXZUcWN6d3dqR1hfVzltLWNROGMtTGpDYWhtdWNNeXlnRnoxOXJvVnRUWXZZTS1qeW5relowYTZCeEhPNm9XZGZCWFBKNU9CLVhldlF1dW8zd3huMTVNX3hHZmZSek9xUUNKNzhyM3pPdW9wdmxEUGZabjlBRTNWTGRuUUFOQzBBQzVaLUowNThBTlNfOE1zaGU4Vi16MENmY2FKZjhFLVhJZk13M0hURUhDX2V1ZmxUOA?oc=5",
+      "title": "دي لافوينتي: إسبانيا تلعب بلا غرور.. وهذه أمنيتي لعام 2027",
+      "youtube": "",
+      "body": "دي لافوينتي: إسبانيا تلعب بلا غرور.. وهذه أمنيتي لعام 2027 &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
       "id": 1798751219352,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -866,19 +879,6 @@
       "title": "دي لا فوينتي: نريد البقاء بصدارة التصنيف",
       "youtube": "",
       "body": "دي لا فوينتي: نريد البقاء بصدارة التصنيف&nbsp;&nbsp;جريدة الجريدة الكويتية",
-      "date": "٢٦ كانون الأول"
-    },
-    {
-      "id": 1798302350935,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "يلاكورة",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQT2lmeUtXRmkxWmxjRHkybnltWEs1UUZWbEZHN2VSQlVKMnh3MU1SdGRTWlp0RmpTMWxPSDlwYnNNT3lJbFFMVS1vRDNYMTNxMGNaSUI2bzJmaWJkMV9VdVpjSkkwS01GaWM0anlOV21QQjVKRmt5YW9GTXQxMW9KbFZia1Z6Nm9OT29VN2FvMnhWY01kZDFHTzJFS1I4cFJNVHJXMEdVSzFLamtqZVBuMHczLS1qYm5mNmZNTkN1T3M2VnlCRTk4b2JaOTJJMG9iNTdGLW5RdHNJQ19Nd1hQamE0UVo0cWlXUjJUbG5MVVBVTWZpTFNlZUFCSWk1SERaWDJfN01aV3Q5UHU4enZWRkk0MDNSd0tmbGUxNHpObHQxS281RjBWeWdwY3dNeW5WSWw0aWJEMGZIR2JoTGZUTWMtWW5KaTFYVWtVT1VHSGVwdDR1VnhrYUFJYU1KckxDRGVUXzhsWXRYaGxxODQ1QnM5dTNwN3IwbnNOUHFRMjIxSms2WktzRXJKdnpPU3pTdU05Qm9n0gGbA0FVX3lxTE1OOG9EODNpaWU0QnEtQlJzbG9qTkE5MnJzN3lkdTFqN3hnVjNqbzNjaEE1S2dXUGhEQUpFbTA2YWhOYlE0SF9vNVBsdmEwWTUteDBjek1BblhzLTdMNDNWSlg2QnFZUmROV0toWFhWNGhqbjRIdTJvWnNlVk1zV3VYaTVPSFNsamNlWTRweGVhWnF3SWtyM1NWaUZTNWc2MkJtS3ZDR0FWSkFpZ1lLOHZKb0kwRUhGblMtSmN4cnFjQllIbkhjRC1Cd2lJWERjVmU4NHh2Uk9qNm1hWExFeWRIYWE3NjFidFowV2JmdEhDYlI0UXVWSGVRSmdOcHc4UHFCcEJLVHI5QzBQeWlya2laV0t6Ym9FdVpMbk13YVNteDZEVkZOV3pablBTU0dobmR6V3hvczlPY2pBYVNIREc2YkxBb1JoMjRaYWtuRDN1Tm5NODhqN3ZfcURNREpvNkUtdG5PcFRSNGVYNWZjVWg4ekdyUnRpNnpaT3pxb19oSXlOM2c1SG5xTVFJM1dPaGs4Q0ZhT2k4X2xZUQ?oc=5",
-      "title": "دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
-      "youtube": "",
-      "body": "دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم&nbsp;&nbsp;يلاكورة",
       "date": "٢٦ كانون الأول"
     }
   ]
