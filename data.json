@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:14:17.678Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم • دي لافوينتي: إسبانيا تلعب بلا غرور.. وهذه أمنيتي لعام 2027",
+  "updatedAt": "2027-01-01T10:13:23.456Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يروي كواليس نجاح إسبانيا.. ويكشف الوجه الخفي للإنجاز • دي لا فوينتي يكشف فلسفته في صناعة أبطال العالم • دي لا فوينتي: طموحاتنا لن تتوقف عند كأس العالم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,19 @@
   ],
   "news": [
     {
+      "id": 1798798402780,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "العربي الجديد",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQZXpKc2lvV0ZCSjlKZHh3UmlPaFh0VUlHV0M0Wk04b2xFaXV4V1dsMW1rWXRiaWlRVk8yNVFvM1hnNlVkQTJqRXpjc0RHU2RmNlVCQ2JReVhwY3dmRWI2a0FTNlJsVFlGenA3VGpUak53MU5salBkOGRiR2Z5dHROZ0V5UjRPN1lVU0dMbW93YzN4Y3ZVV2xERXhIYkpZcmdjdlFZam5MaHI0VWhyeUJsMWphSlRMV2s4dDVIcHlpTFdVTUFhNkxYdWdfZWxKNVBIWjFWN0JhTEtBd0x2eDZmMGNoWEpmUW5CU01PQlV2OXNTc0lWQ284dGdoTEZKVlVtLU1yVDBJZmt3UTdWRFFtMHRMWUNDcEpubGtfQWswb1VZajJBNzJpRmlIZmxrYTVxTFVvMW5nZXlDdk0zNlpMVUNDeU9YNkcxUjZ5NER1UGM2am1wSE5ydmgxOEZyT1pEeENtWEdtNmNTWmt5YldnSTRfUG5sSHRWNVFQUzRERGZ5S1ZLNlYwbEVma21VVnZnYVNya0c4Qk9KNzJVUHRfRjhPRHBveGR6QjVuQWpZZmdqODEzMUpyZk1hUVBPckN6dUxvdHFvNW9oYWN1X19sWk9NQm9XUVAweE1wbG9DYnpZV0g1VkZ0QWZ6VFJNcGVmNnVtVVo5QTdSR0N4?oc=5",
+      "title": "دي لا فوينتي يروي كواليس نجاح إسبانيا.. ويكشف الوجه الخفي للإنجاز",
+      "youtube": "",
+      "body": "دي لا فوينتي يروي كواليس نجاح إسبانيا.. ويكشف الوجه الخفي للإنجاز &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
       "id": 1798794855443,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -867,19 +880,6 @@
       "youtube": "",
       "body": "المنتخب الإسباني يودع 2026 بطلاً للعالم ويؤكد استهداف الصدارة العالمية&nbsp;&nbsp;صحيفة جدة 24",
       "date": "٢٧ كانون الأول"
-    },
-    {
-      "id": 1798335211160,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "جريدة البلاد السعودية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPOHJiUnZaa1lRTElRTkE0dXRCemRLUFZfbFFmMThCLXAwREpkc3FnUkw5eHBuYm9Oa201SnRXVWg5dmZVZFNqLXVxSmpNdkFJRmptWEpNaEFjNmt4cHd1Ykl0TWhmQW9JY1BGWXZGcVp5aVN6YTZCNE1tQ2Vvc21hSk04U292V2pockF3NVhFTjZNN3ZwQU1nOERoWlZXUnc5V3p5OW5rWWFhUE5lSUtXM0NTSGlEQ3doN1R6UjRScEZzOEM3MWxCSW56c08tYTNRN2ZQaWVKaUROZUQ5N3d2UTlhZ3Z4blhlejI4UGRGcVlzTDVZR0EwMVAtWGw3eUxsZVBXVVQxTHBGM3RmaVowTG5ub0NEY0RncElzTmZRVXFMZEtYLXJiOUc2ZGMybTI5SnpYZ3hFZzVVZFpGMHBVR2dHUmlSU213cmMyNTdDZjBPa2s4Wmc?oc=5",
-      "title": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي",
-      "youtube": "",
-      "body": "مدرب إسبانيا: نستهدف الحفاظ على صدارة التصنيف العالمي&nbsp;&nbsp;جريدة البلاد السعودية",
-      "date": "٢٦ كانون الأول"
     }
   ]
 }
