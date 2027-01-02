@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:27:05.598Z",
+  "updatedAt": "2027-01-02T10:57:43.455Z",
   "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • إسبانيا وقمة كرة القدم الشاملة. • أوزيل يستمتع بـ«الحياة الهادئة» بعد اعتزاله كرة القدم",
   "fifaRanking": {
     "rank": 1,
@@ -66,6 +66,11 @@
   "spanishPress": [
     {
       "paper": "Marca",
+      "title": "Casillas elogia la cantera del Barça: \"Me da envidia\"",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/02/casillas-elogia-cantera-barca-me-da-envidia.html"
+    },
+    {
+      "paper": "Marca",
       "title": "Las 12 campanadas del deporte en 2026",
       "url": "https://www.marca.com/otros-deportes/2026/12/31/12-campanadas-deporte-2026.html"
     },
@@ -73,11 +78,6 @@
       "paper": "Marca",
       "title": "2026, el año de la felicidad",
       "url": "https://www.marca.com/futbol/seleccion/2026/12/31/2026-ano-felicidad.html"
-    },
-    {
-      "paper": "Marca",
-      "title": "La 'Españadependencia' del Oporto",
-      "url": "https://www.marca.com/futbol/liga-portuguesa/2026/12/31/espanadependencia-oporto.html"
     },
     {
       "paper": "AS",
