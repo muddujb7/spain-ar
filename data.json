@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:03:09.403Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي: الجانب الإنساني سر نجاحنا.. والأفضل لم يأت بعد • دي لا فوينتي يكشف سر علاقته بلاعبي إسبانيا: قلت لهم ما لم يقله أي مدرب آخر • دي لا فوينتي يكشف عن سر تتويج إسبانيا بالمونديال: الإنسان قبل اللاعب",
+  "updatedAt": "2027-01-02T02:35:53.618Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • إسبانيا وقمة كرة القدم الشاملة. • أوزيل يستمتع بـ«الحياة الهادئة» بعد اعتزاله كرة القدم • دي لا فوينتي: الجانب الإنساني سر نجاحنا.. والأفضل لم يأت بعد",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,32 @@
   ],
   "news": [
     {
+      "id": 1798857352416,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "Vietnam.vn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42M2owNXg1dmd3R2VsUDM5SUZvQktwdVk4UUtna3ZwcnpTcjRGTTJjdDVFNmlhcmktOXN6ZVNGVU5iM05YODJQUks2YW8yaV9UTzFicU5JNTBTb05ORWFWbUhZZENaN0o1WTlCRWhiTzZSQ25Uc0NCYkhR?oc=5",
+      "title": "إسبانيا وقمة كرة القدم الشاملة.",
+      "youtube": "",
+      "body": "إسبانيا وقمة كرة القدم الشاملة. &nbsp;&nbsp;",
+      "date": "٢ كانون الثاني"
+    },
+    {
+      "id": 1798857352420,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "الشرق الأوسط",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQWWZTMFJ0UUlwb1hlai0tbVZucEpBYXYwQzJKdVBWelVhXy1lLXJlNl8zZk00V0E1MHhEb2ZlSlNLSnE4OGFPbi0zVDB3XzRyNW50b0tHejZ6ek1KOWFhYlBpa3ZyY1JzTWk3TUkyRW52YmlVeTdqamZHdGplUXBmZndhc0NNMzBhU3lLZEloVHJsMV80YnZvVWpsWG9BZVVHWjRQMGpMVHoxdTU5SXRlZzV3NnlTVXI0WFI0a05FQXcxLVJVZXU1NTBWSlVpTGkwZHJvZjRwdEs4VWRnYXdrZU4tU3JVcnNrYXc2T0pfR1Vmei1uMmstWHFDTXJVTXI3Tkc1bFhja21hTlRlV21uYjA3OXpTMDM0TlhHTVNGNmJiX01JTU5sVFVLdExPbklOclVTXy1VX3o0cUwzNlBrQkxrOTQwb1M0YUQyMHhUNWtIdHNjN1AzLV9nQlhMUDBiZ05vdW1SanZxMHoxMmxaOHdYc01YcHNKU1JiX0tsQ01PVEl1ajJoNXRwcXFvRHJRWEZBdWdCcWZHMURsQlN6RGtmRGhvMWNVWVBkN1ZMNmxGa25LLXhaZHF6V1dZZzFTRzUyVVlMN3dMSE5sUlIwR3AzUnRwLUxqMTZfZm9jQzVzV3BVTTBYMXhXTnNWWlozUDlZSzAyWUFTTkRPbDFFSzVhX2c3X0tfX0VZclBBVnFVTEZJbVllSmswVDVHUjVlNDJIOFp6cmlCOHNzM3VDRkZhMTZ1TDBreW40aFNR?oc=5",
+      "title": "أوزيل يستمتع بـ«الحياة الهادئة» بعد اعتزاله كرة القدم",
+      "youtube": "",
+      "body": "أوزيل يستمتع بـ«الحياة الهادئة» بعد اعتزاله كرة القدم &nbsp;&nbsp;",
+      "date": "١ كانون الثاني"
+    },
+    {
       "id": 1798844588415,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -854,32 +880,6 @@
       "youtube": "",
       "body": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا&nbsp;&nbsp;الشرق الأوسط",
       "date": "٢٨ كانون الأول"
-    },
-    {
-      "id": 1798506901676,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "العربية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTzdxY3pobzhTd0MyVVh4d3VDZDNySjg0V2lFOVZJLV9jQkNWX2tyZDRnamFBNEZXRGl4d1lXMWE2UUhrWEZUUjZINlJ3YVB1MzlkRXRTeVdNa1hOdmt1dXhJM3NseTlJYWdka0EtV0IyVzRqNlVCMjJYWm1YSU9vVTNXUmlvVC1nb0xRLTU5aXMwZElCQi02aWRfNGRjdkJHUmhxWE9Ha0ZlNUxwcHBNZXlvOHJDRGVkVVFDVTE3cDFSWFRpYUZMVl9WUmg0ZnpzS2ZycmtZQUlCb3ZmdEFtNDNSVTQwVFlVejlLS3BCR0NrbEoxVzNyMzRMRzFZYXNBZGJ1TDRKXzJEbEtKRldzRWVUcThFWWwtLUxHTlpVb2xjRndPTmdwaU9abXJkeDNpNzVtOVh3ZjJiQ19wbW1UVDREWWthVHd4VEhacEo3dHp4U3c2OVJjS1RZUk43QkswZEZGNGNPSk5zbXV6NWdiLUd5OXZRZ1ZjZUF0N0tkRmdHMjJUUGhGaFVvc1U4Y1JwQTBVREE5RnFqX1c5aUpyUmY4R0JKeDctZXlBRkFwRUViT2VqRkFVc2VXcHhOMDl6dnV5QUxTZ3NOd9IBzwNBVV95cUxQWHF0NkhvVkt6dFppLXpMTHFOVkNZdVpzd0MtTzhWRnFnV2NkTURWRTRsRFh1b3l6cWVLM3dXNWdxb1MzTlN0QVY4M1BuNE82REw3Z2twUHFxUkUzUzRldTc3V2o2dmk4Y3lyMEt5cU1pTXhkMkVGYVJNby1hb0lHbWlZUDl6QVNPeEVBdXVocl9tWk1ZSllwUjlmOXFwRmkxWjN4ODNGa1p2RVFKeENCR1Zncm1ZSkpSZzM0aVQwTmlEY3lBRGsyN2hOeDdycjRzVUxlbm1pZE1GWjRSLXRtZFlWODJFN3M2bVRKM00wcUdDeWFmTEN1V0tibmpPUWpHUHBXejAyUGp6cGdmNjZfbTdHTHVTMVVROVBEYVhMNGFCckFLYi1YVUFDc2p4UjduMzBGc0VhaXlwTFJkYmYwRjBhaHYxTUEzSlJ5VDBsNDBnTXVreFpXcEdYaFpZSE9wSnREc3pvMENKeVVIZy01ZV8wWnNGN1J2d3NjemsxRTlxSUJuSWdMcVdLV2haX0pJZXV5bzFPTFVEM3dEOEZ1SEQxSkg1c1dpSkdxMW13cmZ3NXU0LTlNaE9UUTdFangzQ3dienl6Q1p2LXliUmI0?oc=5",
-      "title": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا",
-      "youtube": "",
-      "body": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا&nbsp;&nbsp;العربية",
-      "date": "٦ تشرين الثاني"
-    },
-    {
-      "id": 1798502360700,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الجزيرة نت",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWjd5Wm9VVDV3T3N2ZV8tWHBESE5PMHBzdTFsSDZGbU1TYklicTN6MFNOdzBLU1Z4WnJ1NTY1VkhrZzZJWTU1MTNFbV8xUkt2bFpfeXZLY1FPR2luOExuWElLUWJrSjR2Ukd6ZjVrMlJVMEU3WjNPOVdHSzljYUk0VjEtanZCZFNFVWNTbUo4LUZXV0NJdmxyU3g2VEYtV2pGV3dRX2dIZjFTRXpVd0l5ekdFbFJVRlhJclY0bnBmLU10c09NWVFXTDJSZHk4b3lWT0d6M3ZtRFhfb3BfQWh1cVVPa21YZnZiNXJZWWtlbUQtbXJJQWM0TE1GUHladWpvNGJ2TnVfdEhfckx1SDgta1kwdzNTVG5jNWQ2N25feHVsZ1haTnkwcmZQVnk?oc=5",
-      "title": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال",
-      "youtube": "",
-      "body": "\"لا أتحمل الكذب\".. دي لا فوينتي ينفجر دفاعا عن نجم إسبانيا لامين جمال&nbsp;&nbsp;الجزيرة نت",
-      "date": "١٢ تشرين الثاني"
     }
   ]
 }
