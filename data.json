@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T02:35:53.618Z",
-  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • إسبانيا وقمة كرة القدم الشاملة. • أوزيل يستمتع بـ«الحياة الهادئة» بعد اعتزاله كرة القدم • دي لا فوينتي: الجانب الإنساني سر نجاحنا.. والأفضل لم يأت بعد",
+  "updatedAt": "2027-01-02T09:27:05.598Z",
+  "ticker": "🏁 انتهت المباراة: إسبانيا 1 - 0 الأرجنتين • دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا • إسبانيا وقمة كرة القدم الشاملة. • أوزيل يستمتع بـ«الحياة الهادئة» بعد اعتزاله كرة القدم",
   "fifaRanking": {
     "rank": 1,
     "points": 1892,
@@ -492,6 +492,19 @@
   ],
   "news": [
     {
+      "id": 1798882022630,
+      "cat": "أخبار المنتخب",
+      "status": "published",
+      "pinned": false,
+      "scheduleTime": "",
+      "source": "العربية",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTzdxY3pobzhTd0MyVVh4d3VDZDNySjg0V2lFOVZJLV9jQkNWX2tyZDRnamFBNEZXRGl4d1lXMWE2UUhrWEZUUjZINlJ3YVB1MzlkRXRTeVdNa1hOdmt1dXhJM3NseTlJYWdka0EtV0IyVzRqNlVCMjJYWm1YSU9vVTNXUmlvVC1nb0xRLTU5aXMwZElCQi02aWRfNGRjdkJHUmhxWE9Ha0ZlNUxwcHBNZXlvOHJDRGVkVVFDVTE3cDFSWFRpYUZMVl9WUmg0ZnpzS2ZycmtZQUlCb3ZmdEFtNDNSVTQwVFlVejlLS3BCR0NrbEoxVzNyMzRMRzFZYXNBZGJ1TDRKXzJEbEtKRldzRWVUcThFWWwtLUxHTlpVb2xjRndPTmdwaU9abXJkeDNpNzVtOVh3ZjJiQ19wbW1UVDREWWthVHd4VEhacEo3dHp4U3c2OVJjS1RZUk43QkswZEZGNGNPSk5zbXV6NWdiLUd5OXZRZ1ZjZUF0N0tkRmdHMjJUUGhGaFVvc1U4Y1JwQTBVREE5RnFqX1c5aUpyUmY4R0JKeDctZXlBRkFwRUViT2VqRkFVc2VXcHhOMDl6dnV5QUxTZ3NOd9IBzwNBVV95cUxQWHF0NkhvVkt6dFppLXpMTHFOVkNZdVpzd0MtTzhWRnFnV2NkTURWRTRsRFh1b3l6cWVLM3dXNWdxb1MzTlN0QVY4M1BuNE82REw3Z2twUHFxUkUzUzRldTc3V2o2dmk4Y3lyMEt5cU1pTXhkMkVGYVJNby1hb0lHbWlZUDl6QVNPeEVBdXVocl9tWk1ZSllwUjlmOXFwRmkxWjN4ODNGa1p2RVFKeENCR1Zncm1ZSkpSZzM0aVQwTmlEY3lBRGsyN2hOeDdycjRzVUxlbm1pZE1GWjRSLXRtZFlWODJFN3M2bVRKM00wcUdDeWFmTEN1V0tibmpPUWpHUHBXejAyUGp6cGdmNjZfbTdHTHVTMVVROVBEYVhMNGFCckFLYi1YVUFDc2p4UjduMzBGc0VhaXlwTFJkYmYwRjBhaHYxTUEzSlJ5VDBsNDBnTXVreFpXcEdYaFpZSE9wSnREc3pvMENKeVVIZy01ZV8wWnNGN1J2d3NjemsxRTlxSUJuSWdMcVdLV2haX0pJZXV5bzFPTFVEM3dEOEZ1SEQxSkg1c1dpSkdxMW13cmZ3NXU0LTlNaE9UUTdFangzQ3dienl6Q1p2LXliUmI0?oc=5",
+      "title": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا",
+      "youtube": "",
+      "body": "دي لا فوينتي يستدعي ثلاثة وجوه جديدة إلى منتخب إسبانيا &nbsp;&nbsp;",
+      "date": "٦ تشرين الثاني"
+    },
+    {
       "id": 1798857352416,
       "cat": "أخبار المنتخب",
       "status": "published",
@@ -867,19 +880,6 @@
       "youtube": "",
       "body": "من البطالة لعرش العالم.. دي لا فوينتي يكشف كيف غيّر إعلان صغير حياته&nbsp;&nbsp;www.ajnet.me",
       "date": "٢٩ كانون الأول"
-    },
-    {
-      "id": 1798514092605,
-      "cat": "أخبار المنتخب",
-      "status": "published",
-      "pinned": false,
-      "scheduleTime": "",
-      "source": "الشرق الأوسط",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQRmJFWGlHSGtjeEt2MzA3Tl82QXliR3N5R3BrVEVNMzV1RWc5SGxEYmtiNExLM3M3eGljUG5NWXdVVVNRWE9sbUJXTmVDSFR5TXZJbXdrb3ZBeEMyUEl5VUN6NkVJQ1M3dUVoMUZJR19wY2JRQmZtSVEwZ2xORGV0S0p6dGNkQnZWQkZzaTc3a1hQWUlDNUNZcE1jZkRvdGtYYk1GRENfbUVCT2ZtdzNsNkVScTJIejhpMUhsbmYtTGd1Z2hENmFOaXMwU3lpQmVxQjFBMVJLUXVFM3RyZkFTWUZHcnlUUVB4TjVwdGxHWmN1WFJ1Q18yc1RiaUZxY3NqUlBHWlgzMkhPT3hXeTRrbURvWURwR28zZjNTcXVOY1AxMTNpN2VlT2IyRHpQcTNiT2E1Qnh0dGthTUJOaGZyYlpXcFM3YXg1cUtTNndMTkMzeDdtS0pNOXhhMTBHaGctR0ZKZGFxQUJJbEQ0UF9YQ3gtOVRfWDh4MXNMSEtERi03MllKR3ZGU0NNMWJ6bEM4Tld4bzdERzN0bE0yUFRNT1YwTEU4dEt1VWltbVpqLWVBRnhzWTBROW5EeFlPT1NWaElHSXVzT0I3Z09NZ3c4UklwUDFoeTBsbjVMOHltQ3R0ZGE5azhCYzVYdzl1cXpGZi1xWm4xM3NjM0VObVB0ZmZmcHByLVBXQ3FySjlkalhOT2lDOVRhWWhPYjFYUUxnWUJDTlVnQXhYREJGZjNPMzltSnNUbXFpYnY0d3dxNEc4TUdKNW1sV0lmSjJUempZVVh4cHBWb2NWbmdPazdLVVhQc3hEUm43S1RKQU9MZXNBc05VamU5NXFZZ21nZEZo?oc=5",
-      "title": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا",
-      "youtube": "",
-      "body": "يامال ينثر سحره مع منتخب إسبانيا... وجوردون يصنع الفارق لإنجلترا&nbsp;&nbsp;الشرق الأوسط",
-      "date": "٢٨ كانون الأول"
     }
   ]
 }
